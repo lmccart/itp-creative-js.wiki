@@ -39,15 +39,15 @@
 * JavaScript Objects 
     * Setting and accessing properties and methods
 * Logic
-    * `if / else if / else`
-    * `switch / case`
-for(var i=0;...) / for (var k in arr)
-while / do...while
-break / continue
-Functions
-Function definition
-Passing in args
-return
+    * `if`, `else if`, `else`
+    * `switch`, `case`
+    * `for(var i=0;...)` vs `for (var k in arr)`
+    * `while`, `do...while`
+    * `break`, `continue`
+* Functions
+    * Function definition
+    * Passing in args
+    * `return`
 
 ##Homework
 * Sign up for google group. This is a place to ask questions, share ideas, links, and inspiration across both sections of ITP Creative JS.
