@@ -1,1 +1,0 @@
-Welcome to the itp-creative-js wiki!
