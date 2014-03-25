@@ -28,10 +28,16 @@
 ##Intro to JavaScript: basics
 * File setup, using `<script>`
 * Variables and data types 
-    * Arrays
-        * Creating, initializing, setting, accessing elements
+    * Numbers
+    * Strings
+    * Booleans
+    * Functions
     * Objects
         * Setting and accessing properties and methods
+    * Arrays
+        * Creating, initializing, setting, accessing elements
+    * Null
+    * Undefined
 * Operators
     * Arithmetic: `+`, `-`, `*`, `/`, `%`, `++`, `--`
     * Equality: `==`, `===`, `!=`, `!==`
