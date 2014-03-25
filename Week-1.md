@@ -56,4 +56,4 @@
 ##Homework links
 Please put your name linked to your homework sketch below.
 
-*[name](http://....)
+* [name](http://....)
