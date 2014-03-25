@@ -4,6 +4,7 @@
 * Homework / final project
 * Attendance / participation
 * What is p5? (briefly)
+    * A disclaimer / invitation: p5.js, like a lot of things on the web, is in active development and flux. This means: (1) If something isn’t working as expected you have to determine whether it’s a problem with your code or a bug in the library. (2) Not everything is documented. At times this can be frustrating, but ultimately, the lesson is a good one: question everything, never assume. Keep track of what you’re doing and practice systematic ways of breaking down problems to find solutions. Google is your friend, don’t be afraid of what you don’t know. **Later, we will talk about how to create an issue on github for tracking bugs.
 
 ##Intro to workflow with p5.js
 * Get a text editor:
@@ -28,10 +29,11 @@
 * File setup, using `<script>`
 * Variables and data types 
 * Operators
-    * Numeric `+ - * / ++ -- %`
-    * String
-    * Comparison `> < >= <= == === != !==`
-    * Logic
+    * Arithmetic: + - * / % ++ --
+    * Equality: `==`, `===`, `!=`, `!==`
+    * Relational: `<`, `>`, `<=`, `>=`
+    * String: `+`, equality, relational
+    * Logical: `&&`, `||`, `!`
 * JavaScript Arrays
     * Creating, initializing, setting, accessing elements
 * JavaScript Objects 
