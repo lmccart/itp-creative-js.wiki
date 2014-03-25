@@ -7,15 +7,15 @@
 
 ##Intro to workflow with p5.js
 * Get a text editor:
-    * Sublime -- recommended, need a license or deal with pop ups
-    * TextWrangler -- free
-    * brackets.io -- free, dynamic code update, a little more confusing gui at first
+    * [Sublime](http://www.sublimetext.com/2) -- recommended, need a license or deal with pop ups
+    * [TextWrangler](http://www.barebones.com/products/textwrangler/) -- free
+    * [brackets.io](http://brackets.io/) -- free, dynamic code update, a little more confusing gui at first
 * Set up a server (Python SimpleHTTPServer or Apache):
-    * Tutorial: setting up a local server
+    * [Tutorial: setting up a local server](https://github.com/lmccart/p5.js/wiki/Local-server)
 * Set up your first sketch:
-    * Tutorial: getting started with p5 
+    * [Tutorial: getting started with p5](https://github.com/lmccart/p5.js/wiki/Getting-Started) 
 * Use the console.
-    * Browser debugging: Chrome Developer Tools (tutorial) / Firebug (tutorial)
+    * Browser debugging: Chrome Developer Tools ([tutorial](https://developer.chrome.com/extensions/tut_debugging)) / Firefox Firebug ([tutorial](http://www.developerfusion.com/article/139949/debugging-javascript-with-firebug/))
 
 ##Processing > p5 conversion
 * Tutorial: Processing > p5 conversion
