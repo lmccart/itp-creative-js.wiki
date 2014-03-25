@@ -27,17 +27,17 @@
 
 ##Intro to JavaScript: basics
 * File setup, using `<script>`
+
 * Variables and data types 
     * Numbers
     * Strings
     * Booleans
     * Functions
     * Objects
-        * Setting and accessing properties and methods
     * Arrays
-        * Creating, initializing, setting, accessing elements
     * Null
     * Undefined
+
 * Operators
     * Arithmetic: `+`, `-`, `*`, `/`, `%`, `++`, `--`
     * Equality: `==`, `===`, `!=`, `!==`
@@ -51,6 +51,17 @@
     * `for(var i=0;...)` vs `for (var k in arr)`
     * `while`, `do...while`
     * `break`, `continue`
+
+* Arrays
+    * Creating, initializing, setting, accessing elements
+    * [Built-in JS array functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+    * [p5 array functions](https://github.com/lmccart/p5.js/wiki/API#array-functions)
+
+
+* Objects
+    * Setting and accessing properties and methods
+
+
 * Functions
     * Function definition
     * Passing in args
