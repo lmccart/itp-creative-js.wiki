@@ -27,20 +27,20 @@
 ##Break 
 
 ##Intro to JavaScript: basics
-File setup, using <script>
-Variables and data types 
-Operators
-Numeric + - * / ++ -- %
-String
-Comparison > < >= <= == === != !==
-Logic
-JavaScript Arrays
-Creating, initializing, setting, accessing elements
-JavaScript Objects 
-Setting and accessing properties and methods
- Logic
-if / else if / else
-switch / case
+* File setup, using `<script>`
+* Variables and data types 
+* Operators
+    * Numeric `+ - * / ++ -- %`
+    * String
+    * Comparison `> < >= <= == === != !==`
+    * Logic
+* JavaScript Arrays
+    * Creating, initializing, setting, accessing elements
+* JavaScript Objects 
+    * Setting and accessing properties and methods
+* Logic
+    * `if / else if / else`
+    * `switch / case`
 for(var i=0;...) / for (var k in arr)
 while / do...while
 break / continue
