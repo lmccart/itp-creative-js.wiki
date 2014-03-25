@@ -31,6 +31,8 @@
 * Variables and data types 
     * Numbers
     * Strings
+        * [Built-in JS String functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+        * [p5 string functions](https://github.com/lmccart/p5.js/wiki/API#string-functions)
     * Booleans
     * Functions
     * Objects
