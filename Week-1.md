@@ -13,7 +13,7 @@
     * [brackets.io](http://brackets.io/) -- free, dynamic code update, a little more confusing gui at first
 * Set up a server (Python SimpleHTTPServer or Apache):
     * [Tutorial: setting up a local server](https://github.com/lmccart/p5.js/wiki/Local-server)
-    * [MacOS Python SimpleHTTPServer steps]
+    * [Tutorial: MacOS Python SimpleHTTPServer steps](SimpleHTTPServer)
 * Set up your first sketch:
     * [Tutorial: getting started with p5](https://github.com/lmccart/p5.js/wiki/Getting-Started) 
 * Use the console.
