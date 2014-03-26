@@ -38,6 +38,11 @@ This means the server is up and running at [localhost](http://en.wikipedia.org/w
 
 ![localhost](images/localhost.png)
 
+# A couple more terminal tips
+
+* If you don't feel like typing a long path to a directory on your computer, you can get to it quickly by dragging a folder from the finder into terminal.  It'll magically transform into the path!
+* You can also "auto-complete" directories and filenames using `TAB`.
+* You can repeat previous commands by using the up and down arrow keys.
 
 
 
