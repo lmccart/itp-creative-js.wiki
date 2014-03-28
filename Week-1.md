@@ -70,6 +70,8 @@
     * Passing in args
     * `return`
 
+* Scope
+
 ##Homework
 * [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Week-1-Homework-Lauren)
 * [Section 2, Dan](https://github.com/lmccart/itp-creative-js/wiki/Week-1-Homework-Dan)
