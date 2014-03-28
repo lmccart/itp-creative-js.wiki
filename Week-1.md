@@ -18,6 +18,11 @@
     * [Tutorial: getting started with p5](https://github.com/lmccart/p5.js/wiki/Getting-Started) 
 * Use the console.
     * Browser debugging: Chrome Developer Tools ([tutorial](https://developer.chrome.com/extensions/tut_debugging)) / Firefox Firebug ([tutorial](http://www.developerfusion.com/article/139949/debugging-javascript-with-firebug/))
+* You could also consider using [JSFiddle](http://jsfiddle.net/) for quick and dirty experiments.
+    * Here is a [sample JSFiddle using p5.js](http://jsfiddle.net/shiffman/cLVHA/)
+    * To get a fiddle to work, you need to:
+        * reference [the p5.js CDN](http://cdnjs.com/libraries/p5.js) as an external resource.
+        * select "No-Library (pure JS)" and "no wrap" under options.
 
 ##Processing > p5 conversion
 * [Tutorial: Processing > p5 conversion](https://github.com/lmccart/p5.js/wiki/Processing-syntax-conversion)
