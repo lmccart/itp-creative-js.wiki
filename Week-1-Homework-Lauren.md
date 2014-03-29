@@ -6,6 +6,6 @@ Sign up for [google group](https://groups.google.com/a/nyu.edu/forum/?hl=en#!for
 ##Homework links
 Please put your name linked to your homework sketch below.
 
-* [Michelle Cortese](https://github.com/michellecortese/itp-creative-js/blob/master/week1/p5_trees/sketch.js)
+* [Michelle Cortese](http://itp.nyu.edu/~mc4562/creative-js/p5_old_trees/), [CODE](https://github.com/michellecortese/itp-creative-js/blob/master/week1/p5_trees/sketch.js)
 * [Fletcher Bach] (https://github.com/lifeonhoth/itp-creative-js/tree/master/week1/triangle_matrix/triangle_matrix_p5js)
 * [Justin Restauri] (http://justinr.me/2014/03/creative-javascript-trafalgar-squares-revisited/)
