@@ -8,4 +8,4 @@ Please put your name linked to your homework sketch below.
 
 * [Michelle Cortese](https://github.com/michellecortese/itp-creative-js/blob/master/week1/p5_trees/sketch.js)
 * [Fletcher Bach] (https://github.com/lifeonhoth/itp-creative-js/tree/master/week1/triangle_matrix/triangle_matrix_p5js)
-* [Justin Restauri] (http://justinr.me/Creative_JS/week1/trafalgar_squares/index.html)
+* [Justin Restauri] (http://justinr.me/2014/03/creative-javascript-trafalgar-squares-revisited/)
