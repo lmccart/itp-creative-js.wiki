@@ -11,3 +11,4 @@ Please put your name linked to your homework sketch below.
 * [Justin Restauri] (http://justinr.me/2014/03/creative-javascript-trafalgar-squares-revisited/)
 * [Jiwon Yoon] (http://jiwonyoonworks.com/web/bouncyball.html)
 * [Kate Sukpisan] (http://www.katevisuth.net/HW01/index.html)
+* [Valerie Chen] (http://itp.nyu.edu/~vjc258/Creative_Javascript/week1/)
