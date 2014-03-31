@@ -12,3 +12,13 @@ Please put your name linked to your homework sketch below.
 * [Jiwon Yoon] (http://jiwonyoonworks.com/web/bouncyball.html)
 * [Kate Sukpisan] (http://www.katevisuth.net/HW01/index.html)
 * [Valerie Chen] (http://itp.nyu.edu/~vjc258/Creative_Javascript/week1/)
+* Amanda Gelb 
+* Arielle Hein
+* Benjamin Gullard 
+* Isi Azu
+* JungHyun Moon
+* Jung Min Hong  
+* Gladys Chan
+* Michelle Lin
+* Tessa Ndiaye 
+* Tiffany Hewlett 
