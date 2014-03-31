@@ -17,7 +17,7 @@ Please put your name linked to your homework sketch below.
 * Benjamin Gullard 
 * Isi Azu
 * [JungHyun Moon] (http://moonjunghyun.com/p5js/01/)
-* Jung Min Hong  
+* [Jung Min Hong] (http://www.reginahong.com/JS/week1/index.html)  
 * Gladys Chan
 * Michelle Lin
 * Tessa Ndiaye 
