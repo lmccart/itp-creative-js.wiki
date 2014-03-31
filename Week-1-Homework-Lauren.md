@@ -10,3 +10,4 @@ Please put your name linked to your homework sketch below.
 * [Fletcher Bach] (https://github.com/lifeonhoth/itp-creative-js/tree/master/week1/triangle_matrix/triangle_matrix_p5js)
 * [Justin Restauri] (http://justinr.me/2014/03/creative-javascript-trafalgar-squares-revisited/)
 * [Jiwon Yoon] (http://jiwonyoonworks.com/web/bouncyball.html)
+* [Kate Sukpisan] (http://www.katevisuth.net/HW01/index.html)
