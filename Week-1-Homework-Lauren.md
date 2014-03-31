@@ -16,7 +16,7 @@ Please put your name linked to your homework sketch below.
 * Arielle Hein
 * Benjamin Gullard 
 * Isi Azu
-* JungHyun Moon
+* [JungHyun Moon] (http://moonjunghyun.com/p5js/01/)
 * Jung Min Hong  
 * Gladys Chan
 * Michelle Lin
