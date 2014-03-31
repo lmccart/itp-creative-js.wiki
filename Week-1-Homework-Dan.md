@@ -6,4 +6,21 @@ Sign up for [google group](https://groups.google.com/a/nyu.edu/forum/?hl=en#!for
 ##Homework links
 Please put your name linked to your homework sketch below.
 
-*Adrian [Sunset](http://sasitp.com/Sunset/)
+* Name - [link to homework](http://url) - any comments or questions
+* Adrian - [Sunset](http://sasitp.com/Sunset/)
+* Alexander
+* Amelia
+* Edwin
+* Eojin
+* Inpyo
+* Kang-Ting
+* Katie
+* Leslie
+* Louise
+* Rafael
+* Sergio
+* Saki
+* Sisa
+* Vanessa
+* WoonYung
+* Sharon
