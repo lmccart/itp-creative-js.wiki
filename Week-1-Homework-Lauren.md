@@ -21,4 +21,5 @@ Please put your name linked to your homework sketch below.
 * Gladys Chan
 * [Michelle Lin] (http://www.whatthebagel.com/CJ_HW1/index.html)
 * Tessa Ndiaye 
-* Tiffany Hewlett 
+* Tiffany Hewlett
+* [Pedro] (http://onemorepixel.cc/cjs/class01/index.html) 
