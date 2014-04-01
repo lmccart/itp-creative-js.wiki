@@ -20,6 +20,6 @@ Please put your name linked to your homework sketch below.
 * [Jung Min Hong] (http://www.reginahong.com/JS/week1/index.html)  
 * Gladys Chan
 * [Michelle Lin] (http://www.whatthebagel.com/CJ_HW1/index.html)
-* Tessa Ndiaye 
+* [Tessa Ndiaye] (http://tessandiaye.github.io/CreativeJavascript/)
 * Tiffany Hewlett
 * [Pedro] (http://onemorepixel.cc/cjs/class01/index.html) 
