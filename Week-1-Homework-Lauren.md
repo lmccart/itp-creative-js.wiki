@@ -22,6 +22,6 @@ Please put your name linked to your homework sketch below.
 * [Gladys Chan] (http://psych.nyu.edu/adolph/temp/week1_hw/)
 * [Michelle Lin] (http://www.whatthebagel.com/CJ_HW1/index.html)
 * [Tessa Ndiaye] (http://tessandiaye.github.io/CreativeJavascript/)
-* Tiffany Hewlett
+* [Tiffany Hewlett] (http://itp.nyu.edu/~tkh242/TBlog/?p=404)
 * [Pedro] (http://onemorepixel.cc/cjs/class01/index.html) 
 * [Rosalie Yu] (http://rosalieyu.com/javascript/ManiColor_javascript/index.html)
