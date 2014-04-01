@@ -12,7 +12,7 @@ Please put your name linked to your homework sketch below.
 * [Jiwon Yoon] (http://jiwonyoonworks.com/web/bouncyball.html)
 * [Kate Sukpisan] (http://www.katevisuth.net/HW01/index.html)
 * [Valerie Chen] (http://itp.nyu.edu/~vjc258/Creative_Javascript/week1/)
-* Amanda Gelb 
+* [Amanda Gelb] (https://github.com/lifeonhoth/itp-creative-js/tree/master/week1/triangle_matrix/triangle_matrix_p5js)
 * Arielle Hein
 * Benjamin Gullard 
 * Isi Azu
