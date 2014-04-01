@@ -31,7 +31,7 @@ function Car() {}
 
 * Dot operator -- we’ve seen this already. The dot operator is used to access properties or methods attached to one object. When called with this, it accesses the properties and methods of the newly instantiated object.
 
-* To set initial properties of an object, use this. within the constructor.
+* To set initial properties of an object, `use this.` within the constructor. Every instance of Car will have these properties when it is created.
 ```
 function Car() {
    this.xpos = 0;
@@ -40,39 +40,37 @@ function Car() {
    this.name = “Barbara”;
 }
 ```
-Now every instance of Car will have these properties when it is created.
 
 * You can also pass in arguments to set initial properties of an object within the constructor.
+```
 function Car(name) {
    this.xpos = 0;
    this.ypos = 0;
    this.xspeed = 1;
    this.name = name;
 }
+``
 
-Now every instance of Car will have these properties when it is created.
-
-About scope.
-scope of variable == region of program in which it’s defined
-global variable has global scope (accessed anywhere)
-local variables exist within functions or classes, only defined within there
-be careful about global vs local, may cause strange results
-scope chain -- nested functions can access all variables of enclosing scopes up the chain
+* About scope:
+   * Scope of variable == region of program in which it’s defined.
+   * Global variable has global scope (accessed anywhere).
+   * Local variables exist within functions or classes, only defined within there.
+   * Be careful about global vs local, may cause strange results.
+   * Scope chain -- nested functions can access all variables of enclosing scopes up the chain
  		
 
 
-				
+###Creating an instance
 
+* To create a new instance of an object obj we use the statement new obj, assigning the result (which is of type obj) to a variable to access it later.
 
-Creating an instance
-
-To create a new instance of an object obj we use the statement new obj, assigning the result (which is of type obj) to a variable to access it later.
-
+```
 var car0 = new Car(); // var car0 = { xpos: 0, ypos: 0, xspeed: 1, name: “Barbara” };
 var car1 = new Car();
 
 print(car0.name); // “Barbara”
 print(car1.name); // “Barbara”
+```
 
 Any code within the constructor (class definition function) is executed at the time a new instance is created.
 
