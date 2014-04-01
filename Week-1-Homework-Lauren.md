@@ -19,6 +19,6 @@ Please put your name linked to your homework sketch below.
 * [JungHyun Moon] (http://moonjunghyun.com/p5js/01/)
 * [Jung Min Hong] (http://www.reginahong.com/JS/week1/index.html)  
 * Gladys Chan
-* Michelle Lin
+* [Michelle Lin] (http://www.whatthebagel.com/CJ_HW1/index.html)
 * Tessa Ndiaye 
 * Tiffany Hewlett 
