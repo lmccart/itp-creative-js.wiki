@@ -19,7 +19,7 @@ Please put your name linked to your homework sketch below.
 * [Isi Azu] (http://isiazu.com/nature_of_code/CreativeJavascript/CJ_week_1/Snow/)
 * [JungHyun Moon] (http://moonjunghyun.com/p5js/01/)
 * [Jung Min Hong] (http://www.reginahong.com/JS/week1/index.html)  
-* [Gladys Chan] (https://github.com/guradisu/CreativeJavascript/tree/master/week1_hw)
+* [Gladys Chan] (http://psych.nyu.edu/adolph/temp/week1_hw/)
 * [Michelle Lin] (http://www.whatthebagel.com/CJ_HW1/index.html)
 * [Tessa Ndiaye] (http://tessandiaye.github.io/CreativeJavascript/)
 * Tiffany Hewlett
