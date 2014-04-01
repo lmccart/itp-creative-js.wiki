@@ -162,10 +162,10 @@ print(‘gray' in mySuperBall);
 * Built-in classes
    * JavaScript has several objects included in its core; for example, there are objects like Math, Object, Array, and String. 
    * Example: Date https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date	
-     ```
-     var d = new Date();
-     print(d.getTime());
-     ```
+```
+var d = new Date();
+print(d.getTime());
+```
    * Example: String http://www.w3schools.com/jsref/jsref_obj_string.asp	
 ```
 var text = "hello world"; // built-in shorthand for var text = new String("hello world");
