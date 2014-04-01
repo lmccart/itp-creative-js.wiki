@@ -14,7 +14,7 @@ Please put your name linked to your homework sketch below.
 * [Valerie Chen] (http://itp.nyu.edu/~vjc258/Creative_Javascript/week1/)
 * [Amanda Gelb] (https://github.com/gelbamanda/CreativeJSHW/tree/Week1Mondrian)
 * Arielle Hein
-* Benjamin Gullard 
+* [Benjamin Gullard] (http://www.bengullard.com/sprinkles_sketch/) 
 * Isi Azu
 * [JungHyun Moon] (http://moonjunghyun.com/p5js/01/)
 * [Jung Min Hong] (http://www.reginahong.com/JS/week1/index.html)  
