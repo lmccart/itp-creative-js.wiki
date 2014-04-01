@@ -179,6 +179,34 @@ print(text.replace("world", "moon");
 * You do this by assigning an instance of the parent class to the child class, and then specializing it.
 * See [week2/inheritance example](https://github.com/lmccart/itp-creative-js/tree/master/week2/inheritance).
 
+* Call parent constructor.
+```
+function SuperBall(x, y, gray) {
+   Ball.call(this, x, y, gray); // pass this, and any arguments for Ball constructor in order
+}
+```
+
+* Specify inheritance. This line tells the SuperBall to use the Ball object as it's template, and inherit all properties and methods from it's template.
+```
+SuperBall.prototype = new Ball();
+```
+
+* Reset constructor. Now that you have told SuperBall to use Ball as the template, you have to tell it NOT to use the Ball constructor, to use it's own instead.
+```
+SuperBall.prototype.constructor = SuperBall;
+```
+
+* Add or overwrite methods or properties.
+```
+Superball.prototype.move = function() {
+   this.xpos -= this.xspeed;
+};
+
+Superball.prototype.change = function() {
+   this.gray = sin(frameCount * 0.1)*125 + 125;
+};
+```
+
 ##Homework
 * [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Week-2-Homework-Lauren)
 * [Section 2, Dan](https://github.com/lmccart/itp-creative-js/wiki/Week-2-Homework-Dan)
