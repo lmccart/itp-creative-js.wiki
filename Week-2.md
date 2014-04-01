@@ -8,37 +8,41 @@
 ###Intro to prototype based programming
 
 * We looked at simple objects already:
-  var obj = {}; 
+```
+var obj = {}; 
+```
 
-In some languages, you create a class of objects to define a template for creating individual object instances. However, JS does not have actual classes, instead it uses prototype-based “pseudoclasses”. The distinction is technical, and a good thing to be aware of, but it works much like the classes you’re used to, and we’ll use the word class for simplicity.
+* In some languages, you create a class of objects to define a template for creating individual object instances. However, JS does not have actual classes, instead it uses prototype-based “pseudoclasses”. The distinction is technical, and a good thing to be aware of, but it works much like the classes you’re used to, and we’ll use the word class for simplicity.
 
-Prototype-based programming is a style of object-oriented programming in which classes are not present, and behavior reuse (known as inheritance in class-based languages) is accomplished through a process of decorating existing objects which serve as prototypes. This model is also known as class-less, prototype-oriented, or instance-based programming.	
+* Prototype-based programming is a style of object-oriented programming in which classes are not present, and behavior reuse (known as inheritance in class-based languages) is accomplished through a process of decorating existing objects which serve as prototypes. This model is also known as class-less, prototype-oriented, or instance-based programming.	
 
-Creating a class involves defining a constructor function and using the prototype object to add methods.
+* Creating a class involves defining a constructor function and using the prototype object to add methods.
 			
 
-Constructor
+###Constructor
 
-JavaScript has no “class” statement, instead it uses functions as classes. 
+* JavaScript has no “class” statement, instead it uses functions as classes. 
 Defining a class is as simple as defining a function, this serves as the constructor. It is good practice to use a capital to distinguish a class definition.
-
+```
 function Car() {}
+```
 
-When you instantiate an object, a new object is created by calling the constructor, and the object is referred to within the class as this.
+* When you instantiate an object, a new object is created by calling the constructor, and the object is referred to within the class as this.
 
-Dot operator -- we’ve seen this already. The dot operator is used to access properties or methods attached to one object. When called with this, it accesses the properites and methods of the newly instantiated object.
+* Dot operator -- we’ve seen this already. The dot operator is used to access properties or methods attached to one object. When called with this, it accesses the properties and methods of the newly instantiated object.
 
-To set initial properties of an object, use this. within the constructor.
+* To set initial properties of an object, use this. within the constructor.
+```
 function Car() {
    this.xpos = 0;
    this.ypos = 0;
    this.xspeed = 1;
    this.name = “Barbara”;
 }
-
+```
 Now every instance of Car will have these properties when it is created.
 
-You can also pass in arguments to set initial properties of an object within the constructor.
+* You can also pass in arguments to set initial properties of an object within the constructor.
 function Car(name) {
    this.xpos = 0;
    this.ypos = 0;
