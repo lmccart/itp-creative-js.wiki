@@ -18,7 +18,7 @@ Please put your name linked to your homework sketch below.
 * Isi Azu
 * [JungHyun Moon] (http://moonjunghyun.com/p5js/01/)
 * [Jung Min Hong] (http://www.reginahong.com/JS/week1/index.html)  
-* Gladys Chan
+* [Gladys Chan] (https://github.com/guradisu/CreativeJavascript/tree/master/week1_hw)
 * [Michelle Lin] (http://www.whatthebagel.com/CJ_HW1/index.html)
 * [Tessa Ndiaye] (http://tessandiaye.github.io/CreativeJavascript/)
 * Tiffany Hewlett
