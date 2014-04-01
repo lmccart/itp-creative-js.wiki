@@ -15,7 +15,7 @@ Please put your name linked to your homework sketch below.
 * [Amanda Gelb] (https://github.com/gelbamanda/CreativeJSHW/tree/Week1Mondrian)
 * [Arielle Hein] (http://www.coloringchaos.cc/creativejs/week01/) 
 * [Ben Gullard] (http://www.bengullard.com/sprinkles_sketch/) 
-* Isi Azu
+* [Isi Azu] (http://isiazu.com/nature_of_code/CreativeJavascript/CJ_week_1/Snow/)
 * [JungHyun Moon] (http://moonjunghyun.com/p5js/01/)
 * [Jung Min Hong] (http://www.reginahong.com/JS/week1/index.html)  
 * [Gladys Chan] (https://github.com/guradisu/CreativeJavascript/tree/master/week1_hw)
