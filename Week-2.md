@@ -1,6 +1,6 @@
 ##Errata
 * Please send technical questions to class mailing list, I will respond there so everyone can benefit from the answers. Feel free to answer each others’ questions, too.
-* *Lauren's section: date change for week 6: Friday, May 2 9:30-12*
+* *Lauren's section, date change for week 6: Friday, May 2 9:30-12*
 * CDN: http://cdnjs.com/libraries/p5.js/
 
 ##OOP
