@@ -23,3 +23,4 @@ Please put your name linked to your homework sketch below.
 * [Tessa Ndiaye] (http://tessandiaye.github.io/CreativeJavascript/)
 * Tiffany Hewlett
 * [Pedro] (http://onemorepixel.cc/cjs/class01/index.html) 
+* [Rosalie Yu] (http://rosalieyu.com/javascript/ManiColor_javascript/index.html)
