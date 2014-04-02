@@ -6,4 +6,21 @@ Sign up for [google group](https://groups.google.com/a/nyu.edu/forum/?hl=en#!for
 ##Homework links
 Please put your name linked to your homework sketch below.
 
-* [name](http://....)
+* Name - [link to homework](http://url) - any comments or questions
+* Adrian - [Sunset](http://sasitp.com/Sunset/)
+* Alexander
+* Amelia [nature of code flow field in JS](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week1/)
+* Edwin
+* Eojin
+* Inpyo
+* Kang-Ting
+* Katie [an old, old, project](http://sandbox.katieadee.com/creativejs/HW01/)
+* Leslie
+* Louise
+* Rafael
+* Sergio
+* Saki
+* Sisa
+* Vanessa
+* WoonYung
+* Sharon
