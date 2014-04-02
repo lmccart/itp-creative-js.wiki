@@ -9,7 +9,7 @@ Please put your name linked to your homework sketch below.
 * Name - [link to homework](http://url) - any comments or questions
 * Adrian - [Sunset](http://sasitp.com/Sunset/)
 * Alexander
-* Amelia
+* Amelia [nature of code flow field in JS](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week1/)
 * Edwin
 * Eojin
 * Inpyo
