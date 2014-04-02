@@ -14,7 +14,7 @@ Please put your name linked to your homework sketch below.
 * Eojin
 * Inpyo
 * Kang-Ting
-* Katie
+* Katie [an old, old, project](http://sandbox.katieadee.com/creativejs/HW01/)
 * Leslie
 * Louise
 * Rafael
