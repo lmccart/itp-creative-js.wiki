@@ -20,6 +20,7 @@ Please put your name linked to your homework sketch below.
 * Rafael
 * Sergio
 * Saki
+* Seiya
 * Sisa
 * Vanessa
 * WoonYung
