@@ -10,7 +10,7 @@ Please put your name linked to your homework sketch below.
 * Adrian - [Sunset](http://sasitp.com/Sunset/)
 * Alexander [Blocked](file:///Users/alexanderwhitehurst/Documents/Creative%20Javscript/Sublime/index.html) - An old project that is fairly abstract but useful is understanding the 'canvas'
 * Amelia [nature of code flow field in JS](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week1/)  ...and one that [totally failed](https://gist.github.com/Ameliawb/2bcb20f2ff119edaa315)
-* Edwin
+* Edwin - [Optical Illusion] (http://itp.junglebrains.com/creative-javascript-assignment-1-from-processing-to-js/)
 * Eojin
 * Inpyo [Earthworm](http://ip-chang.com/p5/week1/)
 * Kang-Ting [in a dark maze, clap to find your way (microphone needs to be allowed)] (http://166.78.159.144:8080/CJS01.html)
@@ -25,4 +25,4 @@ Please put your name linked to your homework sketch below.
 * Vanessa [Penguin Game] (http://vanessajoho.com/creativeJS/hw1/index.html)
 * WoonYung [Hello, eyeballs] (http://woonyungchoi.com/creativeJS/week1/)
 * Sharon [Lenox the crazy cat] (http://unoseistres.com/javascript/romeo/romeo.html)
-* [Edwin Reed-Sanchez] (http://itp.junglebrains.com/creative-javascript-assignment-1-from-processing-to-js/)
+* 
