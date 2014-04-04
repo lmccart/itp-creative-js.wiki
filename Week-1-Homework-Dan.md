@@ -13,7 +13,7 @@ Please put your name linked to your homework sketch below.
 * Edwin
 * Eojin
 * Inpyo
-* Kang-Ting
+* Kang-Ting [in a dark maze, clap to find your way (microphone need to be allowed)] (http://166.78.159.144:8080/CJS01.html)
 * Katie [an old, old, project](http://sandbox.katieadee.com/creativejs/HW01/)
 * Leslie
 * Louise
