@@ -12,7 +12,7 @@ Please put your name linked to your homework sketch below.
 * Amelia [nature of code flow field in JS](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week1/)
 * Edwin
 * Eojin
-* Inpyo
+* Inpyo [Earthworm](http://ip-chang.com/p5/week1/)
 * Kang-Ting [in a dark maze, clap to find your way (microphone needs to be allowed)] (http://166.78.159.144:8080/CJS01.html)
 * Katie [an old, old, project](http://sandbox.katieadee.com/creativejs/HW01/)
 * Leslie
