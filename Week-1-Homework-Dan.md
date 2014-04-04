@@ -25,3 +25,4 @@ Please put your name linked to your homework sketch below.
 * Vanessa [Penguin Game] (http://vanessajoho.com/creativeJS/hw1/index.html)
 * WoonYung [Hello, eyeballs] (http://woonyungchoi.com/creativeJS/week1/)
 * Sharon [Lenox the crazy cat] (http://unoseistres.com/javascript/romeo/romeo.html)
+* [Edwin Reed-Sanchez] (http://itp.junglebrains.com/creative-javascript-assignment-1-from-processing-to-js/)
