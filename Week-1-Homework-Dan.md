@@ -19,7 +19,7 @@ Please put your name linked to your homework sketch below.
 * Louise [Hello bouncing balls](http://192.168.0.15:8080/)
 * Rafael
 * Sergio [Deadliest Bond Movies](http://sergiomajluf.github.io/p5-experiments/004-bond/)
-* Saki
+* Saki [Bouncing Ball](http://sakihayashi.net/homework_creative_javascripts/week_01/)
 * Seiya [Bricks Game](http://s5884.com/c/bricks/)
 * Sisa
 * Vanessa
