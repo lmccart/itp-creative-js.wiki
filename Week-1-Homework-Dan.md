@@ -8,7 +8,7 @@ Please put your name linked to your homework sketch below.
 
 * Name - [link to homework](http://url) - any comments or questions
 * Adrian - [Sunset](http://sasitp.com/Sunset/)
-* Alexander
+* Alexander [Blocked](file:///Users/alexanderwhitehurst/Documents/Creative%20Javscript/Sublime/index.html) - An old project that is fairly abstract but useful is understanding the 'canvas'
 * Amelia [nature of code flow field in JS](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week1/)
 * Edwin
 * Eojin
