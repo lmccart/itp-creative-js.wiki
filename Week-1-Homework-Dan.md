@@ -18,7 +18,7 @@ Please put your name linked to your homework sketch below.
 * Leslie
 * Louise
 * Rafael
-* Sergio
+* Sergio [A dataviz exercise from class](http://sergiomajluf.github.io/p5experiments/004-bond/)
 * Saki
 * Seiya
 * Sisa
