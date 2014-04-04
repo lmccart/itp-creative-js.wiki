@@ -18,7 +18,7 @@ Please put your name linked to your homework sketch below.
 * Leslie
 * Louise [Hello bouncing balls](http://192.168.0.15:8080/)
 * Rafael
-* Sergio [A dataviz exercise from class](http://sergiomajluf.github.io/p5experiments/004-bond/)
+* Sergio [Deadliest Bond Movies](http://sergiomajluf.github.io/p5-experiments/004-bond/)
 * Saki
 * Seiya [Bricks Game](http://s5884.com/c/bricks/)
 * Sisa
