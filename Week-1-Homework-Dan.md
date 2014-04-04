@@ -15,7 +15,7 @@ Please put your name linked to your homework sketch below.
 * Inpyo [Earthworm](http://ip-chang.com/p5/week1/)
 * Kang-Ting [in a dark maze, clap to find your way (microphone needs to be allowed)] (http://166.78.159.144:8080/CJS01.html)
 * Katie [an old, old, project](http://sandbox.katieadee.com/creativejs/HW01/)
-* Leslie
+* Leslie[Distortion circles](http://www.leslieslin.com/JAVAWORLD/)
 * Louise [Hello bouncing balls](http://192.168.0.15:8080/)
 * Rafael [Data art assignment: communism and terrorism in the nyt](http://rafagb.com/cjs/cjs_hw1/)
 * Sergio [Deadliest Bond Movies](http://sergiomajluf.github.io/p5-experiments/004-bond/)
