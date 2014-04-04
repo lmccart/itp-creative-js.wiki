@@ -9,7 +9,7 @@ Please put your name linked to your homework sketch below.
 * Name - [link to homework](http://url) - any comments or questions
 * Adrian - [Sunset](http://sasitp.com/Sunset/)
 * Alexander [Blocked](file:///Users/alexanderwhitehurst/Documents/Creative%20Javscript/Sublime/index.html) - An old project that is fairly abstract but useful is understanding the 'canvas'
-* Amelia [nature of code flow field in JS](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week1/)  [...and one that totally failed](https://gist.github.com/Ameliawb/2bcb20f2ff119edaa315)
+* Amelia [nature of code flow field in JS](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week1/)  ...and one that [totally failed](https://gist.github.com/Ameliawb/2bcb20f2ff119edaa315)
 * Edwin
 * Eojin
 * Inpyo [Earthworm](http://ip-chang.com/p5/week1/)
