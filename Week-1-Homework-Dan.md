@@ -16,7 +16,7 @@ Please put your name linked to your homework sketch below.
 * Kang-Ting [in a dark maze, clap to find your way (microphone needs to be allowed)] (http://166.78.159.144:8080/CJS01.html)
 * Katie [an old, old, project](http://sandbox.katieadee.com/creativejs/HW01/)
 * Leslie
-* Louise
+* Louise [Hello bouncing balls](http://192.168.0.15:8080/)
 * Rafael
 * Sergio [A dataviz exercise from class](http://sergiomajluf.github.io/p5experiments/004-bond/)
 * Saki
