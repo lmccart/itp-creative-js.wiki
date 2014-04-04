@@ -25,3 +25,4 @@ Please put your name linked to your homework sketch below.
 * [Tiffany Hewlett] (http://itp.nyu.edu/~tkh242/TBlog/?p=404)
 * [Pedro] (http://onemorepixel.cc/cjs/class01/index.html) 
 * [Rosalie Yu] (http://rosalieyu.com/javascript/ManiColor_javascript/index.html)
+* [Edwin Reed-Sanchez] (http://itp.junglebrains.com/creative-javascript-assignment-1-from-processing-to-js/)
