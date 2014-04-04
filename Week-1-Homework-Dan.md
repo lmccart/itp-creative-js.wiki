@@ -22,6 +22,6 @@ Please put your name linked to your homework sketch below.
 * Saki [Bouncing Ball](http://sakihayashi.net/homework_creative_javascripts/week_01/)
 * Seiya [Bricks Game](http://s5884.com/c/bricks/)
 * Sisa
-* Vanessa
+* Vanessa [Penguin Game] (http://vanessajoho.com/creativeJS/hw1/index.html)
 * WoonYung [Hello, eyeballs] (http://woonyungchoi.com/creativeJS/week1/)
 * Sharon [Lenox the crazy cat] (http://unoseistres.com/javascript/romeo/romeo.html)
