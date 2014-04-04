@@ -24,4 +24,4 @@ Please put your name linked to your homework sketch below.
 * Sisa
 * Vanessa
 * WoonYung [Hello, eyeballs] (http://woonyungchoi.com/creativeJS/week1/)
-* Sharon
+* Sharon [Lenox the crazy cat] (http://unoseistres.com/javascript/romeo/romeo.html)
