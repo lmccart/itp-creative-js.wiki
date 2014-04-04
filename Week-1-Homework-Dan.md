@@ -23,5 +23,5 @@ Please put your name linked to your homework sketch below.
 * Seiya [Bricks Game](http://s5884.com/c/bricks/)
 * Sisa
 * Vanessa
-* WoonYung
+* WoonYung [Hello, eyeballs] (http://woonyungchoi.com/creativeJS/week1/)
 * Sharon
