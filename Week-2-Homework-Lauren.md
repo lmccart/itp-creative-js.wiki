@@ -4,6 +4,7 @@ Use view-source to look at the javascript source code of the inspiration you cho
 
 Some places to start looking:
 * [three.js](http://threejs.org/)
+* [paper.js](http://paperjs.org/)
 * [d3.js](http://d3js.org/)
 * [d3 gallery](https://github.com/mbostock/d3/wiki/Gallery)
 * [www.chromeexperiments.com](http://www.chromeexperiments.com/)
