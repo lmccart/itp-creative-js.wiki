@@ -17,7 +17,7 @@ Please put your name linked to your homework sketch below.
 * Katie [an old, old, project](http://sandbox.katieadee.com/creativejs/HW01/)
 * Leslie
 * Louise [Hello bouncing balls](http://192.168.0.15:8080/)
-* Rafael
+* Rafael [Data art assignment: communism and terrorism in the nyt](http://rafagb.com/cjs/cjs_hw1/)
 * Sergio [Deadliest Bond Movies](http://sergiomajluf.github.io/p5-experiments/004-bond/)
 * Saki [Bouncing Ball](http://sakihayashi.net/homework_creative_javascripts/week_01/)
 * Seiya [Bricks Game](http://s5884.com/c/bricks/)
