@@ -16,4 +16,4 @@ Please put your name linked to your homework sketch below.
 
 * Name - [link to homework](http://url) - [link to original inspiration](http://url) - any comments or questions
 
-Amelia [First try](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week2/) three.js.  Can we mix libraries? like Paper.js with Three.js?
+Amelia Winger-Bearskin [First try](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week2/) three.js.  Can we mix libraries? like Paper.js with Three.js?
