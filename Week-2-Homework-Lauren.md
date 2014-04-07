@@ -26,7 +26,7 @@ Please put your name linked to your homework sketch below.
 * Justin Restauri 
 * Kate Sukpisan 
 * Gladys Chan
-* Michelle Cortese 
+* Michelle Cortese [Homework](http://itp.nyu.edu/~mc4562/creative-js/galaxyofthings/) - [Inspiration: Zoom Paralax](http://2011.beercamp.com/) - I intend to swap the plain shapes (ellipses and rects) for SVGs of the actual content eventually.
 * Michelle Lin
 * Tessa Ndiaye 
 * Tiffany Hewlett 
