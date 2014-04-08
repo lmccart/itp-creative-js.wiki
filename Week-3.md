@@ -77,6 +77,34 @@ HyperText Markup Language (HTML) is the core language of nearly all Web content.
    <script type="text/javascript"></script> 
    ```
 
+##HTML manipulation with p5.js
+* https://github.com/lmccart/p5.js/wiki/DOM-Extensions
+* Storing a pointer to canvas
+```javascript
+var cnv = createCanvas(600, 400);
+Create other elements
+var elt = createHTML();
+var fish = createHTMLImage(“fish.jpg”);
+```
+* Setting properties:
+   * `.position()`
+   * `.size()`
+   * `.id()`
+   * `.class()`
+   * `.mousePressed()`
+   * `.mouseOver()`
+   * `.mouseOut()`
+   * `.show()`
+   * `.hide()`
+   * `.style()`
+* Accessing elements:
+   * `getID()`
+   * `getClass()`
+* Mouse coordinates:
+   * `mouseX/Y` relative to canvas
+   * `winMouseX/Y` relative to (0,0) of window
+
+
 ##Asynchronous JS behavior
 * JS has what is known as an event-driven programming model. Meaning, your program responds to asynchronous events such as mouse and keyboard input. Of course, there is also the the draw loop that is happening constantly and drawing to canvas. These are slightly different models for thinking about running your program.
 * JS is single threaded and synchronous. Generally, the code runs in order and one thing happens at a time. However, a line of code may trigger an asynchronous event, and JS does not wait for each of these events to complete before going onto the next line. Some examples include loading images or JSON, querying an API or database, etc.
