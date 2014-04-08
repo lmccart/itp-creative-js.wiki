@@ -31,7 +31,7 @@ HyperText Markup Language (HTML) is the core language of nearly all Web content.
    <link rel="stylesheet" type="text/css" href="style.css">
    ```
    * Inside style.css, you create CSS rules linking a particular selector to one or more property:value pairs.
-   ```
+   ```css
    selector {
       property: value;
       property: value;
