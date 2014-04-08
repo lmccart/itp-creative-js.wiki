@@ -23,7 +23,7 @@ Please put your name linked to your homework sketch below.
 * JH Moon - [MOQN] (http://moonjunghyun.com/p5js/02/) // [verde](http://verde.io/), [wifeel](http://wifeel.com/en/), [mr-president](http://mr-president.co.uk/), [CreativeApplications](http://www.creativeapplications.net/)
 * Jung Min Hong [homework](http://www.reginahong.com/JS/week2/index.html) - [original](http://paperjs.org/examples/voronoi/)
 * Justin Restauri [Connect the Dots (FAIL: NO DOTS, CONNECTIONS)](http://justinr.me/2014/04/creative-javascript-connect-the-dots/) || [Inspiration #1](http://paperjs.org/examples/chain/) -- [Inspiration #2](http://paperjs.org/examples/path-simplification/)
-* Kate Sukpisan 
+* Kate Sukpisan [Homework](http://www.katevisuth.net/HW02/index.html) - [Original inspiration](http://jeromeetienne.github.io/fireworks.js/examples/renderer_canvas/canvas_example.html) 
 * Gladys Chan [Homework](http://www.bewarehandbag.com/ITP/week2_hw/) - [Inspiration: Meta Balls](http://paperjs.org/examples/meta-balls/) - have trouble getting the connections between the balls to show...
 * Michelle Cortese [Homework](http://itp.nyu.edu/~mc4562/creative-js/galaxyofthings/) - [Inspiration: Zoom Paralax](http://2011.beercamp.com/) - I intend to swap the plain shapes (ellipses and rects) for SVGs of the actual content eventually.
 * Michelle Lin [Homework](http://www.whatthebagel.com/CJ_HW2/index.html) - [Original inspiration](http://jonobr1.github.io/two.js/examples/tween.html)
