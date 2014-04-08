@@ -13,7 +13,7 @@ Please put your name linked to your homework sketch below.
 * [Fletcher Bach] (www.fletcherlearns.com/creativeJavascript/)
 * [Kate Sukpisan] (http://www.katevisuth.net/HW01/index.html)
 * [Valerie Chen] (http://itp.nyu.edu/~vjc258/Creative_Javascript/week1/)
-* [Amanda Gelb] (https://github.com/gelbamanda/CreativeJSHW/tree/Week1Mondrian)
+* [Amanda Gelb] (http://www.amandagelbitp.com/ICanCode/Mondrian/)
 * [Arielle Hein] (http://www.coloringchaos.cc/creativejs/week01/) 
 * [Ben Gullard] (http://www.bengullard.com/sprinkles_sketch/) 
 * [Isi Azu] (http://isiazu.com/js/Snow/)
