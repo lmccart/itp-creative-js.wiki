@@ -62,7 +62,7 @@ HyperText Markup Language (HTML) is the core language of nearly all Web content.
    * A document may contain multiple `<script>` blocks. They are executed in order and constitute one program (you may refer to variables and functions in other blocks).
 * The `<script>` tag also supports a src attribute. This allows you to link to an external .js file. 
 ```html
-<script src="util.js" type="text/javascript"></script>
+<script src="sketch.js" type="text/javascript"></script>
 ```
    * An external file contains pure JS and no `<script>` tags.
    * This allows you to simplify the HTML code and separate the content and behavior.
