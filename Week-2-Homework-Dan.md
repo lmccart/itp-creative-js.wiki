@@ -19,3 +19,5 @@ Please put your name linked to your homework sketch below.
 Amelia Winger-Bearskin [First try](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week2/) three.js.  Can we mix libraries? like Paper.js with Three.js? 
 
 Adrian Sas inspiration: http://sergiomajluf.github.io/p5-experiments/004-bond/
+
+Katie Adee - [space pong port](http://sandbox.katieadee.com/creativejs/SpacePong/) - inspired by [Space Pong] (http://www.chromeexperiments.com/detail/space-pong/?f=)
