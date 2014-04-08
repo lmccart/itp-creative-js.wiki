@@ -1,7 +1,7 @@
 ##HTML
 * Primary task of web browser is to display HTML objects in a window.
 HyperText Markup Language (HTML) is the core language of nearly all Web content. Most of what you see on screen in your browser is described, fundamentally, using HTML. More precisely, HTML is the language that describes the structure and the semantic content of a Web document. 
-* HTML uses a pre-defined set of elements to identify content types. Elements contain one or more "tags" that contain or express content. Tags are surrounded by angle brackets, and the "closing" tag (the one that indicates the end of the content) is prefixed by a forward slash. Some examples include <htmlL, <head>, <body>, <img>, <title>, <p>, <div>, <a>, <br>, <em>, <h1>, <h2>, <canvas>, <embed>.
+* HTML uses a pre-defined set of elements to identify content types. Elements contain one or more "tags" that contain or express content. Tags are surrounded by angle brackets, and the "closing" tag (the one that indicates the end of the content) is prefixed by a forward slash. Some examples include `<html>`, `<head>`, `<body>`, `<img>`, `<title>`, `<p>`, `<div>`, `<a>`, `<br>`, `<em>`, `<h1>`, `<h2>`, `<canvas>`, `<embed>`.
    * http://www.simplehtmlguide.com/cheatsheet.php
    * https://developer.mozilla.org/en-US/docs/Web/HTML
 * document object -- HTML document
