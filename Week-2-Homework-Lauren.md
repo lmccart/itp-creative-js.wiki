@@ -16,7 +16,6 @@ Please put your name linked to your homework sketch below.
 
 * Name - [link to homework](http://url) - [link to original inspiration](http://url) - any comments or questions
 * Amanda Gelb [GearMeUp](http://www.amandagelbitp.com/ICanCode/GearMeUp/) - [inspiration failed me]
-* Arielle Hein
 * Benjamin Gullard [Galaxy Quest](http://www.bengullard.com/stars_sketch/) - [inspiration](http://paperjs.org/examples/nyan-rainbow/)
 * Fletcher Bach
 * Isi Azu
