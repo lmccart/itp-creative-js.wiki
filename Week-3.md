@@ -77,6 +77,14 @@ HyperText Markup Language (HTML) is the core language of nearly all Web content.
    <script type="text/javascript"></script> 
    ```
 
+##Asynchronous JS behavior
+* JS has what is known as an event-driven programming model. Meaning, your program responds to asynchronous events such as mouse and keyboard input. Of course, there is also the the draw loop that is happening constantly and drawing to canvas. These are slightly different models for thinking about running your program.
+* JS is single threaded and synchronous. Generally, the code runs in order and one thing happens at a time. However, a line of code may trigger an asynchronous event, and JS does not wait for each of these events to complete before going onto the next line. Some examples include loading images or JSON, querying an API or database, etc.
+* This is generally dealt with with something called callbacks, functions that you designate to run when another function completes or returns.
+* In p5, there is a function called preload(). preload() comes before setup() and load operations called here are guaranteed to be complete before setup() is called.
+
+
+
 ##Homework
 * [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Week-3-Homework-Lauren)
 * [Section 2, Dan](https://github.com/lmccart/itp-creative-js/wiki/Week-3-Homework-Dan)
