@@ -22,7 +22,7 @@ Please put your name linked to your homework sketch below.
 * Isi Azu
 * Jiwon Yoon
 * JungHyun Moon
-* Jung Min Hong [homework]( )[original](http://paperjs.org/examples/voronoi/)
+* Jung Min Hong [homework]( ) - [original](http://paperjs.org/examples/voronoi/)
 * Justin Restauri 
 * Kate Sukpisan 
 * Gladys Chan
