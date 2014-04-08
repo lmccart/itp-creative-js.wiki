@@ -30,3 +30,4 @@ Please put your name linked to your homework sketch below.
 * Tessa Ndiaye [Homework] (http://tessandiaye.github.io/jeopardy_vs_cooperhewitt/) - [Inspiration: Taxi ‘Jeopardy!’] (https://pbs.twimg.com/media/BIi_byICIAEbkeh.jpg)
 * Tiffany Hewlett [inspiration 1] (http://paperjs.org/examples/candy-crash/), [inspiration 2] (http://paperjs.org/examples/chain/), [homework--link malfunctioning] (http://stu.itp.nyu.edu/creativejavascript/cheetah/sketch.js)
 * Valerie Chen [Homework](http://itp.nyu.edu/~vjc258/Creative_Javascript/week2/) - [Inspiration: Two.js Depth Example](http://jonobr1.github.io/two.js/examples/depths.html)
+* Pedro [Homework](http://onemorepixel.cc/cjs/class02/index.html) - [Inspiration: Harmony by Mr.Doob](http://www.mrdoob.com/#/120/harmony)
