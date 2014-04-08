@@ -15,7 +15,7 @@ Post a link to your running sketch, as well as a link to the piece you used for 
 Please put your name linked to your homework sketch below.
 
 * Name - [link to homework](http://url) - [link to original inspiration](http://url) - any comments or questions
-* Amanda Gelb [GearMeUp](http://www.amandagelbitp.com/ICanCode/GearMeUp/) - [inspiration failed me]
+* Amanda Gelb [GearMeUp](http://www.amandagelbitp.com/ICanCode/GearMeUp/) - [inspiration failed me] (http://bl.ocks.org/mbostock/1353700) (https://www.processing.org/examples/rotate.html)
 * Benjamin Gullard [Galaxy Quest](http://www.bengullard.com/stars_sketch/) - [inspiration](http://paperjs.org/examples/nyan-rainbow/)
 * Fletcher Bach - [Dynamic Logo] (http://fletcherlearns.com/creativeJavascript/generative_logo/)
 * Isi Azu
