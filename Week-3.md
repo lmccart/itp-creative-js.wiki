@@ -15,7 +15,47 @@ HyperText Markup Language (HTML) is the core language of nearly all Web content.
    ```
    * Generally you are working in one window or frame. It is possible to write JS applications that span multiple windows. For these, global variables in one window are not accessible from other windows.
 * There are a few other built-in objects besides document and window, including navigator, history, location, frames[], screen. You don’t need to do much with these now, but just FYI.
-		
+	
+##CSS
+* Web browsers display HTML-structured text styled with Cascading Style Sheets (CSS). HTML defines the content, CSS supplies the presentation.
+* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+* https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started
+* You can set style properties inline using the style attribute. 
+   * Inside the quotes, you place one or more property:value pairs, separated by semicolons.
+   ```html
+   <div style=”width:400px; background:#FF0000; font-size: 18px;”>This is some text.</div>
+   ```
+* Inline style is a good quick fix, but a better way to style an HTML page is to use an external stylesheet file. This lets you keep a better separation between content and presentation and avoid repeating code. 
+   * Create a file like style.css, and link to it in the header of the HTML file.
+   ```html
+   <link rel="stylesheet" type="text/css" href="style.css">
+   ```
+   * Inside style.css, you create CSS rules linking a particular selector to one or more property:value pairs.
+   ```
+   selector {
+      property: value;
+      property: value;
+      property: value;
+   }
+   ```
+   * A selector may be:
+      * A general tag type, specified by p, body, a.
+      * A class, specified by “.” and the name of the class. Classes can be applied to multiple elements in an HTML document.
+      * An id, specified by “#” and the id. IDs should only be applied to one element in an HTML document.
+   ```css
+   <p class="key" id="principal">
+   p {
+     font-size: 14px;
+   }
+   .key {
+     color: green;
+   }
+   #principal {
+     font-weight: bolder;
+   }
+   ```
+   * Selectors can be strung together. They follow the hierarchy of the tree, child rules take precedence over parent rules.
+	
 
 ##Homework
 * [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Week-3-Homework-Lauren)
