@@ -58,10 +58,13 @@ HyperText Markup Language (HTML) is the core language of nearly all Web content.
 
 ##JS
 * JavaScript aids in the presentation of HTML. 
-* You can include JS directly in your HTML file using the <script> tag. 
-   * A document may contain multiple <script> blocks. They are executed in order and constitute one program (you may refer to variables and functions in other blocks).
-* The <script> tag also supports a src attribute. This allows you to link to an external .js file. <script src="util.js"></script>
-   * An external file contains pure JS and no <script> tags.
+* You can include JS directly in your HTML file using the `<script>` tag. 
+   * A document may contain multiple `<script>` blocks. They are executed in order and constitute one program (you may refer to variables and functions in other blocks).
+* The `<script>` tag also supports a src attribute. This allows you to link to an external .js file. 
+```html
+<script src="util.js" type="text/javascript"></script>
+```
+   * An external file contains pure JS and no `<script>` tags.
    * This allows you to simplify the HTML code and separate the content and behavior.
    * If there are multiple files that use the same JS code, you can have the code in one file and link to it from different HTML files, rather than copying it over. It also means your browser can cache these files and not spend time reloading the same code.				
 * JavaScript was the original scripting language of the web and the most common, but there are others. Browsers choose which ones to support. For this reason, it’s a good idea to specify which type of script you are using.		 	 	 		
