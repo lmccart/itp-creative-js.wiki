@@ -21,7 +21,7 @@ Please put your name linked to your homework sketch below.
 * Fletcher Bach
 * Isi Azu
 * Jiwon Yoon [flyballs generator](http://jiwonyoonworks.com/web/flyballs/index.html)
-* JH Moon - [MOQN] (http://moonjunghyun.com/p5js/02/) // [verde](http://verde.io/), [wifeel](http://wifeel.com/en/), [mr-president](http://mr-president.co.uk/), (CreativeApplications)[http://www.creativeapplications.net/]
+* JH Moon - [MOQN] (http://moonjunghyun.com/p5js/02/) // [verde](http://verde.io/), [wifeel](http://wifeel.com/en/), [mr-president](http://mr-president.co.uk/), [CreativeApplications](http://www.creativeapplications.net/)
 * Jung Min Hong [homework](http://www.reginahong.com/JS/week2/index.html) - [original](http://paperjs.org/examples/voronoi/)
 * Justin Restauri 
 * Kate Sukpisan 
