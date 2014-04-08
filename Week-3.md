@@ -111,7 +111,14 @@ var fish = createHTMLImage(“fish.jpg”);
 * This is generally dealt with with something called callbacks, functions that you designate to run when another function completes or returns.
 * In p5, there is a function called preload(). preload() comes before setup() and load operations called here are guaranteed to be complete before setup() is called.
 
-
+##Resources
+* [HTML is not an STD](http://articles.latimes.com/2014/mar/04/business/la-fi-tn-1-10-americans-html-std-study-finds-20140304)
+* [Code Academy - web track](http://www.codecademy.com/tracks/web)
+* [lynda.com HTML tutorial](http://www.lynda.com/HTML-tutorials/HTML-Essential-Training-2012/99326-2.html)
+* [HTML cheatsheet](http://www.simplehtmlguide.com/cheatsheet.php)
+* [Mozilla HTML guide / reference](https://developer.mozilla.org/en-US/docs/Web/HTML)
+* [Mozilla CSS reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
+* [Mozilla CSS guide](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started)
 
 ##Homework
 * [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Week-3-Homework-Lauren)
