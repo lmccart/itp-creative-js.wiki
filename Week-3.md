@@ -98,7 +98,7 @@ var fish = createHTMLImage(“fish.jpg”);
    * `.hide()`
    * `.style()`
 * Accessing elements:
-   * `getID()`
+   * `getId()`
    * `getClass()`
 * Mouse coordinates:
    * `mouseX/Y` relative to canvas
