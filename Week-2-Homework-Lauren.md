@@ -29,4 +29,4 @@ Please put your name linked to your homework sketch below.
 * Michelle Lin [Homework](http://www.whatthebagel.com/CJ_HW2/index.html) - [Original inspiration](http://jonobr1.github.io/two.js/examples/tween.html)
 * Tessa Ndiaye 
 * Tiffany Hewlett 
-* Valerie Chen [Homework](http://itp.nyu.edu/~vjc258/Creative_Javascript/week2/) - [Inspiration](http://jonobr1.github.io/two.js/examples/depths.html)
+* Valerie Chen [Homework](http://itp.nyu.edu/~vjc258/Creative_Javascript/week2/) - [Inspiration: Two.js Depth Example](http://jonobr1.github.io/two.js/examples/depths.html)
