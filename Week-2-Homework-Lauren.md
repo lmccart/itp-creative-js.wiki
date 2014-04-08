@@ -28,5 +28,5 @@ Please put your name linked to your homework sketch below.
 * Michelle Cortese [Homework](http://itp.nyu.edu/~mc4562/creative-js/galaxyofthings/) - [Inspiration: Zoom Paralax](http://2011.beercamp.com/) - I intend to swap the plain shapes (ellipses and rects) for SVGs of the actual content eventually.
 * Michelle Lin [Homework](http://www.whatthebagel.com/CJ_HW2/index.html) - [Original inspiration](http://jonobr1.github.io/two.js/examples/tween.html)
 * Tessa Ndiaye [Homework] (http://tessandiaye.github.io/jeopardy_vs_cooperhewitt/) - [Inspiration: Taxi ‘Jeopardy!’] (https://pbs.twimg.com/media/BIi_byICIAEbkeh.jpg)
-* Tiffany Hewlett 
+* Tiffany Hewlett [inspiration 1] (http://paperjs.org/examples/candy-crash/), [inspiration 2] (http://paperjs.org/examples/chain/), [homework--link malfunctioning] (http://stu.itp.nyu.edu/creativejavascript/cheetah/sketch.js)
 * Valerie Chen [Homework](http://itp.nyu.edu/~vjc258/Creative_Javascript/week2/) - [Inspiration: Two.js Depth Example](http://jonobr1.github.io/two.js/examples/depths.html)
