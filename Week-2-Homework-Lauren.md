@@ -17,7 +17,7 @@ Please put your name linked to your homework sketch below.
 * Name - [link to homework](http://url) - [link to original inspiration](http://url) - any comments or questions
 * Amanda Gelb [GearMeUp](http://www.amandagelbitp.com/ICanCode/GearMeUp/) - [inspiration failed me]
 * Benjamin Gullard [Galaxy Quest](http://www.bengullard.com/stars_sketch/) - [inspiration](http://paperjs.org/examples/nyan-rainbow/)
-* Fletcher Bach
+* Fletcher Bach - [Dynamic Logo] (http://fletcherlearns.com/creativeJavascript/generative_logo/)
 * Isi Azu
 * Jiwon Yoon [flyballs generator](http://jiwonyoonworks.com/web/flyballs/index.html)
 * JH Moon - [MOQN] (http://moonjunghyun.com/p5js/02/) // [verde](http://verde.io/), [wifeel](http://wifeel.com/en/), [mr-president](http://mr-president.co.uk/), [CreativeApplications](http://www.creativeapplications.net/)
