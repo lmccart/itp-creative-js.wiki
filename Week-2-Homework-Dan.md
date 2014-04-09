@@ -20,7 +20,8 @@ Please put your name linked to your homework sketch below.
 * Eojin
 * Inpyo
 * Kang
-* Katie Adee - [space pong port](http://sandbox.katieadee.com/creativejs/SpacePong/) - inspired by [Space Pong] (http://www.chromeexperiments.com/detail/space-pong/?f=)* Leslie
+* Katie Adee - [space pong port](http://sandbox.katieadee.com/creativejs/SpacePong/) - inspired by [Space Pong] (http://www.chromeexperiments.com/detail/space-pong/?f=)
+* Leslie
 * Louise
 * Rafael
 * Sergio
