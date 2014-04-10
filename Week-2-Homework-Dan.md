@@ -26,7 +26,7 @@ Please put your name linked to your homework sketch below.
 * Rafael
 * Sergio
 * Saki
-* Seiya
+* Seiya [balls](http://s5884.com/c/balls/)
 * Sisa
 * Vanessa
 * WoonYung
