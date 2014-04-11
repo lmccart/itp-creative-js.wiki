@@ -24,7 +24,7 @@ Please put your name linked to your homework sketch below.
 * Leslie
 * Louise
 * Rafael
-* Sergio
+* Sergio [Ring trails](http://sergiomajluf.github.io/p5-experiments/006-ripple/) based on D3.js [OMG Particles II](http://bl.ocks.org/mbostock/9539958)
 * Saki
 * Seiya [balls](http://s5884.com/c/balls/)
 * Sisa
