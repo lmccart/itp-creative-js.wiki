@@ -31,5 +31,5 @@ Please put your name linked to your homework sketch below.
 * Vanessa
 * WoonYung [super simple sketch] (http://woonyungchoi.com/creativeJS/week2/)
 * Sharon [vagina](http://unoseistres.com/javascript/vagina/vagina.html)
-* Amelia Winger-Bearskin [First try](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week2/) three.js.  Can we mix libraries? like Paper.js with Three.js? 
+* Amelia Winger-Bearskin [First try](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week2/) three.js.  I had an impossible time trying to use the Paper.js libraries, any advice? links?
 * Adrian Sas: http://sasitp.com/CH/
