@@ -18,7 +18,7 @@ Please put your name linked to your homework sketch below.
 * Alexander
 * Edwin - [Color Circle](http://junglebrains.com/wp/xCRjs/colorCircle/index.html), based on glsl.js ... [Shifting Color](http://greweb.me/glsl.js/examples/helloworld/)
 * Eojin
-* Inpyo
+* Inpyo - [Sound trigger](http://ip-chang.com/p5/week3/), inspired by [interactive particle](http://threejs.org/examples/#canvas_interactive_particles)
 * Kang -[Geometry Choreography](http://166.78.159.144:8080/CJS02_02.html) 
 * Katie Adee - [space pong port](http://sandbox.katieadee.com/creativejs/SpacePong/) - inspired by [Space Pong] (http://www.chromeexperiments.com/detail/space-pong/?f=)
 * Leslie
