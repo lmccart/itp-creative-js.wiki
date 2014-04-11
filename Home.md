@@ -5,10 +5,10 @@
 
 ## Homework
 
-#### Lauren
+Lauren
 * [Week 1](https://github.com/lmccart/itp-creative-js/wiki/Week-1-Homework-Lauren)
 * [Week 2](https://github.com/lmccart/itp-creative-js/wiki/Week-2-Homework-Lauren)
 
-#### Dan
+Dan
 * [Week 1](https://github.com/lmccart/itp-creative-js/wiki/Week-1-Homework-Dan)
 * [Week 2](https://github.com/lmccart/itp-creative-js/wiki/Week-2-Homework-Dan)
