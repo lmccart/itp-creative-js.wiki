@@ -25,7 +25,7 @@ Please put your name linked to your homework sketch below.
 * Louise [Bouncing triangles] (http://itp.nyu.edu/~llf244/CreativeJavascript/Week2/)
 * Rafael
 * Sergio [Ring trails](http://sergiomajluf.github.io/p5-experiments/006-ripple/) based on D3.js [OMG Particles II](http://bl.ocks.org/mbostock/9539958)
-* Saki
+* Saki [many bouncing balls](http://www.sakihayashi.net/?p=1070)
 * Seiya [balls](http://s5884.com/c/balls/)
 * Sisa
 * Vanessa
