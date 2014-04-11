@@ -29,7 +29,7 @@ Please put your name linked to your homework sketch below.
 * Seiya [balls](http://s5884.com/c/balls/)
 * Sisa
 * Vanessa
-* WoonYung
+* WoonYung [super simple sketch] (http://woonyungchoi.com/creativeJS/week2/)
 * Sharon [vagina](http://unoseistres.com/javascript/vagina/vagina.html)
 * Amelia Winger-Bearskin [First try](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week2/) three.js.  Can we mix libraries? like Paper.js with Three.js? 
 * Adrian Sas inspiration: http://sergiomajluf.github.io/p5-experiments/004-bond/
