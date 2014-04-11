@@ -19,7 +19,7 @@ Please put your name linked to your homework sketch below.
 * Louise [Hello bouncing balls](http://itp.nyu.edu/~llf244/CreativeJavascript/Week1/)
 * Rafael [Data art assignment: communism and terrorism in the nyt](http://rafagb.com/cjs/cjs_hw1/)
 * Sergio [Deadliest Bond Movies](http://sergiomajluf.github.io/p5-experiments/004-bond/)
-* Saki [Bouncing Ball](http://sakihayashi.net/homework_creative_javascripts/week_01/)
+* Saki [five Bouncing Ball](http://sakihayashi.net/homework_creative_javascripts/week_02/)
 * Seiya [Bricks Game](http://s5884.com/c/bricks/)
 * Sisa [Had trouble uploading to my FTP - Sorry! Thanks for JSFiddle!](http://jsfiddle.net/JEdVp/1/)
 * Vanessa [Penguin Game] (http://vanessajoho.com/creativeJS/hw1/index.html)
