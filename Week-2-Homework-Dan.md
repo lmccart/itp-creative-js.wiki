@@ -15,7 +15,7 @@ Post a link to your running sketch, as well as a link to the piece you used for 
 Please put your name linked to your homework sketch below.
 
 * Name - [link to homework](http://url) - [link to original inspiration](http://url) - any comments or questions
-* Alexander
+* Alexander [Grid Drawing](file:///Users/alexanderwhitehurst/Documents/Creative%20Javscript/Sublime/index.html) - [gist link](https://gist.github.com/ZanderWhitehurst/10480873)  
 * Edwin - [Color Circle](http://junglebrains.com/wp/xCRjs/colorCircle/index.html), based on glsl.js ... [Shifting Color](http://greweb.me/glsl.js/examples/helloworld/)
 * Eojin
 * Inpyo - [Sound trigger](http://ip-chang.com/p5/week3/), inspired by [interactive particle](http://threejs.org/examples/#canvas_interactive_particles)
