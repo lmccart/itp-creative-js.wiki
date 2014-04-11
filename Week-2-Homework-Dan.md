@@ -19,7 +19,7 @@ Please put your name linked to your homework sketch below.
 * Edwin
 * Eojin
 * Inpyo
-* Kang
+* Kang -[Geometry Choreography](http://166.78.159.144:8080/CJS02_02.html) 
 * Katie Adee - [space pong port](http://sandbox.katieadee.com/creativejs/SpacePong/) - inspired by [Space Pong] (http://www.chromeexperiments.com/detail/space-pong/?f=)
 * Leslie
 * Louise
