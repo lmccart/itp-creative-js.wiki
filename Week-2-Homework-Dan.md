@@ -30,6 +30,6 @@ Please put your name linked to your homework sketch below.
 * Sisa
 * Vanessa
 * WoonYung
-* Sharon
+* Sharon [vagina](http://unoseistres.com/javascript/vagina/vagina.html)
 * Amelia Winger-Bearskin [First try](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week2/) three.js.  Can we mix libraries? like Paper.js with Three.js? 
 * Adrian Sas inspiration: http://sergiomajluf.github.io/p5-experiments/004-bond/
