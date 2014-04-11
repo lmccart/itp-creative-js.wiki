@@ -16,7 +16,7 @@ Please put your name linked to your homework sketch below.
 
 * Name - [link to homework](http://url) - [link to original inspiration](http://url) - any comments or questions
 * Alexander
-* Edwin
+* Edwin - [Color Circle](http://junglebrains.com/wp/xCRjs/colorCircle/index.html), based on glsl.js ... [Shifting Color](http://greweb.me/glsl.js/examples/helloworld/)
 * Eojin
 * Inpyo
 * Kang -[Geometry Choreography](http://166.78.159.144:8080/CJS02_02.html) 
