@@ -22,7 +22,7 @@ Please put your name linked to your homework sketch below.
 * Kang -[Geometry Choreography](http://166.78.159.144:8080/CJS02_02.html) 
 * Katie Adee - [space pong port](http://sandbox.katieadee.com/creativejs/SpacePong/) - inspired by [Space Pong] (http://www.chromeexperiments.com/detail/space-pong/?f=)
 * Leslie
-* Louise [Bouncing triangles] (http://itp.nyu.edu/~llf244/CreativeJavascript/Week2/)
+* Louise [Bouncing triangles] (http://itp.nyu.edu/~llf244/CreativeJavascript/Week2/) [Inspiration/webaudio api getting started tutoria] (http://www.html5rocks.com/en/tutorials/webaudio/intro/) [and old nature of code sketch](http://itp.nyu.edu/~llf244/Louisefoo/?p=2485)
 * Rafael
 * Sergio [Ring trails](http://sergiomajluf.github.io/p5-experiments/006-ripple/) based on D3.js [OMG Particles II](http://bl.ocks.org/mbostock/9539958)
 * Saki [many bouncing balls](http://www.sakihayashi.net/?p=1070)
