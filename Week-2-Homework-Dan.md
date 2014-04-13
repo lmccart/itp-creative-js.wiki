@@ -28,7 +28,7 @@ Please put your name linked to your homework sketch below.
 * Saki [many bouncing balls](http://www.sakihayashi.net/?p=1070)
 * Seiya [balls](http://s5884.com/c/balls/)
 * Sisa
-* Vanessa
+* Vanessa [Galaxy of things] (http://vanessajoho.com/creativeJS/hw2/galaxyofthings/index.html)
 * WoonYung [super simple sketch] (http://woonyungchoi.com/creativeJS/week2/)
 * Sharon [vagina](http://unoseistres.com/javascript/vagina/vagina.html)
 * Amelia Winger-Bearskin [First try](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week2/) three.js.  I had an impossible time trying to use the Paper.js libraries, any advice? links?
