@@ -3,4 +3,4 @@ Create a sketch that incorporates other HTML elements in addition to the canvas.
 ##Homework links
 Please put your name linked to your homework sketch below.
 
-* Name - [link to homework](http://url) - any comments or questions
+* Michelle - [HTML/CSS Responsive Thing Galaxy](http://itp.nyu.edu/~mc4562/creative-js/galaxyofthings/)
