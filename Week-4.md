@@ -52,13 +52,19 @@
     ```
 * JSON.stringify and JSON.parse are often used for passing data through a communication channel, like a socket, for example. It works within a JS file, but when loading external files, you will need to use the XMLHttpRequest  (loadJSON function in p5).
 * preload() - loadJSON() example
+* https://developer.mozilla.org/en-US/docs/JSO
 
 
 ##Callbacks, passing functions
 
 
 ##Using external APIs
-
+* http://openweathermap.org/API
+* http://developer.nytimes.com/
+* http://www.theguardian.com/open-platform
+* https://www.flickr.com/services/api/
+* http://web.mta.info/developers/developer-data-terms.html#data
+* http://en.wikipedia.org/wiki/List_of_open_APIs
 
 ##Homework
 * [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Proposal-Lauren)
