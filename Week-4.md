@@ -56,6 +56,42 @@
 
 
 ##Callbacks, passing functions
+* Using `preload()` makes the program wait until everything is loaded, but if this is not necessary, you could also use a callback. This lets your program load and begin running even before all data is loaded.
+* Remember, in JS *functions are first-class objects*, meaning they can be used just like objects since they are objects. They can be stored in variables, passed as arguments to functions, created within functions, and returned from functions.
+* Also remember, these are identical:
+   ```
+   var doStuff = function() {};
+   function doStuff() {}
+   ```
+* A callback function (or higher-order function), is a function that is passed to another function (let’s call this other function “otherFunction”) as a parameter, and the callback function is called (executed) inside otherFunction. 
+* A callback function is essentially a pattern (an established solution to a common problem), and therefore, the use of a callback function is also known as a callback pattern.
+DOM example from last week:
+   ```javascript
+   var elt;
+   elt = createHTML(“hello world”);
+   elt.mousePressed(changeText);
+
+   function changeText() {
+      elt.html(“goodbye world”);
+   }
+   ```
+ 
+* Example using setTimeout:
+   ```   
+   function callback() {
+      console.log("Done!");
+   }
+   setTimeout(callback, 5000);
+   ```
+
+* You can also pass a callback function in without naming it. This is called an anonymous function.
+   ```
+   var elt;
+   elt = createHTML(“hello world”);
+   elt.mousePressed(function() {
+      elt.html(“goodbye world”);
+   });
+   ```
 
 
 ##Using external APIs
