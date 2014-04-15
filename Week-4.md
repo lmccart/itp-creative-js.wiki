@@ -10,7 +10,7 @@
 * JSON is a data-interchange format.  It closely resembles a subset of Javascript syntax, although it is not a strict subset. 
 * JSON is often used in creating JS applications to store data.
 * JSON is capable of representing numbers, booleans, strings, null, and arrays (ordered sequences of values) and objects (string-value mappings) composed of these values (or of other arrays and objects).  It doesn't natively represent more complex data types like functions, regular expressions, dates, etc.
-```
+   ```
    {
     "firstName": "John",
     "lastName": "Smith",
@@ -34,8 +34,8 @@
     "gender":{
          "type":"male"
     }
-}
-```
+   }
+   ```
 * There is a JSON object in JS.
     * JSON.stringify() -- serializes a JS object, creating a JSON string
     ```
