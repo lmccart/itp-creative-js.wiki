@@ -1,8 +1,41 @@
-
 ##Loading external files
-
+* JS is single threaded and synchronous, however there are asynchronous functions used that make the program flow faster. Loading images, external files, and URLs are generally handled by async functions.
+* preload() - loadImage() example
+* preload() - loadStrings() example
+* FYI: [XMLHttpRequest](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest)
+    * API used to retrieve data from other URLs/files without requiring a page reload. It can load file types besides XML, including JSON and plain text.
+    * An XMLHttpRequest is used behind the scenes in functions like loadJSON, loadXML, and loadStrings.
 
 ##JSON
+* JSON is a data-interchange format.  It closely resembles a subset of Javascript syntax, although it is not a strict subset. 
+* JSON is often used in creating JS applications to store data.
+* JSON is capable of representing numbers, booleans, strings, null, and arrays (ordered sequences of values) and objects (string-value mappings) composed of these values (or of other arrays and objects).  It doesn't natively represent more complex data types like functions, regular expressions, dates, etc.
+   ```
+   {
+    "firstName": "John",
+    "lastName": "Smith",
+    "age": 25,
+    "address": {
+        "streetAddress": "21 2nd Street",
+        "city": "New York",
+        "state": "NY",
+        "postalCode": "10021"
+    },
+    "phoneNumber": [
+        {
+            "type": "home",
+            "number": "212 555-1234"
+        },
+        {
+            "type": "fax",
+            "number": "646 555-4567"
+        }
+    ],
+    "gender":{
+         "type":"male"
+    }
+}
+```
 
 ##Callbacks, passing functions
 
