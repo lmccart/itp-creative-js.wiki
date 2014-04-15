@@ -6,7 +6,7 @@ Please put your name linked to your homework sketch below.
 * Michelle - [HTML/CSS Responsive Thing Galaxy](http://itp.nyu.edu/~mc4562/creative-js/galaxyofthings/)
 * Amanda Gelb - [HTML/CSS Cooper Hewitt Collection](http://www.amandagelbitp.com/ICanCode/CooperHewitt/)
 * Kate Sukpisan - [HTML/CSS Travel Forecast](http://www.katevisuth.net/the_next_stop_is/the_next_stop_is.html)
-* Regina Hong - [drawing is fun](http://www.amandagelbitp.com/ICanCode/CooperHewitt/)http://reginahong.com/JS/week3/index.html/)
+* Regina Hong - [drawing is fun](http://www.amandagelbitp.com/ICanCode/CooperHewitt/)http://reginahong.com/JS/week3/index.html)
 
 
 
