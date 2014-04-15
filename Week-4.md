@@ -36,8 +36,25 @@
     }
 }
 ```
+* There is a JSON object in JS.
+    * JSON.stringify() -- serializes a JS object, creating a JSON string
+    ```
+    var foo = {};
+    foo.bar = "new property";
+    foo.baz = 3;
+    var JSONfoo = JSON.stringify(foo);
+    print(foo);
+    print(JSONfoo);
+    JSON.parse() -- parses a JSON string, creating a JS object
+    var backToFoo = JSON.parse(JSONfoo);
+    print(backToFoo);
+    ```
+* JSON.stringify and JSON.parse are often used for passing data through a communication channel, like a socket, for example. It works within a JS file, but when loading external files, you will need to use the XMLHttpRequest  (loadJSON function in p5).
+* preload() - loadJSON() example
+
 
 ##Callbacks, passing functions
+
 
 ##Using external APIs
 
