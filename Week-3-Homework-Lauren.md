@@ -14,3 +14,4 @@ Please put your name linked to your homework sketch below.
 * Fletcher - [The Stack, Visualized] (http://fletcherlearns.com/creativeJavascript/pltjs-master/aamunch.html)
 * Arielle - [HTML/CSS] (http://coloringchaos.cc/creativejs/week3/)
 * Isi - [HTML/CSS + Javascript](http://isiazu.com/js/tut/)
+* Rosalie - [HTML/CSS + Javascript](http://www.rosalieyu.com/)
