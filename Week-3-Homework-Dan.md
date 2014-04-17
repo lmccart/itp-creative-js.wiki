@@ -7,7 +7,7 @@ Please put your name linked to your homework sketch below.
 * Amanda Gelb - [HTTP/CSS Cooper Hewitt Collection](http://www.amandagelbitp.com/ICanCode/CooperHewitt/) 
 * Adrian
 * Alexander
-* Amelia  made for an interactive 2 year interactive dance project "ETLE" I recently joined [too bad all they got was my homework](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week3/)
+* Amelia--->made for an interactive 2 year interactive dance project "ETLE" I recently joined [too bad all they got was my homework](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week3/)
 * Edwin
 * Eojin
 * Inpyo
