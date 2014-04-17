@@ -15,3 +15,4 @@ Please put your name linked to your homework sketch below.
 * Arielle - [HTML/CSS] (http://coloringchaos.cc/creativejs/week3/)
 * Isi - [HTML/CSS + Javascript](http://isiazu.com/js/tut/)
 * Rosalie - [HTML/CSS + p5.js logo animation](http://www.rosalieyu.com/)
+* Michelle Lin - [HTML/CSS homework](http://www.whatthebagel.com/CJ_HW3/CJ_HW3/)
