@@ -12,7 +12,7 @@ Please put your name linked to your homework sketch below.
 * Eojin
 * Inpyo
 * Kang
-* Katie
+* Katie [Million Dollar Sweepstakes](http://sandbox.katieadee.com/creativejs/win1m/) - Took me way to long to remember  context(canvas); 
 * Leslie
 * Louise 
 * Rafael
