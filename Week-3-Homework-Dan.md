@@ -16,7 +16,7 @@ Please put your name linked to your homework sketch below.
 * Leslie
 * Louise 
 * Rafael[look around your location to the sound of locked by four tet (sound not included!)] (http://www.rafagb.com/cjs/cjs3/)
-* Sergio 
+* Sergio Using JS to get and set content from html elements in a page. Play with the [timeline](http://discover-ed.com/test/) moving around, double clicking, and so on.
 * Saki [a ball with gravity within a canvas with gravity](http://sakihayashi.net/homework_creative_javascripts/week_03/)
 * Seiya [Canvases in Canvases in a Canvas](http://s5884.com/c/canvases/)
 * Sisa
