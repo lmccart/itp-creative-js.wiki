@@ -15,7 +15,7 @@ Please put your name linked to your homework sketch below.
 * Katie [Million Dollar Sweepstakes](http://sandbox.katieadee.com/creativejs/win1m/) - Took me way to long to remember  context(canvas); 
 * Leslie
 * Louise 
-* Rafael
+* Rafael[look around your location to the sound of locked by four tet (sound not included!)] (http://www.rafagb.com/cjs/cjs3/)
 * Sergio 
 * Saki [a ball with gravity within a canvas with gravity](http://sakihayashi.net/homework_creative_javascripts/week_03/)
 * Seiya [Canvases in Canvases in a Canvas](http://s5884.com/c/canvases/)
