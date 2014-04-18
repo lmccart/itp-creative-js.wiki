@@ -18,7 +18,7 @@ Please put your name linked to your homework sketch below.
 * Rafael
 * Sergio 
 * Saki
-* Seiya 
+* Seiya [Canvases in Canvases in a Canvas](http://s5884.com/c/canvases/)
 * Sisa
 * Vanessa
 * WoonYung 
