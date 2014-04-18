@@ -20,6 +20,6 @@ Please put your name linked to your homework sketch below.
 * Saki [a ball with gravity within a canvas with gravity](http://sakihayashi.net/homework_creative_javascripts/week_03/)
 * Seiya [Canvases in Canvases in a Canvas](http://s5884.com/c/canvases/)
 * Sisa
-* Vanessa
+* Vanessa [(m)eatLess - this is my thesis which is still in its working stages] (http://vanessajoho.com/Thesis/MeatLess/webApp/rimo.html)
 * WoonYung [eyeballs again] (http://woonyungchoi.com/creativeJS/week3/)
 * Sharon [comic test](http://unoseistres.com/javascript/comic/comic.html) - FAILED :/ the button gives me a frame at a time rather than just looping the animation  
