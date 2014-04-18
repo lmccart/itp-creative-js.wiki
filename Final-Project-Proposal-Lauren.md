@@ -9,3 +9,21 @@ Link below to your final project proposal. It's up to you to best present your i
 * Visual documentation -- drawings, videos, images, code sketches, etc
 * Links to references, inspiration and source material
 * Questions for the class, unresolved aspects
+
+* Name - [link to homework](http://) - [link to original inspiration](http://) - any comments or questions
+* Amanda Gelb
+* Arielle Hein
+* Benjamin Gullard
+* Fletcher Bach
+* Isi Azu
+* Jiwon Yoon
+* JungHyun Moon
+* Jung Min Hong
+* Justin Restauri
+* Kate Sukpisan
+* Gladys Chan
+* Michelle Cortese
+* Michelle Lin
+* Tessa Ndiaye
+* Tiffany Hewlett
+* Valerie Chen
