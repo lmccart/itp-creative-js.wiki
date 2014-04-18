@@ -11,7 +11,25 @@ Link below to your final project proposal. It's up to you to best present your i
 * Questions for the class, unresolved aspects
 
 ### April 25
+* Adrian
+* Amelia
+* Edwin
+* Inpyo
+* Kang
+* Sergio 
+* Seiya
+* Vanessa
+* Sharon 
 
 ### May 2
+* Louise 
+* Alexander
+* WoonYung 
+* Sisa
+* Saki
+* Rafael
+* Katie 
+* Eojin
+* Leslie
 
 
