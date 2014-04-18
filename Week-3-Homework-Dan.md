@@ -8,7 +8,7 @@ Please put your name linked to your homework sketch below.
 * Adrian  http://sasitp.com/htmlmanipulation
 * Alexander
 * Amelia--->made for a 2 year interactive dance project "ETLE" I recently joined [too bad all they got was my homework](http://www.inventioninbrooklyn.com/processing/creative%20JavaScript/week3/)
-* Edwin
+* Edwin [Cuckoo Reminder Mobile](http://junglebrains.com/wp/testing/CukooReminder_Mobile/) - Rest HTTP Post for a Physical Cuckoo Clock
 * Eojin
 * Inpyo
 * Kang  [Spiky](http://166.78.159.144:8080/index.html) - Try to make a lightbox effect
@@ -21,5 +21,5 @@ Please put your name linked to your homework sketch below.
 * Seiya [Canvases in Canvases in a Canvas](http://s5884.com/c/canvases/)
 * Sisa
 * Vanessa
-* WoonYung [Eyeballs again] (http://woonyungchoi.com/creativeJS/week3/)
+* WoonYung 
 * Sharon [comic test](http://unoseistres.com/javascript/comic/comic.html) - FAILED :/ the button gives me a frame at a time rather than just looping the animation  
