@@ -11,7 +11,7 @@ Please put your name linked to your homework sketch below.
 * Edwin
 * Eojin
 * Inpyo
-* Kang  [Spiky](http://sandbox.katieadee.com/creativejs/win1m/) - Try to make a lightbox effect
+* Kang  [Spiky](http://166.78.159.144:8080/index.html) - Try to make a lightbox effect
 * Katie [Million Dollar Sweepstakes](http://sandbox.katieadee.com/creativejs/win1m/) - Took me way to long to remember  context(canvas); 
 * Leslie
 * Louise 
