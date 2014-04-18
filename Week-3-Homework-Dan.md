@@ -17,7 +17,7 @@ Please put your name linked to your homework sketch below.
 * Louise 
 * Rafael
 * Sergio 
-* Saki
+* Saki [a ball with gravity within a canvas with gravity](http://sakihayashi.net/homework_creative_javascripts/week_03/)
 * Seiya [Canvases in Canvases in a Canvas](http://s5884.com/c/canvases/)
 * Sisa
 * Vanessa
