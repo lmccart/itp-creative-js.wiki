@@ -101,6 +101,7 @@ DOM example from last week:
 * https://www.flickr.com/services/api/
 * http://web.mta.info/developers/developer-data-terms.html#data
 * http://en.wikipedia.org/wiki/List_of_open_APIs
+* https://gist.github.com/afeld/4952991
 
 ##Homework
 * [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Proposal-Lauren)
