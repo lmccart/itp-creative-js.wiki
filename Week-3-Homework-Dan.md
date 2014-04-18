@@ -21,5 +21,5 @@ Please put your name linked to your homework sketch below.
 * Seiya [Canvases in Canvases in a Canvas](http://s5884.com/c/canvases/)
 * Sisa
 * Vanessa
-* WoonYung 
+* WoonYung [eyeballs again] (http://woonyungchoi.com/creativeJS/week3/)
 * Sharon [comic test](http://unoseistres.com/javascript/comic/comic.html) - FAILED :/ the button gives me a frame at a time rather than just looping the animation  
