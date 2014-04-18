@@ -10,7 +10,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Links to references, inspiration and source material
 * Questions for the class, unresolved aspects
 
-####Links
+###Proposals
 
 * Name - [link to homework](http://) - [link to original inspiration](http://) - any comments or questions
 * Amanda Gelb
