@@ -22,4 +22,4 @@ Please put your name linked to your homework sketch below.
 * Sisa
 * Vanessa
 * WoonYung 
-* Sharon 
+* Sharon [comic test](http://unoseistres.com/javascript/comic/comic.html) - FAILED :/ the button gives me a frame at a time rather than just looping the animation  
