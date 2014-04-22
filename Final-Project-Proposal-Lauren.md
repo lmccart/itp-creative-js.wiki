@@ -17,7 +17,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Justin Restauri - [Wall of Sound](https://docs.google.com/presentation/d/1_-sgjEihP6N6bv4XnOH-3q-LoKVm0M8grDKAFU8rS74/edit?usp=sharing)
 * Gladys Chan
 * Michelle Cortese
-* Michelle Lin
+* Michelle Lin - [_Untitled_](http://www.whatthebagel.com/2014/04/22/creative-javascript-final-project-proposal/)
 * Pedro Galvao Cesar de Oliveira 
 * Tessa Ndiaye
 * Tiffany Hewlett - [bodyRef](https://docs.google.com/document/d/1Q91VVRSwYHvzrcY6Sa1BWr8jXwDJVqM-lkwDcRb4SRg/edit?usp=sharing)
