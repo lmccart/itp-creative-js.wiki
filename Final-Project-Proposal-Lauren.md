@@ -17,14 +17,17 @@ Link below to your final project proposal. It's up to you to best present your i
 * Arielle Hein
 * Ben Gullard - [Drop the Mic App, by Benye](http://cargocollective.com/bengullard/Drop-the-Mic-App-in-Javascript)
 * Fletcher Bach
+* Rosalie Yu
 * Isi Azu
 * Jiwon Yoon - [Sound controller + visualization](http://www.jiwonyoonworks.com/?p=493)
 * JungHyun Moon
+
 * Jung Min Hong
 * Justin Restauri
 * Gladys Chan
 * Michelle Cortese
 * Michelle Lin
+* Pedro Galvao Cesar de Oliveira 
 * Tessa Ndiaye
 * Tiffany Hewlett - [bodyRef](https://docs.google.com/document/d/1Q91VVRSwYHvzrcY6Sa1BWr8jXwDJVqM-lkwDcRb4SRg/edit?usp=sharing)
 * Valerie Chen
