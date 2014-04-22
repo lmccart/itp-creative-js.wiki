@@ -15,7 +15,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Name - [link to homework](http://) - [link to original inspiration](http://) - any comments or questions
 * Amanda Gelb [https://docs.google.com/document/d/1CdJGXw0TsIh2IFXJOmHkWs4CR0YJoTFcHf8AIaY7Of8/edit?usp=sharing]
 * Arielle Hein
-* Benjamin Gullard
+* Ben Gullard - [Drop the Mic App, by Benye](http://cargocollective.com/bengullard/Drop-the-Mic-App-in-Javascript)
 * Fletcher Bach
 * Isi Azu
 * Jiwon Yoon
