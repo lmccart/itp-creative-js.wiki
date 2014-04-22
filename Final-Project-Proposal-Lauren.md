@@ -13,7 +13,7 @@ Link below to your final project proposal. It's up to you to best present your i
 ###Proposals
 
 * Name - [link to homework](http://) - [link to original inspiration](http://) - any comments or questions
-* Amanda Gelb & Kate Sukpisan [Live Art! Interactive Music Video](http://bit.ly/1nDKcNW)
+* Amanda Gelb & Kate Sukpisan [Live Art!  An Interactive Music Video](http://bit.ly/1nDKcNW)
 * Arielle Hein
 * Ben Gullard - [Drop the Mic App, by Benye](http://cargocollective.com/bengullard/Drop-the-Mic-App-in-Javascript)
 * Fletcher Bach
