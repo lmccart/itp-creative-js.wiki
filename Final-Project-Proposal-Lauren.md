@@ -1,4 +1,4 @@
-Your final project is a three week assignment to be completed in two stages (proposal and implementation). Proposals presentations will be next week, Tuesday, April 22. Plan for about 5 minutes of presentation and 5 minutes of feedback. Final project presentations will be Tuesday, May 6.
+Your final project is a three week assignment to be completed in two stages (proposal and implementation). Proposals presentations will be next week, Tuesday, April 22. Plan for about 3 minutes of presentation and 3 minutes of feedback. Final project presentations will be Tuesday, May 6.
 
 The final project should be a creative project that builds off of or is inspired by the concepts we've covered this semester. You should feel free to think non-traditionally, final projects do not need to be screen-based or even involve programming. You don't need to use p5.js. You don't need to use JS, but as the class is called creative javascript, you better find a creative way not to use it. :) You may work together.
 
