@@ -26,5 +26,5 @@ Link below to your final project proposal. It's up to you to best present your i
 * Michelle Cortese
 * Michelle Lin
 * Tessa Ndiaye
-* Tiffany Hewlett
+* Tiffany Hewlett - [bodyRef](https://docs.google.com/document/d/1Q91VVRSwYHvzrcY6Sa1BWr8jXwDJVqM-lkwDcRb4SRg/edit?usp=sharing)
 * Valerie Chen
