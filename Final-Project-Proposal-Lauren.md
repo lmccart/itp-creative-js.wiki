@@ -13,7 +13,7 @@ Link below to your final project proposal. It's up to you to best present your i
 ###Proposals
 
 * Name - [link to homework](http://) - [link to original inspiration](http://) - any comments or questions
-* Amanda Gelb [https://docs.google.com/document/d/1CdJGXw0TsIh2IFXJOmHkWs4CR0YJoTFcHf8AIaY7Of8/edit?usp=sharing]
+* Amanda Gelb & Kate Sukpisan [https://docs.google.com/document/d/1CdJGXw0TsIh2IFXJOmHkWs4CR0YJoTFcHf8AIaY7Of8/edit?usp=sharing]
 * Arielle Hein
 * Ben Gullard - [Drop the Mic App, by Benye](http://cargocollective.com/bengullard/Drop-the-Mic-App-in-Javascript)
 * Fletcher Bach
@@ -22,7 +22,6 @@ Link below to your final project proposal. It's up to you to best present your i
 * JungHyun Moon
 * Jung Min Hong
 * Justin Restauri
-* Kate Sukpisan
 * Gladys Chan
 * Michelle Cortese
 * Michelle Lin
