@@ -18,7 +18,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Ben Gullard - [Drop the Mic App, by Benye](http://cargocollective.com/bengullard/Drop-the-Mic-App-in-Javascript)
 * Fletcher Bach
 * Isi Azu
-* Jiwon Yoon
+* Jiwon Yoon - [Sound controller + visualization](http://www.jiwonyoonworks.com/?p=493)
 * JungHyun Moon
 * Jung Min Hong
 * Justin Restauri
