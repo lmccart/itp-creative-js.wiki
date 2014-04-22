@@ -21,7 +21,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Pedro Galvao Cesar de Oliveira 
 * Tessa Ndiaye
 * Tiffany Hewlett - [bodyRef](https://docs.google.com/document/d/1Q91VVRSwYHvzrcY6Sa1BWr8jXwDJVqM-lkwDcRb4SRg/edit?usp=sharing)
-* Valerie Chen
+* Valerie Chen - [Browser Cuckoo](http://stu.itp.nyu.edu/~vjc258/valeriejeanblog/)
 
 ####May 2
 * Amanda Gelb & Kate Sukpisan [Live Art!  An Interactive Music Video](http://bit.ly/1nDKcNW)
