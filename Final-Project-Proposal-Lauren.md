@@ -12,24 +12,23 @@ Link below to your final project proposal. It's up to you to best present your i
 
 ###Proposals
 
-####April 29
+####April 22
 * Jung Min Hong - [Telephone Pictionary game](https://docs.google.com/a/nyu.edu/document/d/1CMqx98ONnsreORpxkg0cM-BdUdTxbAJMrkKDDClBtR8/edit)
 * Justin Restauri - [Wall of Sound](https://docs.google.com/presentation/d/1_-sgjEihP6N6bv4XnOH-3q-LoKVm0M8grDKAFU8rS74/edit?usp=sharing)
-* Gladys Chan
 * Michelle Cortese
 * Michelle Lin - [_Untitled_](http://www.whatthebagel.com/2014/04/22/creative-javascript-final-project-proposal/)
-* Pedro Galvao Cesar de Oliveira 
 * Tessa Ndiaye
 * Tiffany Hewlett - [bodyRef](https://docs.google.com/document/d/1Q91VVRSwYHvzrcY6Sa1BWr8jXwDJVqM-lkwDcRb4SRg/edit?usp=sharing)
 * Valerie Chen - [Browser Cuckoo](http://stu.itp.nyu.edu/~vjc258/valeriejeanblog/)
+* Fletcher Bach
 
 ####May 2
 * Amanda Gelb & Kate Sukpisan [Live Art!  An Interactive Music Video](http://bit.ly/1nDKcNW)
 * Arielle Hein - [Ocean Cleanup (Online)] (https://docs.google.com/a/nyu.edu/document/d/1xyF2vzWLNIH6XRACSwoTV3a8S0oqc9_cvNEBE55xLnM/edit)
 * Ben Gullard - [Drop the Mic App, by Benye](http://cargocollective.com/bengullard/Drop-the-Mic-App-in-Javascript)
-* Fletcher Bach
 * Rosalie Yu - [Interactive Photography](http://www.rosalieyu.com/?p=978)
 * Isi Azu
 * Jiwon Yoon - [Sound controller + visualization](http://www.jiwonyoonworks.com/?p=493)
 * JungHyun Moon
-
+* Pedro Galvao Cesar de Oliveira 
+* Gladys Chan
