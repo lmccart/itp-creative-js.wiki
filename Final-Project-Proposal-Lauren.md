@@ -14,7 +14,7 @@ Link below to your final project proposal. It's up to you to best present your i
 
 ####April 29
 * Jung Min Hong
-* Justin Restauri
+* Justin Restauri - [Wall of Sound](https://docs.google.com/presentation/d/1_-sgjEihP6N6bv4XnOH-3q-LoKVm0M8grDKAFU8rS74/edit?usp=sharing)
 * Gladys Chan
 * Michelle Cortese
 * Michelle Lin
