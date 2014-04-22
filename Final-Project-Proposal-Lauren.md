@@ -28,9 +28,8 @@ Link below to your final project proposal. It's up to you to best present your i
 * Arielle Hein - [Ocean Cleanup (Online)] (https://docs.google.com/a/nyu.edu/document/d/1xyF2vzWLNIH6XRACSwoTV3a8S0oqc9_cvNEBE55xLnM/edit)
 * Ben Gullard - [Drop the Mic App, by Benye](http://cargocollective.com/bengullard/Drop-the-Mic-App-in-Javascript)
 * Fletcher Bach
-* Rosalie Yu
+* Rosalie Yu - [Interactive Photography](http://www.rosalieyu.com/?p=978)
 * Isi Azu
 * Jiwon Yoon - [Sound controller + visualization](http://www.jiwonyoonworks.com/?p=493)
 * JungHyun Moon
-
 
