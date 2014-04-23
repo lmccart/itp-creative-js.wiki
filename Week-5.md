@@ -1,5 +1,5 @@
 
-## Instance Mode
+## Global and Instance Mode
 
 Until now, we've been declaring everything in the "global" context (note the global context is actually the [window object](https://developer.mozilla.org/en-US/docs/Web/API/Window)).  In p5 lingo, we refer to this as "global mode".
 
@@ -18,7 +18,7 @@ function draw() {
 }
 ```
 
-While this is convenient (and friendlier) it's important to note that this can lead to problems or confusion down the road when mixing other JS libraries or trying to embed multiple p5 sketches on the same page.  A safer, more advanced methodology is to create a p5 sketch as an object "instance".  This "namespaces" your sketch under a particular variable. In other words, we'll have an object (called say `myp5`) that stores a reference to a p5 sketch.  Anything related to that sketch can therefore be called with dot syntax, i.e. `myp5.background(0);`.   This is referred to as p5 "instance mode".
+While this is convenient (and friendlier) it's important to note that this can lead to problems and confusion down the road when mixing other JS libraries or trying to embed multiple p5 sketches on the same page.  A safer, more advanced methodology is to create a p5 sketch as an object "instance".  This "namespaces" your sketch under a particular variable. In other words, we'll have an object (called say `myp5`) that stores a reference to a p5 sketch.  Anything related to that sketch can therefore be called with dot syntax, i.e. `myp5.background(0);`.   This is referred to as p5 "instance mode".
 
 The syntax for instance mode looks like the following (the sketch below is identical to the above example):
 
@@ -61,9 +61,10 @@ var s = function( sketch ) {
 `s` is a function that takes one argument, a `sketch` object.  What does that function do?  It attaches other variables and methods to that `sketch`. 
 
 ```
+var s = function( sketch ) {
   sketch.setup = function() {
-
   }
+}
 ```
 
 Those functions have their own context, yet have access to anything declared around them as well.
