@@ -3,6 +3,7 @@
 * [Week 2](https://github.com/lmccart/itp-creative-js/wiki/Week-2)
 * [Week 3](https://github.com/lmccart/itp-creative-js/wiki/Week-3)
 * [Week 4](https://github.com/lmccart/itp-creative-js/wiki/Week-4)
+* [Week 5](https://github.com/lmccart/itp-creative-js/wiki/Week-5)
 
 ## Homework
 
