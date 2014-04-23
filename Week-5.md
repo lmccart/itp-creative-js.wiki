@@ -82,7 +82,46 @@ var s = function( sketch ) {
 
 This is what is known as a [closure](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures), one of the more powerful features of functional programming languages like JavaScript.  
 
+## Anonymous Instance
 
+As we've seen with JavaScript, anytime we pass a function into another function is an opportunity to declare that function anonymously.  Here is how we wrote it above.
+
+```
+var s = function( sketch) {
+   // empty
+}
+var myp5 = new p5(s);
+```
+
+And now without a separate variable holding onto `s` for us.
+
+```
+var myp5 = new p5( function( sketch ) {
+  // empty
+});
+```
+
+Now with everything filled in, it looks like:
+
+```
+var myp5 = new p5( function( sketch ) {
+
+  var x = 100; 
+  var y = 100;
+
+  sketch.setup = function() {
+    sketch.createCanvas(200, 200);
+  };
+
+  sketch.draw = function() {
+    sketch.background(0);
+    sketch.fill(255);
+    sketch.rect(x,y,50,50);
+  }
+});
+```
+
+If you find this syntax confusing, congratulations you are a human being.  Yes, less typing is involved, but for clarity, you'll see all of the week 5 examples written the slightly more long-form way.
 
 
 
