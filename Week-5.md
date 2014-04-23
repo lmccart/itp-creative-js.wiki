@@ -123,6 +123,11 @@ var myp5 = new p5( function( sketch ) {
 
 If you find this syntax confusing, congratulations you are a human being.  Yes, less typing is involved, but for clarity, you'll see all of the week 5 examples written the slightly more long-form way.
 
+## Attaching p5 instance to canvas or div
+
+## Other JS libraries
+
+## HTML5 Video and capture with webrtc
 
 
 
