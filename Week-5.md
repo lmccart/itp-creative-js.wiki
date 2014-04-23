@@ -1,7 +1,7 @@
 
 ## Instance Mode
 
-Until now, we've been declaring everything in the "global" context (note the global context is actually the [window object](https://developer.mozilla.org/en-US/docs/Web/API/Window).  In terms of p5 lingo, we refer to this as "global mode".
+Until now, we've been declaring everything in the "global" context (note the global context is actually the [window object](https://developer.mozilla.org/en-US/docs/Web/API/Window)).  In p5 lingo, we refer to this as "global mode".
 
 ```
 var x = 100;
