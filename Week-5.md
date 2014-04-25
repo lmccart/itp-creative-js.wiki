@@ -148,7 +148,7 @@ And all elements will be created inside that div.
 * [The p5.js repo includes tutorial re: integrating other JS libraries](https://github.com/lmccart/p5.js/wiki/Integrating-other-libraries)
 
 
-## HTML5 Video and capture with webrtc
+## HTML5 Video
 
 p5.js will likely include features for video playback and capture in the future, but it is currently not a capability.  However given that HTML5 supports video and capture (via [WebRTC](http://www.webrtc.org/)) it is fairly easy for us to integrate these features into a p5 sketch.
 
@@ -208,6 +208,80 @@ function draw() {
   context.drawImage(video,0,0,width,height);
 };
 ```
+
+## Capture with WebRTC
+
+Now that we have recorded video working, we can take a few extra steps and get live capture from a user.  First we make an empty video element.
+
+```
+// Make an invisible video DOM element
+video = createHTML('<video id=\'vid\'></video>');
+video = document.getElementById('vid');
+video.setAttribute('autoplay',true);
+video.style.display = 'none';
+```
+
+Now instead of saying `<source src="file.mov">` we need to assign the video's source to a live capture stream.  To do this, we are going to use [navigator.getUserMedia()](https://developer.mozilla.org/en-US/docs/Web/API/Navigator.getUserMedia).  This navigator object is a property of window that provide additional browser functionality.   It is not consistently available across all browsers, however.  We can get a little bit of cross-browser support by checking to see if it is available and if not, trying a different, analogous method.
+
+```
+navigator.getUserMedia = navigator.getUserMedia || 
+                         navigator.webkitGetUserMedia || 
+                         navigator.mozGetUserMedia || 
+                         navigator.msGetUserMedia;
+```
+
+`getUserMedia()` takes three arguments.  
+
+The first argument is an object with a video and audio property.  This indicates whether we want to capture from a camera, microphone, or both.  For example: `{ video: true, audio: false }` gives us video stream only.
+
+The second argument is a function that is triggered when getUserMedia() has been successful (note a user has to approve access to capture device).  What we'll do here is take the argument to that function (a media stream) and assign it to our video element, i.e.
+
+```
+function(stream) {
+  video.src = window.URL.createObjectURL(stream);
+}
+```
+
+The last argument is a function that is triggered if the user rejects our request to capture. 
+
+```
+function(e) {
+  console.log('User said no!', e);
+} 
+```
+
+Putting it all together, it looks like so:
+
+```
+// Make an invisible video DOM element
+video = createHTML('<video id=\'vid\'></video>');
+video = document.getElementById('vid');
+video.setAttribute('autoplay',true);
+video.style.display = 'none';
+
+// For cross-browser support
+navigator.getUserMedia  = navigator.getUserMedia || navigator.webkitGetUserMedia || navigator.mozGetUserMedia || navigator.msGetUserMedia;
+
+// Get a stream of video from the user
+navigator.getUserMedia(
+  // First argument is an object that tells us if we want audio and/or video
+  { video: true, audio: false }, 
+  // Second argument is a function that assigns a 'stream' to the video's source
+  function(stream) {
+    video.src = window.URL.createObjectURL(stream);
+  }, 
+  // Third argument is the callback if the user rejected
+  rejected
+);  
+
+var rejected = function(e) {
+  // The user rejected capturing
+  // We could handle this however we want
+  console.log('User said no!', e);
+};
+```
+
+Notice how we are using an anonymous function for the second argument and a function stored in a variable for the third one.  This is arbitrary and is just meant to demonstrate both possibilities.
 
 
 
