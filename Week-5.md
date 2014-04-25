@@ -123,13 +123,91 @@ var myp5 = new p5( function( sketch ) {
 
 If you find this syntax confusing, congratulations you are a human being.  Yes, less typing is involved, but for clarity, you'll see all of the week 5 examples written the slightly more long-form way.
 
-## Attaching p5 instance to canvas or div
+One final note: when creating a p5 instance, you can specify a second argument (HTML element id) which acts the parent for all elements created by the sketch.  For example, let's say you have:
+
+```
+<body>
+  <div id = "p5sketch">
+  </div>
+
+  <p>Some other HTML</p>
+</body>
+```
+
+You can now say:
+
+```
+var myp5 = new p5(s,'p5sketch');
+```
+
+And all elements will be created inside that div.
+
 
 ## Other JS libraries
 
+* [The p5.js repo includes tutorial re: integrating other JS libraries](https://github.com/lmccart/p5.js/wiki/Integrating-other-libraries)
+
+
 ## HTML5 Video and capture with webrtc
 
+p5.js will likely include features for video playback and capture in the future, but it is currently not a capability.  However given that HTML5 supports video and capture (via [WebRTC](http://www.webrtc.org/)) it is fairly easy for us to integrate these features into a p5 sketch.
 
+To embed a video on a web page, it's as easy as creating a video element.
+
+```
+<video><source src="file.mov"></video>
+```
+
+You can set various properties of the video via attributes.
+
+```
+<video loop="true" autoplay="true"><source src="fingers.mov"></video>
+```
+
+We could of course type the HMTL directly into index.html, but we can also create it dynamically via p5.
+
+```
+video = createHTML('<video id=\'vid\'><source src=\'fingers.mov\'></video>');
+video = document.getElementById('vid');  // Grab the dom element itself
+video.play();                            // We can call methods on that element like play()
+video.setAttribute('loop', true);        // We can also set attributes
+video.setAttribute('controls',true);
+```
+
+[More about HTML5 audio and video](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML5_audio_and_video).
+
+If we want to draw on top of the video we could create a transparent canvas element.  However, in some projects it may be advantageous to copy the pixels of a video into a canvas rather than display the video element itself on the page.  This can be accomplished but first setting the video element's display style to none.
+
+```
+video.style.display = 'none';
+```
+
+We can then draw the video to the canvas using `drawImage()`.  It should be noted that `drawImage()` is [part of the HTML5 Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D).  While used behind the scenes in p5, it's not something we've used directly ourselves.  It's most likely this wiki will become quickly out of date if/when p5 integrates video drawing, but for now we'll have to grab our canvas graphics context and manually draw the video.  The code looks like this:
+
+```
+// Video
+var video;
+
+// Drawing context
+// Temporary as eventually p5 may support drawing video into canvas directly?
+var context;
+
+function setup() {
+  video = createHTML('<video id=\'vid\'><source src=\'fingers.mov\'></video>');
+  video = document.getElementById('vid');
+  video.play();
+
+  var canvas = createCanvas(640, 360);
+  // need to keep track of the context to draw the video
+  context = canvas.elt.getContext('2d');
+}
+
+function draw() {
+  background(51);
+  // Draw video into canvas
+  context.drawImage(video,0,0,width,height);
+};
+```
 
 
 
