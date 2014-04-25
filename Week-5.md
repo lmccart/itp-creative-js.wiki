@@ -58,7 +58,7 @@ var s = function( sketch ) {
 };
 ```
 
-`s` is a function that takes one argument, a `sketch` object.  What does that function do?  It attaches other variables and methods to that `sketch`. 
+`s` the seed that will spawn our p5 sketch.  It is a function that takes one argument, a `sketch` object and attaches properties to that `sketch`.   The properties are things we will need for a p5 sketch, functions like `setup()` and `draw()`.
 
 ```
 var s = function( sketch ) {
@@ -80,7 +80,10 @@ var s = function( sketch ) {
 }
 ```
 
-This is what is known as a [closure](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures), one of the more powerful features of functional programming languages like JavaScript.  
+This is what is known as a [closure](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures), one of the more powerful features of functional programming languages like JavaScript. 
+
+You can think of the purpose of s as initializing everything we need for a p5 sketch. Once it's all ready to go, it's passed to the `new p5()` constructor and our variable `myp5` takes over keeping track of everything that was originally attached to the `sketch` argument.
+
 
 ## Anonymous Instance
 
