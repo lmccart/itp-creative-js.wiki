@@ -14,7 +14,7 @@ Please put your name linked to your homework sketch below.
 * Kang  [Spiky](http://166.78.159.144:8080/index.html) - Try to make a lightbox effect
 * Katie [Million Dollar Sweepstakes](http://sandbox.katieadee.com/creativejs/win1m/) - Took me way to long to remember  context(canvas); 
 * Leslie [Rain] (http://www.leslieslin.com/rain/index.html) it has sound !
-* Louise 
+* Louise [SOMETHING] (http://itp.nyu.edu/~llf244/CreativeJavascript/Week3/)
 * Rafael[look around your location to the sound of locked by four tet (sound not included!)] (http://www.rafagb.com/cjs/cjs3/)
 * Sergio Using JS to get and set content from html elements in a page. Play with the [timeline](http://discover-ed.com/test/) moving around, double clicking, and so on.
 * Saki [a ball with gravity within a canvas with gravity](http://sakihayashi.net/homework_creative_javascripts/week_03/)

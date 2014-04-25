@@ -11,7 +11,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Questions for the class, unresolved aspects
 
 ### April 25
-* Adrian
+* Adrian - [Cooper Hewitt Treasure Hunt](http://www.sasitp.com/?p=377)
 * Amelia
 * Edwin
 * Inpyo
