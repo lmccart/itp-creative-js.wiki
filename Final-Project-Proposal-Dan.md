@@ -17,7 +17,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Inpyo
 * Kang
 * Sergio 
-* Seiya
+* Seiya - [Latex Pixels](http://www.s5884.com/c/LatexPixels)
 * Vanessa
 * Sharon 
 
