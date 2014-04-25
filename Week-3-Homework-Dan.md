@@ -11,7 +11,7 @@ Please put your name linked to your homework sketch below.
 * Edwin [Cuckoo Reminder Mobile](http://junglebrains.com/wp/testing/CukooReminder_Mobile/) - Rest HTTP Post for a Physical Cuckoo Clock
 * Eojin
 * Inpyo
-* Kang  [Spiky](http://166.78.159.144:8080/index.html) - Try to make a lightbox effect [Image Search Study](http://166.78.159.144:8080/CJS03.html) - Play Around with Google Custom Search API
+* Kang  [Spiky](http://166.78.159.144:8080/index.html) - Try to make a lightbox effect [Image Search Study](http://166.78.159.144:8080/CJS03.html)  - Play around with Google Custom Search API
 * Katie [Million Dollar Sweepstakes](http://sandbox.katieadee.com/creativejs/win1m/) - Took me way to long to remember  context(canvas); 
 * Leslie [Rain] (http://www.leslieslin.com/rain/index.html) it has sound !
 * Louise [SOMETHING] (http://itp.nyu.edu/~llf244/CreativeJavascript/Week3/)
