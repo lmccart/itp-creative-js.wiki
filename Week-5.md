@@ -1,4 +1,3 @@
-
 ## Global and Instance Mode
 
 Until now, we've been declaring everything in the "global" context (note the global context is actually the [window object](https://developer.mozilla.org/en-US/docs/Web/API/Window)).  In p5 lingo, we refer to this as "global mode".
@@ -36,7 +35,7 @@ var s = function( sketch ) {
     sketch.background(0);
     sketch.fill(255);
     sketch.rect(x,y,50,50);
-  }
+  };
 };
 
 var myp5 = new p5(s);
@@ -63,7 +62,7 @@ var s = function( sketch ) {
 ```
 var s = function( sketch ) {
   sketch.setup = function() {
-  }
+  };
 }
 ```
 
@@ -76,8 +75,8 @@ var s = function( sketch ) {
 
   sketch.draw = function() {   // draw() is an inner function, a "closure"
     sketch.rect(x,y,50,50);    // draw() uses variables (x,y) declared in the parent function s
-  }
-}
+  };
+};
 ```
 
 This is what is known as a [closure](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures), one of the more powerful features of functional programming languages like JavaScript. 
@@ -92,7 +91,7 @@ As we've seen with JavaScript, anytime we pass a function into another function 
 ```
 var s = function( sketch) {
    // empty
-}
+};
 var myp5 = new p5(s);
 ```
 
@@ -120,7 +119,7 @@ var myp5 = new p5( function( sketch ) {
     sketch.background(0);
     sketch.fill(255);
     sketch.rect(x,y,50,50);
-  }
+  };
 });
 ```
 
