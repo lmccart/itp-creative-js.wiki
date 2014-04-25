@@ -14,7 +14,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Adrian - [Cooper Hewitt Treasure Hunt](http://www.sasitp.com/?p=377)
 * Amelia
 * Edwin
-* Inpyo - [Airport Tracker](http://ipchang.net/blog/D3_test/airports.html)
+* Inpyo - [Airline Tracker](http://ipchang.net/blog/D3_test/airports.html)
 * Kang
 * Sergio 
 * Seiya - [Latex Pixels](http://www.s5884.com/c/LaytexPixels)
