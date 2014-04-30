@@ -2,11 +2,19 @@
 
 ### Touch Events
 
-### Mobile development tools and libraries
+### Mobile Development Tools
 
-* http://jsconsole.com/ for remote mobile debugging
+* http://jsconsole.com for remote mobile debugging
 * [jsconsole tutorial](http://jsconsole.com/remote-debugging.html) 
-* https://cordova.apache.org/ -- library and API for accessing native device functions, such as camera, accelerometer, contacts, etc
+
+
+### Mobile Development Libraries
+* https://cordova.apache.org -- library and API for accessing native device functions, such as camera, accelerometer, contacts, etc
+* http://phonegap.com/
+* http://jquerymobile.com -- HTML5-based user interface system designed to make responsive web sites and apps that are accessible on all smartphone, tablet and desktop devices
+* http://dojotoolkit.org/features/mobile
+* http://www.sencha.com/products/touch/
+
 
 ## Server Side Programming
 
@@ -34,7 +42,6 @@ server.listen(8080);
 ```
 
 This server is even more simple than the python one.  It doesn't even serve any files. No matter what the request might be, the only response ever is "Hello World".  This server is written in JavaScript using [node.js](http://nodejs.org/), a platform for building JavaScript network applications.  We'll be getting to the specifics of how this example works later.
-
 
 
 
