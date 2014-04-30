@@ -2,9 +2,11 @@
 
 ### Touch Events
 
-### Mobile development
+### Mobile development tools and libraries
 
-* http://jsconsole.com/, see [tutorial](http://jsconsole.com/remote-debugging.html) for more info
+* http://jsconsole.com/ for remote mobile debugging
+* [jsconsole tutorial](http://jsconsole.com/remote-debugging.html) 
+* https://cordova.apache.org/ -- library and API for accessing native device functions, such as camera, accelerometer, contacts, etc
 
 ## Server Side Programming
 
