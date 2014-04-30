@@ -16,7 +16,7 @@ After all, we have been running server-side programs all along.  Every time we t
 
 We don't need python for this.  We can write server-side programs in all sorts of languages (php, ruby, java, the list goes on) including JavaScript.  For example, here's a simple HTTP Server written in JS.
 
-```
+```javascript
 var handleRequest = function (request, response) {
   response.writeHead(200, {'Content-Type': 'text/plain'});
   response.end('Hello World\n');
