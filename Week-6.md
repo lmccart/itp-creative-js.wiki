@@ -14,7 +14,7 @@
 * http://jquerymobile.com -- HTML5-based user interface system designed to make responsive web sites and apps that are accessible on all smartphone, tablet and desktop devices
 * http://dojotoolkit.org/features/mobile
 * http://www.sencha.com/products/touch/
-* http://eightmedia.github.io/hammer.js/ -- JavaScriopt library for multi-touch gestures
+* http://eightmedia.github.io/hammer.js/ -- JavaScript library for multi-touch gestures
 
 
 ## Server Side Programming
