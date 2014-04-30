@@ -8,12 +8,14 @@
 * [jsconsole tutorial](http://jsconsole.com/remote-debugging.html) 
 
 
-### Mobile Development Libraries
-* https://cordova.apache.org -- library and API for accessing native device functions, such as camera, accelerometer, contacts, etc
-* http://phonegap.com/
+### Mobile Development Frameworks
+* http://phonegap.com/ -- build cross-platform mobile applications with JS/CSS/HTML5 and access native device functions, such as camera, accelerometer, contacts, etc
 * http://jquerymobile.com -- HTML5-based user interface system designed to make responsive web sites and apps that are accessible on all smartphone, tablet and desktop devices
-* http://dojotoolkit.org/features/mobile
-* http://www.sencha.com/products/touch/
+* http://dojotoolkit.org/features/mobile -- HTML5 mobile JavaScript framework that enables rapid development of mobile web applications with a native look and feel on modern webkit-enabled mobile devices
+* http://www.sencha.com/products/touch/ -- HTML5 mobile application JavaScript framework
+
+
+### Mobile Development Libraries
 * http://eightmedia.github.io/hammer.js/ -- JavaScript library for multi-touch gestures
 
 
