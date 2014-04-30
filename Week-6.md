@@ -2,6 +2,10 @@
 
 ### Touch Events
 
+### Mobile development
+
+* http://jsconsole.com/, [tutorial](http://jsconsole.com/remote-debugging.html)
+
 ## Server Side Programming
 
 Everything we've done this semester has been an example of "client-side" programming.  The JavaScript code we write is executed by the browser itself and runs on the user's local computer.   For controlling the local behavior of a web page this is enough.  However, there are lots of tasks that web applications perform that can only be accomplished with server-side programming.   Here are some examples of functionality that would require server-side programming.
