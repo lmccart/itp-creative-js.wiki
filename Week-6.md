@@ -4,7 +4,7 @@
 
 ### Mobile development
 
-* http://jsconsole.com/, [tutorial](http://jsconsole.com/remote-debugging.html)
+* http://jsconsole.com/, see [tutorial](http://jsconsole.com/remote-debugging.html) for more info
 
 ## Server Side Programming
 
