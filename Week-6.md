@@ -14,6 +14,7 @@
 * http://jquerymobile.com -- HTML5-based user interface system designed to make responsive web sites and apps that are accessible on all smartphone, tablet and desktop devices
 * http://dojotoolkit.org/features/mobile
 * http://www.sencha.com/products/touch/
+* http://eightmedia.github.io/hammer.js/ -- JavaScriopt library for multi-touch gestures
 
 
 ## Server Side Programming
@@ -42,7 +43,6 @@ server.listen(8080);
 ```
 
 This server is even more simple than the python one.  It doesn't even serve any files. No matter what the request might be, the only response ever is "Hello World".  This server is written in JavaScript using [node.js](http://nodejs.org/), a platform for building JavaScript network applications.  We'll be getting to the specifics of how this example works later.
-
 
 
 
