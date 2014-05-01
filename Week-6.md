@@ -106,7 +106,31 @@ server.listen(8080);
 console.log('Server started on port 8080');
 ```
 
+### What to do next?
 
+We certainly aren't the first to think about building a server application with Node.  In fact, most servers need a lot of the same stuff.  So for building a server application, most people will use an abstraction on top of Node such as [express](http://expressjs.com/), a web application framework for node.  The [getting started Express guide](http://expressjs.com/guide.html) will give you a good basic sense of how such a framework works.
 
+For us, we're going to bypass express and do a couple more basic things with Node as it relates to p5.  How would we serve a p5 page with Node for example?  Using the file system module `var fs = require('fs');` we can read in a file (say `index.html`) and write the contents out as a response to a request.
+
+```javascript
+function handleRequest(req, res) {
+  // User file system module to read index.html file
+  fs.readFile(__dirname + '/index.html',
+    // Callback function for reading
+    function (err, data) {
+      // if there is an error
+      if (err) {
+        res.writeHead(500);
+        return res.end('Error loading index.html');
+      }
+      // Otherwise, send the data, the contents of the file
+      res.writeHead(200);
+      res.end(data);
+    }
+  );
+}
+```
+
+We're really living in JavaScript land now.  The `readFile()` function takes two arguments, the first argument is the path of the file we want to read and the second is a function that will be triggered when the file is read. Note how we are passing in an anonymous function as an argument to the `readFile()` function!
 
 
