@@ -1,6 +1,27 @@
 ## Mobile 
 
-### Touch Events
+### p5 Touch Events
+* touchStarted(), touchedMoved(), touchEnded()
+* touchX, touchY
+* touches[]
+
+### Mobile Development Tools
+
+* http://jsconsole.com for remote mobile debugging
+* [jsconsole tutorial](http://jsconsole.com/remote-debugging.html)
+* forcing JS/CSS refresh add `?v=1` to link http://stackoverflow.com/questions/8792255/how-do-you-force-an-ipad-home-screen-bookmarked-web-app-to-refresh 
+
+
+### Mobile Development Frameworks
+* http://phonegap.com/ -- build cross-platform mobile applications with JS/CSS/HTML5 and access native device functions, such as camera, accelerometer, contacts, etc
+* http://jquerymobile.com -- HTML5-based user interface system designed to make responsive web sites and apps that are accessible on all smartphone, tablet and desktop devices
+* http://dojotoolkit.org/features/mobile -- HTML5 mobile JavaScript framework that enables rapid development of mobile web applications with a native look and feel on modern webkit-enabled mobile devices
+* http://www.sencha.com/products/touch/ -- HTML5 mobile application JavaScript framework
+
+
+### Mobile Development Libraries
+* http://eightmedia.github.io/hammer.js/ -- JavaScript library for multi-touch gestures, [getting started with hammer.js](https://github.com/EightMedia/hammer.js/wiki/Getting-Started)
+
 
 ## Server Side Programming
 
@@ -16,7 +37,7 @@ After all, we have been running server-side programs all along.  Every time we t
 
 We don't need python for this.  We can write server-side programs in all sorts of languages (php, ruby, java, the list goes on) including JavaScript.  For example, here's a simple HTTP Server written in JS.
 
-```
+```javascript
 var handleRequest = function (request, response) {
   response.writeHead(200, {'Content-Type': 'text/plain'});
   response.end('Hello World\n');
@@ -46,8 +67,6 @@ Congratulations, you are now executing server-side JS code via the command line!
 ## Hello World HTTP Server
 
 The next step we need to do is to write a server program that handles HTTP requests.  An HTTP request is that thing that happens when you type something into the address bar of your web browser.  `http://wwww.google.com` makes a request to .  
-
-
 
 
 
