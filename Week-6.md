@@ -1,6 +1,9 @@
 ## Mobile 
 
 ### Touch Events
+* touchStarted(), touchedMoved(), touchEnded()
+* touchX, touchY
+* touches[]
 
 ### Mobile Development Tools
 
