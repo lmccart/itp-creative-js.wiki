@@ -133,4 +133,46 @@ function handleRequest(request, response) {
 
 We're really living in JavaScript land now.  The `readFile()` function takes two arguments, the first argument is the path of the file we want to read and the second is a function that will be triggered when the file is read. Note how we are passing in an anonymous function as an argument to the `readFile()` function!
 
+While this server works, it will still only send back `index.html` no matter what the user actually requests.  What if you are serving multiple pages including html, JS, and CSS files!  In this case, we'll want to read in the actual request from the user via `request.url`.  We can then serve the file back up with the appropriate type (looking at its file extension).
 
+```javascript
+var http = require('http');
+var path = require('path');
+var ext = require('ext');
+
+function handleRequest(req, res) {
+  // What did we request?
+  var pathname = req.url;
+  
+  // If blank let's ask for index.html
+  if (pathname == '/') {
+    pathname = '/index.html';
+  }
+  
+  // Ok what's our file extension
+  var ext = path.extname(pathname);
+
+  // Map extension to file type
+  var typeExt = {
+    '.html': 'text/html',
+    '.js':   'text/javascript',
+    '.css':  'text/css'
+  };
+
+  // What is it?  Default to plain text
+  var contentType = typeExt[ext] || 'text/plain';
+
+  // Now read and write back the file with the appropriate content type
+  fs.readFile(__dirname + pathname,
+    function (err, data) {
+      if (err) {
+        res.writeHead(500);
+        return res.end('Error loading ' + pathname);
+      }
+      // Dynamically setting content type
+      res.writeHead(200,{ 'Content-Type': contentType });
+      res.end(data);
+    }
+  );
+}
+```
