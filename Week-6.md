@@ -85,5 +85,28 @@ server.listen(8080);
 
 We are missing one line of code, however.  Where does `http` come from?  We need to import the Node "http" module.  `var http = require('http');`  Node comes with a few built-in modules, and there are [70,000 and counting more](https://www.npmjs.org/) you can install via [npm](https://www.npmjs.org/).
 
+Let's put all the code from above together and add one more line. We'll send back the text "Hello World!" for every HTTP request made to the server.
+
+```
+// This function handles an incoming "request"
+// And sends back out a "response";
+var handleRequest = function (request, response) {
+  response.writeHead(200, {'Content-Type': 'text/plain'});
+  response.end('Hello World\n');
+};
+
+// HTTP module
+var http = require('http');
+
+// Create a server with the handleRequest callback
+var server = http.createServer(handleRequest);
+// Listen on port 8080
+server.listen(8080);
+
+console.log('Server started on port 8080');
+```
+
+
+
 
 
