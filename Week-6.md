@@ -56,7 +56,7 @@ The first thing we need to do to get up and running with server-side programming
 
 Now make any old file with JavaScript code in it.  For example, make a file called "hello.js" with:
 
-```
+```javascript
 console.log('Hello!');
 ```
 
@@ -70,7 +70,7 @@ The next step we need to do is to write a server program that handles HTTP reque
 
 To write a Node server that handles requests, we write a function that receives a request argument and acts on a response argument.
 
-```
+```javascript
 var handleRequest = function (request, response) {
   // Handle the request with a response
 };
@@ -78,7 +78,7 @@ var handleRequest = function (request, response) {
 
 Now we pass that function as a callback to a `createServer()` method and listen on a port number.
 
-```
+```javascript
 var server = http.createServer(handleRequest);
 server.listen(8080);
 ``` 
@@ -87,7 +87,7 @@ We are missing one line of code, however.  Where does `http` come from?  We need
 
 Let's put all the code from above together and add one more line. We'll send back the text "Hello World!" for every HTTP request made to the server.
 
-```
+```javascript
 // This function handles an incoming "request"
 // And sends back out a "response";
 var handleRequest = function (request, response) {
