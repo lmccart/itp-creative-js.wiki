@@ -107,7 +107,7 @@ server.listen(8080);
 console.log('Server started on port 8080');
 ```
 
-### What to do next?
+### Serving a p5 sketch
 
 We certainly aren't the first to think about building a server application with Node.  In fact, most servers need a lot of the same stuff.  So for building a server application, most people will use an abstraction on top of Node such as [express](http://expressjs.com/), a web application framework for node.  The [getting started Express guide](http://expressjs.com/guide.html) will give you a good basic sense of how such a framework works.
 
@@ -134,7 +134,7 @@ function handleRequest(request, response) {
 
 We're really living in JavaScript land now.  The `readFile()` function takes two arguments, the first argument is the path of the file we want to read and the second is a function that will be triggered when the file is read. Note how we are passing in an anonymous function as an argument to the `readFile()` function!
 
-While this server works, it will still only send back `index.html` no matter what the user actually requests.  What if you are serving multiple pages including html, JS, and CSS files!  In this case, we'll want to read in the actual request from the user via `request.url`.  We can then serve the file back up with the appropriate type (looking at its file extension).
+While this server works, it will still only send back `index.html` no matter what the user actually requests.  What if you are serving multiple pages including html, JS, and CSS files?  In this case, we'll want to read in the actual request from the user via `request.url`.  We can then serve the file back up with the appropriate type (looking at its file extension).
 
 ```javascript
 var http = require('http');
@@ -179,3 +179,105 @@ function handleRequest(req, res) {
 ```
 
 This `handleRequest()` method will serve a p5 sketch including an `index.html`, `sketch.js`, and `style.css`.  You can [see the full example here](https://github.com/lmccart/itp-creative-js/tree/master/week6/03_node_servep5).
+
+## Sockets
+
+If we want a client to have a synchronous connection with other clients (for example, in a chat application) we can use web sockets.  With p5, for example, we could send the mouse location from one sketch to another to create a multi-user whiteboard application.  To accomplish this, we'll need to install the socket.io module.
+
+`npm install socket.io`
+
+Now in our server program, we can listen for socket connections.
+
+```javascript
+var server = http.createServer(handleRequest);
+server.listen(8080);
+
+var io = require('socket.io').listen(server);
+```
+
+The `io` object can be passed callback functions to handle certain events.  For example, when a new connection is made, we might pass in a function that prints out a notice to the console.
+
+```javascript
+// Register a callback function to run when we have an individual connection
+// This is run for each individual user that connects
+io.sockets.on('connection',
+  function (socket) {
+    console.log("We have a new client: " + socket.id);
+  }
+);
+```
+
+The anonymous callback function receives a socket argument.  This socket argument is a reference for the current client connected.  That client can also be passed call back functions.  For example:
+
+```javascript
+ // We are given a websocket object in our function
+  function (socket) {
+    console.log("We have a new client: " + socket.id);
+    socket.on('disconnect', function() {
+      console.log("Client has disconnected");
+    });
+  }
+```
+
+Now each socket will log a message to the console when disconnected.
+
+We can also create custom callbacks for certain kinds of events.  Let's make up an event called "mouse."  Our p5 sketch will send mouseX and mouseY for each "mouse" event.  The server can handle that event by sending back that data to any other connected clients.
+
+```javascript
+    socket.on('mouse',
+      function(data) {
+        // Data comes in as whatever was sent, including objects
+        console.log("Received: 'mouse' " + data.x + " " + data.y);      
+        // Send it to all other clients
+        socket.broadcast.emit('mouse', data);
+      }
+    );
+```
+
+Now we have a socket server that receives mouse coordinates and passes them back to all other connected clients. (Note that the server does not broadcast the data back to the sender itself though that can be accomplished with `io.sockets.emit('mouse', data);`.)
+
+All we have left to do is broadcast and receive the mouse values from our p5 sketch itself.  To accomplish this, we initialize a socket in setup.
+
+```javascript
+var socket;
+
+function setup() {
+  socket = io.connect('http://localhost');
+}
+```
+
+Note how our socket is connecting to "localhost".  This is because we are just running everything locally on our machine for development.  Eventually you'll want to deploy your app to an actual server, and you'll need the URL or IP address of your server in that case.  (More on this later).
+
+Once we have our socket, we can broadcast mouseX and mouseY.  Let's do it whenever the user drags the mouse.
+
+```javascript
+function mouseDragged() {
+  // Make a little object with mouseX and mouseY
+  var data = {
+    x: mouseX,
+    y: mouseY
+  };
+  // Send that object to the socket
+  socket.emit('mouse',data);
+}
+```
+
+Oh, and we forgot one more thing.  We need to do something with the data when we receive it!  Here we'll create an anonymous function that will handle our "mouse" event.
+
+```javascript
+function setup() {
+  socket = io.connect('http://localhost');
+  // We make a named event called 'mouse' and write an
+  // anonymous callback function
+  socket.on('mouse',
+    function(data) {
+      // Draw a blue circle
+      fill(0,0,255);
+      noStroke();
+      ellipse(data.x,data.y,80,80);
+    }
+  );
+}
+```
+
+See [the full example](https://github.com/lmccart/itp-creative-js/tree/master/week6/04_socket_server) for all the pieces working together.
