@@ -113,19 +113,19 @@ We certainly aren't the first to think about building a server application with 
 For us, we're going to bypass express and do a couple more basic things with Node as it relates to p5.  How would we serve a p5 page with Node for example?  Using the file system module `var fs = require('fs');` we can read in a file (say `index.html`) and write the contents out as a response to a request.
 
 ```javascript
-function handleRequest(req, res) {
+function handleRequest(request, response) {
   // User file system module to read index.html file
   fs.readFile(__dirname + '/index.html',
     // Callback function for reading
     function (err, data) {
       // if there is an error
       if (err) {
-        res.writeHead(500);
-        return res.end('Error loading index.html');
+        response.writeHead(500);
+        return response.end('Error loading index.html');
       }
       // Otherwise, send the data, the contents of the file
-      res.writeHead(200);
-      res.end(data);
+      response.writeHead(200);
+      response.end(data);
     }
   );
 }
