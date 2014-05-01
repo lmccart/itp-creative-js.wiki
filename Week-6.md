@@ -29,6 +29,24 @@ server.listen(8080);
 
 This server is even more simple than the python one.  It doesn't even serve any files. No matter what the request might be, the only response ever is "Hello World".  This server is written in JavaScript using [node.js](http://nodejs.org/), a platform for building JavaScript network applications.  We'll be getting to the specifics of how this example works later.
 
+## Hello World Node
+
+The first thing we need to do to get up and running with server-side programming in JavaScript is to [install node](http://nodejs.org/download/).  Once you've installed node, to make sure it's working just open up terminal and type `node`.  If it's installed you'll see a prompt.  You can type any JavaScript here just like in the browser console to test.
+
+Now make any old file with JavaScript code in it.  For example, make a file called "hello.js" with:
+
+```
+console.log("Hello!");
+```
+
+Now back in terminal type `node hello.js`.  You should see `Hello!` back in the console.
+
+Congratulations, you are now executing server-side JS code via the command line!
+
+## Hello World HTTP Server
+
+The next step we need to do is to write a server program that handles HTTP requests.  An HTTP request is that thing that happens when you type something into the address bar of your web browser.  `http://wwww.google.com` makes a request to .  
+
 
 
 
