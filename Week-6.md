@@ -8,7 +8,8 @@
 ### Mobile Development Tools
 
 * http://jsconsole.com for remote mobile debugging
-* [jsconsole tutorial](http://jsconsole.com/remote-debugging.html) 
+* [jsconsole tutorial](http://jsconsole.com/remote-debugging.html)
+* forcing JS/CSS refresh add `?v=1` http://stackoverflow.com/questions/8792255/how-do-you-force-an-ipad-home-screen-bookmarked-web-app-to-refresh 
 
 
 ### Mobile Development Frameworks
