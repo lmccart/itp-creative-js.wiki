@@ -16,7 +16,7 @@
 
 
 ### Mobile Development Libraries
-* http://eightmedia.github.io/hammer.js/ -- JavaScript library for multi-touch gestures
+* http://eightmedia.github.io/hammer.js/ -- JavaScript library for multi-touch gestures, [getting started with hammer.js](https://github.com/EightMedia/hammer.js/wiki/Getting-Started)
 
 
 ## Server Side Programming
