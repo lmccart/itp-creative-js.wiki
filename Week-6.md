@@ -176,3 +176,5 @@ function handleRequest(req, res) {
   );
 }
 ```
+
+This `handleRequest()` method will serve a p5 sketch including an `index.html`, `sketch.js`, and `style.css`.  You can [see the full example here](https://github.com/lmccart/itp-creative-js/tree/master/week6/03_node_servep5).
