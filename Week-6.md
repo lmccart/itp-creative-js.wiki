@@ -57,7 +57,7 @@ The first thing we need to do to get up and running with server-side programming
 Now make any old file with JavaScript code in it.  For example, make a file called "hello.js" with:
 
 ```
-console.log("Hello!");
+console.log('Hello!');
 ```
 
 Now back in terminal type `node hello.js`.  You should see `Hello!` back in the console.
@@ -66,7 +66,24 @@ Congratulations, you are now executing server-side JS code via the command line!
 
 ## Hello World HTTP Server
 
-The next step we need to do is to write a server program that handles HTTP requests.  An HTTP request is that thing that happens when you type something into the address bar of your web browser.  `http://wwww.google.com` makes a request to .  
+The next step we need to do is to write a server program that handles HTTP requests.  An HTTP request is that thing that happens when you type something into the address bar of your web browser.  `http://wwww.google.com` makes a request to google's server which then sends you a response (filled with the HTML found in google's homepage.)
+
+To write a Node server that handles requests, we write a function that receives a request argument and acts on a response argument.
+
+```
+var handleRequest = function (request, response) {
+  // Handle the request with a response
+};
+```  
+
+Now we pass that function as a callback to a `createServer()` method and listen on a port number.
+
+```
+var server = http.createServer(handleRequest);
+server.listen(8080);
+``` 
+
+We are missing one line of code, however.  Where does `http` come from?  We need to import the Node "http" module.  `var http = require('http');`  Node comes with a few built-in modules, and there are [70,000 and counting more](https://www.npmjs.org/) you can install via [npm](https://www.npmjs.org/).
 
 
 
