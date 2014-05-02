@@ -50,6 +50,11 @@
    }
    ```
 
+* Note that `windowWidth` and `windowHeight` give the dimensions of the inner window. You can use them to automatically size the canvas to fit the window.
+   ```javascript
+   createCanvas(windowWidth, windowHeight);
+   ```
+
 ### Mobile Development Tools
 
 * http://jsconsole.com for remote mobile debugging
