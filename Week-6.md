@@ -6,10 +6,7 @@
 
    ```javascript
    function setup() {
-     createCanvas(windowWidth, windowHeight); 
-     noStroke();
-     fill(255, 255, 255);
-     background(200, 190, 190);
+     createCanvas(600, 400); 
    }
 
    function touchStarted() {
