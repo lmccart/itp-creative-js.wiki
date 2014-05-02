@@ -26,7 +26,7 @@
    }
    ```
 
-* However, with a mouse there will (usually) only be one x and y position. With touch however, you may be touching the screen with more than one finger. To get the position of all fingers touching the screen, use the `touches[]` array. 
+* However, with a mouse there will (usually) only be one x and y position. With touch however, you may be touching the screen with more than one finger. To get the position of all fingers touching the screen, use the `touches[]` array. Each object in the array has two properties, `x` and `y`. The length of the array will correspond to the number of fingers touching the screen at that time. The order of the touch objects in the array is based on the order that the fingers are added (new touches push on to the end). 
 
    ```javascript
    function touchStarted() {
