@@ -54,6 +54,12 @@
    createCanvas(windowWidth, windowHeight);
    ```
 
+* `createCanvas` appends a canvas to the body of your page, using the default styling, this often means there is some margin around the body. To fix this you can add a small bit of CSS to the head of your index.html file.
+   ```html  
+   <style>
+   body {margin:0;}
+   </style>
+   ```
 ### Mobile Development Tools / Tricks
 
 * http://jsconsole.com is really useful for remote mobile development, it displays the contents of your web console, so you can see `print` or `console.log` messages, as well as errors.
