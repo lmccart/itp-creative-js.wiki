@@ -65,9 +65,9 @@
       ```
    Once you've added this, you can browse to the page on your desktop or mobile device and all the console output will show up on jsconsole.com.
 
-   * If you want to 
+   * If you already have a jsconsole script linked in your HTML and you want to set up jsconsole.com to listen for it, type `:listen XXXXXXXX-A2FC-458A-9176-8FD3ED2DF126` with your tag (the part after the `?`).
 
-   * [jsconsole tutorial](http://jsconsole.com/remote-debugging.html)
+   * This [jsconsole tutorial](http://jsconsole.com/remote-debugging.html) has more info and video demos for iOS and Android.
 
 * forcing JS/CSS refresh add `?v=1` to link http://stackoverflow.com/questions/8792255/how-do-you-force-an-ipad-home-screen-bookmarked-web-app-to-refresh 
 
