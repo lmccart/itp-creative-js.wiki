@@ -70,7 +70,7 @@
    * This [jsconsole tutorial](http://jsconsole.com/remote-debugging.html) has more info and video demos for iOS and Android.
 
 * You may notice sometimes on mobile the updated JS file doesn't display, or the screen is white, though it looks fine on your desktop browser. This means that your mobile browser is caching (saving) old versions of the file to speed up performance. You can prevent some of the caching and force JS/CSS refresh by adding `?v=1` to the end of your JS link.
-   ```javascript
+   ```html
    <script type="text/javascript" src="sketch.js?v=1"></script>
    ```
 This is usually enough to keep things working properly, but if it's still getting stuck, try making a small change to the HTML file (add an extra space or line break) and save it, then refresh the page. More info about this issue on [stackoverflow](http://stackoverflow.com/questions/8792255/how-do-you-force-an-ipad-home-screen-bookmarked-web-app-to-refresh). 
