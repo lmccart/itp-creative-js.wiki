@@ -2,12 +2,39 @@
 
 ### p5 Touch Events
 
-* Touch events in p5.js are very similar to mouse events in p5.js. `touchX` and `touchY` are analogous to `mouseX` and `mouseY`.
+* Touch events in p5.js are very similar to mouse events in p5.js. `touchX` and `touchY` are analogous to `mouseX` and `mouseY`. `touchStarted()`, `touchMoved()`, and `touchEnded()` are analogous to `mousePressed()`, `mouseDragged()`, and `mouseReleased()`.
+
    ```javascript
    function draw() {
       ellipse(touchX, touchY, 100, 100);
    }
    ```
+
+   ```javascript
+   function setup() {
+     createCanvas(windowWidth, windowHeight); 
+     noStroke();
+     fill(255, 255, 255);
+     background(200, 190, 190);
+   }
+
+   function touchStarted() {
+     fill(0, 255, 0);
+     print('pressed or started');
+     ellipse(touchX, touchY, 80, 80);
+   }
+
+   function touchMoved() {
+     fill(0, 0, 255);
+     ellipse(touchX, touchY, 80, 80);
+   }
+
+   function touchEnded() {
+     fill(255, 0, 0);
+     ellipse(touchX, touchY, 80, 80);
+   }
+   ```
+
 
 * touchStarted(), touchedMoved(), touchEnded()
 * touchX, touchY
@@ -303,4 +330,3 @@ This wiki only covers how to set up and run simple node servers locally.  When y
 * [Node.js running on heroku](https://devcenter.heroku.com/categories/nodejs)
 * [Node.js and Amazon web services](https://aws.amazon.com/developers/getting-started/nodejs/)
 * From Shawn's Live Web course: [Sam Slover's notes on Node.js and Amazon EC2](http://itp.nyu.edu/~sve204/liveweb_fall2013/amazon-node-server-setup.txt)
-
