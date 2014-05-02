@@ -26,10 +26,16 @@
    }
    ```
 
+* However, with a mouse there will (usually) only be one x and y position. With touch however, you may be touching the screen with more than one finger. To get the position of all fingers touching the screen, use the `touches[]` array. 
 
-* touchStarted(), touchedMoved(), touchEnded()
-* touchX, touchY
-* touches[]
+   ```javascript
+   function touchStarted() {
+     fill(0, 255, 0);
+     for(var i = 0; i < touches.length; i++) {
+       ellipse(touches[i].x, touches[i].y, 80, 80);
+     }
+   }
+   ```
 
 ### Mobile Development Tools
 
