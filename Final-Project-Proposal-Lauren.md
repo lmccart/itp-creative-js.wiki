@@ -28,7 +28,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Ben Gullard - [Drop the Mic App, by Benye](http://cargocollective.com/bengullard/Drop-the-Mic-App-in-Javascript)
 * Rosalie Yu - [Interactive Photography](http://www.rosalieyu.com/?p=978)
 * Isi Azu
-* Jiwon Yoon - [Sound controller + visualization](http://www.jiwonyoonworks.com/?p=493)
+* Jiwon Yoon - [Create your own showroom](http://www.jiwonyoonworks.com/?p=493)
 * JungHyun Moon
 * Pedro Galvao Cesar de Oliveira 
 * Gladys Chan
