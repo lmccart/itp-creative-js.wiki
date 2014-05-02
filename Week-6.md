@@ -5,12 +5,6 @@
 * Touch events in p5.js are very similar to mouse events in p5.js. `touchX` and `touchY` are analogous to `mouseX` and `mouseY`. `touchStarted()`, `touchMoved()`, and `touchEnded()` are analogous to `mousePressed()`, `mouseDragged()`, and `mouseReleased()`.
 
    ```javascript
-   function draw() {
-      ellipse(touchX, touchY, 100, 100);
-   }
-   ```
-
-   ```javascript
    function setup() {
      createCanvas(windowWidth, windowHeight); 
      noStroke();
