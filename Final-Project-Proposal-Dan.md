@@ -26,7 +26,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Alexander
 * WoonYung 
 * Sisa
-* Saki
+* Saki [My Geolocated Video Album](http://www.sakihayashi.net/?p=1156)
 * Rafael
 * Katie 
 * Eojin
