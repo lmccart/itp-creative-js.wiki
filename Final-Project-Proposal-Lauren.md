@@ -29,6 +29,6 @@ Link below to your final project proposal. It's up to you to best present your i
 * Rosalie Yu - [Interactive Photography](http://www.rosalieyu.com/?p=978)
 * Isi Azu
 * Jiwon Yoon - [Create your own showroom](http://www.jiwonyoonworks.com/?p=493)
-* JungHyun Moon
+* JungHyun Moon [Interactive & Responsive Portfolio](http://moonjunghyun.com/new/)
 * Pedro Galvao Cesar de Oliveira 
 * Gladys Chan - [Window](https://docs.google.com/presentation/d/1rkuldmmfFDdBIlG4U6s9iNGHy3wFZ497o03o5AcPc2k/edit?usp=sharing)
