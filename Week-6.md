@@ -26,6 +26,18 @@
    }
    ```
 
+* It can be annoying to switch back between `mouseX/Y` and `touchX/Y`, and mouse events and touch events, or to have two version of your sketch for desktop and mobile. A better solution is to write your code in a way that supports either.
+   ```javascript
+   // this line defines both `touchStarted` and `mousePressed` as the same function
+   var touchStarted = mousePressed = function() {
+     // using or (`||`) means `x` and `y` will be set to whichever value is non-zero
+     // on desktop they will take the `mouseX/Y` values, on mobile the `touchX/Y` values
+     var x = mouseX || touchX;
+     var y = mouseY || touchY;
+     fill(0, 255, 0);
+     ellipse(x, y, 80, 80);
+   };
+
 * However, with a mouse there will (usually) only be one x and y position. With touch however, you may be touching the screen with more than one finger. To get the position of all fingers touching the screen, use the `touches[]` array. Each object in the array has two properties, `x` and `y`. The length of the array will correspond to the number of fingers touching the screen at that time. The order of the touch objects in the array is based on the order that the fingers are added (new touches push on to the end). 
 
    ```javascript
