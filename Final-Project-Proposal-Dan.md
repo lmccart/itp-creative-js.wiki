@@ -16,7 +16,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Edwin
 * Inpyo - [Airline Tracker](http://ipchang.net/blog/D3_test/airports.html)
 * Kang
-* Sergio - [SWAP idea](http://itp.nyu.edu/~sam926/creative-js-game-proposal/) - [Swap.me Playable GAME!](sergiomajluf.github.io/p5-experiments/007-final/)
+* Sergio - [SWAP idea](http://itp.nyu.edu/~sam926/creative-js-game-proposal/) - [Swap.me Playable GAME!](http://sergiomajluf.github.io/p5-experiments/007-final/)
 * Seiya - [Latex Pixels](http://www.s5884.com/c/LaytexPixels)
 * Vanessa
 * Sharon 
