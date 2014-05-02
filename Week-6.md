@@ -100,7 +100,7 @@ Everything we've done this semester has been an example of "client-side" program
 
 * Storing data over time (how many times have users visited this page?  What are the high scores of this game? etc.)
 * User login / authentication.
-* insert more examples here
+* Accessing APIs.
 * Connecting to hardware (such as arduino or kinect) -- this is a unique sort of scenario where we may run a server-side program locally on a client machine to transfer data from a hardware device that the browser does not have access to.) 
 
 Before we start writing our own servers, we should note that we have been running server-side programs all along.  Every time we type `python -m SimpleHTTPServer` we are running a simple server program written in python.  What does this server program do?  It takes requests ("Could I please have that index.html file?") and responds to those requests ("Here, enjoy this index.html file!").  This is all this simple HTTP server can do, handle HTTP Requests and serve up files.
