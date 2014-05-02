@@ -31,4 +31,4 @@ Link below to your final project proposal. It's up to you to best present your i
 * Jiwon Yoon - [Create your own showroom](http://www.jiwonyoonworks.com/?p=493)
 * JungHyun Moon
 * Pedro Galvao Cesar de Oliveira 
-* Gladys Chan
+* Gladys Chan - [Window](https://docs.google.com/presentation/d/1rkuldmmfFDdBIlG4U6s9iNGHy3wFZ497o03o5AcPc2k/edit?usp=sharing)
