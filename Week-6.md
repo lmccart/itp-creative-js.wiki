@@ -55,17 +55,20 @@
    createCanvas(windowWidth, windowHeight);
    ```
 
-### Mobile Development Tools
+### Mobile Development Tools / Tricks
 
 * http://jsconsole.com is really useful for remote mobile development, it displays the contents of your web console, so you can see `print` or `console.log` messages, as well as errors.
 
-* Go to the site and type `:listen` into the top line. It will give you a script tag with a custom ID to stick into your index.html head.
-   ```
-   <script src="http://jsconsole.com/remote.js?XXXXXXXX-A2FC-458A-9176-8FD3ED2DF126"></script>
-   ```
-Once you've added this, you can browse to the page on your desktop or mobile device and all the console output will show up on jsconsole.com.
+   * Go to the site and type `:listen` into the top line. It will give you a script tag with a custom ID to stick into your index.html head.
+      ```
+      <script src="http://jsconsole.com/remote.js?XXXXXXXX-A2FC-458A-9176-8FD3ED2DF126"></script>
+      ```
+   Once you've added this, you can browse to the page on your desktop or mobile device and all the console output will show up on jsconsole.com.
 
-* [jsconsole tutorial](http://jsconsole.com/remote-debugging.html)
+   * If you want to 
+
+   * [jsconsole tutorial](http://jsconsole.com/remote-debugging.html)
+
 * forcing JS/CSS refresh add `?v=1` to link http://stackoverflow.com/questions/8792255/how-do-you-force-an-ipad-home-screen-bookmarked-web-app-to-refresh 
 
 
