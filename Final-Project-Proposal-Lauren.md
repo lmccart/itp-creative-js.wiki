@@ -27,7 +27,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Arielle Hein - [Composting is Cool] (http://coloringchaos.cc/creativejs/compostScroll/index.html)
 * Ben Gullard - [Drop the Mic App, by Benye](http://cargocollective.com/bengullard/Drop-the-Mic-App-in-Javascript)
 * Rosalie Yu - [Interactive Photography](http://www.rosalieyu.com/?p=978)
-* Isi Azu
+* Isi Azu - [Viral Ecology](http://www.isiazu.com/js/ve/)
 * Jiwon Yoon - [Create your own showroom](http://www.jiwonyoonworks.com/?p=493)
 * JungHyun Moon [Interactive & Responsive Portfolio](http://moonjunghyun.com/new/)
 * Pedro Galvao Cesar de Oliveira 
