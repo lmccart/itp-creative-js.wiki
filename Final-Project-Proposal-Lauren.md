@@ -24,7 +24,7 @@ Link below to your final project proposal. It's up to you to best present your i
 
 ####May 2
 * Amanda Gelb & Kate Sukpisan [Live Art!  An Interactive Music Video](http://bit.ly/1nDKcNW)
-* Arielle Hein - [Ocean Cleanup (Online)] (https://docs.google.com/a/nyu.edu/document/d/1xyF2vzWLNIH6XRACSwoTV3a8S0oqc9_cvNEBE55xLnM/edit)
+* Arielle Hein - [Composting is Cool] (http://coloringchaos.cc/creativejs/compostScroll/index.html)
 * Ben Gullard - [Drop the Mic App, by Benye](http://cargocollective.com/bengullard/Drop-the-Mic-App-in-Javascript)
 * Rosalie Yu - [Interactive Photography](http://www.rosalieyu.com/?p=978)
 * Isi Azu
