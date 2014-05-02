@@ -2,7 +2,7 @@
 
 ### p5 Touch Events
 
-* Touch events in p5.js are very similar to mouse events in p5.js. `touchX` and `touchY` are analogous to `mouseX` and `mouseY`. `touchStarted()`, `touchMoved()`, and `touchEnded()` are analogous to `mousePressed()`, `mouseDragged()`, and `mouseReleased()`.
+* Touch events in p5.js are very similar to mouse events in p5.js. `touchX` and `touchY` are analogous to `mouseX` and `mouseY`. `touchStarted()` ~ `mousePressed()`, `touchMoved()` ~ `mouseDragged()`, and `touchEnded()` ~ `mouseReleased()`.
 
    ```javascript
    function setup() {
