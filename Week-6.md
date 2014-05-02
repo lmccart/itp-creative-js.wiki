@@ -11,7 +11,6 @@
 
    function touchStarted() {
      fill(0, 255, 0);
-     print('pressed or started');
      ellipse(touchX, touchY, 80, 80);
    }
 
