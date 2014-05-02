@@ -66,7 +66,7 @@ Congratulations, you are now executing server-side JS code via the command line!
 
 ## Hello World HTTP Server
 
-The next step we need to do is to write a server program that handles HTTP requests.  An HTTP request is that thing that happens when you type something into the address bar of your web browser.  `http://wwww.google.com` makes a request to google's server which then sends you a response (filled with the HTML found in google's homepage.)
+The next step we need to do is to write a server program that handles [HTTP requests](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol).  An HTTP request is that thing that happens when you type something into the address bar of your web browser.  `http://wwww.google.com` makes a request to google's server which then sends you a response (filled with the HTML found in google's homepage.)
 
 To write a Node server that handles requests, we write a function that receives a request argument and acts on a response argument.
 
@@ -106,13 +106,18 @@ server.listen(8080);
 console.log('Server started on port 8080');
 ```
 
+If we save this as `server.js` we can then execute the server via `node server.js`.  Navigate to your browser and type `localhost:8080` into the address bar and you should see "Hello world".
+
 ### Serving a p5 sketch
 
-We certainly aren't the first to think about building a server application with Node.  In fact, most servers need a lot of the same stuff.  So for building a server application, most people will use an abstraction on top of Node such as [express](http://expressjs.com/), a web application framework for node.  The [getting started Express guide](http://expressjs.com/guide.html) will give you a good basic sense of how such a framework works.
+We certainly aren't the first to build a server application with Node.  And because just about all servers need a lot of the same code, many developers will use an abstraction on top of Node such as [express](http://expressjs.com/), a web application framework for node.  The [getting started Express guide](http://expressjs.com/guide.html) will give you a good basic sense of how such a framework works.
 
-For us, we're going to bypass express and do a couple more basic things with Node as it relates to p5.  How would we serve a p5 page with Node for example?  Using the file system module `var fs = require('fs');` we can read in a file (say `index.html`) and write the contents out as a response to a request.
+For us, we're going to bypass express and do a couple more basic things with Node as it relates to p5.  For example, how would we serve a p5 sketch?  The first thing we need to learn is how to use the file system module to read in a file (say `index.html`) and write the contents out as a response to a request.
 
 ```javascript
+// The file system module
+var fs = require('fs');
+
 function handleRequest(request, response) {
   // User file system module to read index.html file
   fs.readFile(__dirname + '/index.html',
@@ -131,7 +136,7 @@ function handleRequest(request, response) {
 }
 ```
 
-We're really living in JavaScript land now.  The `readFile()` function takes two arguments, the first argument is the path of the file we want to read and the second is a function that will be triggered when the file is read. Note how we are passing in an anonymous function as an argument to the `readFile()` function!
+We're really living in JavaScript land now.  The `readFile()` function takes two arguments. The first argument is the path of the file we want to read and the second is a function that will be triggered once the file has been read. Note how we are passing in an anonymous function as an argument to the `readFile()` function!
 
 While this server works, it will still only send back `index.html` no matter what the user actually requests.  What if you are serving multiple pages including html, JS, and CSS files?  In this case, we'll want to read in the actual request from the user via `request.url`.  We can then serve the file back up with the appropriate type (looking at its file extension).
 
@@ -183,7 +188,9 @@ This `handleRequest()` method will serve a p5 sketch including an `index.html`, 
 
 If we want a client to have a synchronous connection with other clients (for example, in a chat application) we can use web sockets.  With p5, for example, we could send the mouse location from one sketch to another to create a multi-user whiteboard application.  To accomplish this, we'll need to install the socket.io module.
 
-`npm install socket.io`
+```
+$ npm install socket.io
+```
 
 Now in our server program, we can listen for socket connections.
 
@@ -194,7 +201,7 @@ server.listen(8080);
 var io = require('socket.io').listen(server);
 ```
 
-The `io` object can be passed callback functions to handle certain events.  For example, when a new connection is made, we might pass in a function that prints out a notice to the console.
+The `io` object can be passed callback functions to handle events.  For example, when a new connection is made, we could pass in a function that prints out a notice to the console.
 
 ```javascript
 // Register a callback function to run when we have an individual connection
@@ -206,10 +213,10 @@ io.sockets.on('connection',
 );
 ```
 
-The anonymous callback function receives a socket argument.  This socket argument is a reference for the current client connected.  That client can also be passed call back functions.  For example:
+The anonymous callback function receives a socket argument.  This socket argument is a reference for the current client connected.  That client can also be passed callback functions.  For example, here is a callback for when a client disconnects.
 
 ```javascript
- // We are given a websocket object in our function
+  // We are given a websocket object in our function
   function (socket) {
     console.log("We have a new client: " + socket.id);
     socket.on('disconnect', function() {
@@ -217,8 +224,6 @@ The anonymous callback function receives a socket argument.  This socket argumen
     });
   }
 ```
-
-Now each socket will log a message to the console when disconnected.
 
 We can also create custom callbacks for certain kinds of events.  Let's make up an event called "mouse."  Our p5 sketch will send mouseX and mouseY for each "mouse" event.  The server can handle that event by sending back that data to any other connected clients.
 
@@ -233,9 +238,9 @@ We can also create custom callbacks for certain kinds of events.  Let's make up 
     );
 ```
 
-Now we have a socket server that receives mouse coordinates and passes them back to all other connected clients. (Note that the server does not broadcast the data back to the sender itself though that can be accomplished with `io.sockets.emit('mouse', data);`.)
+Now we have a socket server that receives mouse coordinates and passes them back to all other connected clients. (Note that the server does not broadcast the data back to the sender itself; that can be accomplished with `io.sockets.emit('mouse', data);`.)
 
-All we have left to do is broadcast and receive the mouse values from our p5 sketch itself.  To accomplish this, we initialize a socket in setup.
+All we have left to do is broadcast and receive the mouse values from our p5 sketch itself.  Remember this is the part that is executed by the client browser itself and is not part of the server program.   Here, we use the same socket.io module in `setup()`.
 
 ```javascript
 var socket;
@@ -280,3 +285,14 @@ function setup() {
 ```
 
 See [the full example](https://github.com/lmccart/itp-creative-js/tree/master/week6/04_socket_server) for all the pieces working together.
+
+Tom Igoe also has [a great tutorial for using a web socket to send data from an arduino](http://www.tigoe.com/pcomp/code/arduinowiring/1096/).
+
+## Deploying your app
+
+This wiki only covers how to set up and run simple node servers locally.  When you want to release your app into the wild, you'll need an actual server to run your app on.  
+
+* [Node.js running on heroku](https://devcenter.heroku.com/categories/nodejs)
+* [Node.js and Amazon web services](https://aws.amazon.com/developers/getting-started/nodejs/)
+* From Shawn's Live Web course: [Sam Slover's notes on Node.js and Amazon EC2](http://itp.nyu.edu/~sve204/liveweb_fall2013/amazon-node-server-setup.txt)
+
