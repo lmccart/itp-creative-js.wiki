@@ -22,7 +22,7 @@ Link below to your final project proposal. It's up to you to best present your i
 * Sharon 
 
 ### May 2
-* Louise [Online representation of my thesis visual sound synthesis](http://louimartha.tumblr.com/) [first stage](http://louimartha.tumblr.com/)http://itp.nyu.edu/~llf244/CreativeJavascript/Week4/)
+* Louise [Online representation of my thesis visual sound synthesis](http://louimartha.tumblr.com/) [first stage](http://itp.nyu.edu/~llf244/CreativeJavascript/Week4/)
 * Alexander
 * WoonYung 
 * Sisa
