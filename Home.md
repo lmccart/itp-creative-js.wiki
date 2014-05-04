@@ -13,6 +13,7 @@ Lauren
 * [Week 2](https://github.com/lmccart/itp-creative-js/wiki/Week-2-Homework-Lauren)
 * [Week 3](https://github.com/lmccart/itp-creative-js/wiki/Week-3-Homework-Lauren)
 * [Final Project Proposal](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Proposal-Lauren)
+* [Final Project Links](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Lauren)
 
 Dan
 * [Week 1](https://github.com/lmccart/itp-creative-js/wiki/Week-1-Homework-Dan)
