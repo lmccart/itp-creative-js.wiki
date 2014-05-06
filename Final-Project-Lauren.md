@@ -14,7 +14,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Ben Gullard
 * Rosalie Yu & Michelle Lin - [(CORE)](http://whatthebagel.com/final-parallax/)
 * Isi Azu
-* Jiwon Yoon
+* Jiwon Yoon - [Clean your room](http://jiwonyoonworks.com/showroom/draggablecubes.html)
 * JungHyun Moon
 * Pedro Galvao Cesar de Oliveira 
 * Gladys Chan
