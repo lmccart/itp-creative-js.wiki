@@ -12,7 +12,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Amanda Gelb & Kate Sukpisanx
 * Arielle Hein
 * Ben Gullard
-* Rosalie Yu & Michelle Lin
+* Rosalie Yu & Michelle Lin - [(CORE)](http://whatthebagel.com/final-parallax/)
 * Isi Azu
 * Jiwon Yoon
 * JungHyun Moon
