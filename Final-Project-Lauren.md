@@ -2,7 +2,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 
 ##Final project links
 
-* Jung Min Hong
+* Jung Min Hong [Telephone Pictionary] (http://www.reginahong.com/JS/final/index.html)
 * Justin Restauri [Wall of Sound](http://justinr.me/Creative_JS/final/)
 * Michelle Cortese [Shop/Info site for log(me)](http://itp.nyu.edu/~mc4562/creative-js/logme-site/about/)
 * Tessa Ndiaye
