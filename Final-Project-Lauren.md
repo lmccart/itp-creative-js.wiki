@@ -5,7 +5,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Jung Min Hong [Telephone Pictionary] (http://www.reginahong.com/JS/final/index.html)
 * Justin Restauri [Wall of Sound](http://justinr.me/Creative_JS/final/)
 * Michelle Cortese [Shop/Info site for log(me)](http://itp.nyu.edu/~mc4562/creative-js/logme-site/about/)
-* Tessa Ndiaye
+* Tessa Ndiaye [A Journey Into The Cooper-Hewitt](http://www.eu-nice.metartcenter.com/cw/final/index.html)
 * Tiffany Hewlett
 * Valerie Chen - [Toto Cuckoo](http://itp.nyu.edu/~vjc258/Cuckoo/cuckoo.html)
 * Fletcher Bach
