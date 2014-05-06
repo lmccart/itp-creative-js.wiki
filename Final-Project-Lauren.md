@@ -10,7 +10,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Valerie Chen - [Toto Cuckoo](http://itp.nyu.edu/~vjc258/Cuckoo/cuckoo.html)
 * Fletcher Bach
 * Amanda Gelb & Kate Sukpisanx
-* Arielle Hein
+* Arielle Hein - [HAPPY COMPOST PROJECT] (http://coloringchaos.cc/creativejs/compostScroll/index.html)
 * Ben Gullard
 * Rosalie Yu & Michelle Lin - [(CORE)](http://whatthebagel.com/final-parallax/)
 * Isi Azu
