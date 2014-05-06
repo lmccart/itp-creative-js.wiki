@@ -7,7 +7,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Michelle Cortese [Shop/Info site for log(me)](http://itp.nyu.edu/~mc4562/creative-js/logme-site/about/)
 * Tessa Ndiaye [A Journey Into The Cooper-Hewitt](http://www.eu-nice.metartcenter.com/cw/final/index.html)
 * Tiffany Hewlett [bodyRef on reddit](http://stu.itp.nyu.edu/~tkh242/TBlog/bodyRef/index.html)
-* Valerie Chen - [Toto Cuckoo](http://itp.nyu.edu/~vjc258/Cuckoo/cuckoo.html)
+* Valerie Chen - [Toto Cuckoo](http://stu.itp.nyu.edu/~vjc258/Cuckoo/cuckoo.html)
 * Fletcher Bach
 * Amanda Gelb & Kate Sukpisanx
 * Arielle Hein - [HAPPY COMPOST PROJECT] (http://coloringchaos.cc/creativejs/compostScroll/index.html)
