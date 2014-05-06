@@ -15,6 +15,6 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Rosalie Yu & Michelle Lin - [(CORE)](http://whatthebagel.com/final-parallax/)
 * Isi Azu
 * Jiwon Yoon - [Clean your room](http://jiwonyoonworks.com/showroom/draggablecubes.html)
-* JungHyun Moon
+* JungHyun Moon [Interactive & Responsive Portfolio](http://moonjunghyun.com/new/)
 * Pedro Galvao Cesar de Oliveira 
 * Gladys Chan - [Wind/oh!](http://www.bewarehandbag.com/ITP/CreativeJavascript/Windoh/)
