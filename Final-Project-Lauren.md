@@ -11,7 +11,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Fletcher Bach
 * Amanda Gelb & Kate Sukpisanx
 * Arielle Hein - [HAPPY COMPOST PROJECT] (http://coloringchaos.cc/creativejs/compostScroll/index.html)
-* Ben Gullard
+* Ben Gullard - [DROP THE MIC](www.bengullard.com/Drop_Mic/)
 * Rosalie Yu & Michelle Lin - [(CORE)](http://whatthebagel.com/final-parallax/)
 * Isi Azu
 * Jiwon Yoon - [Clean your room](http://jiwonyoonworks.com/showroom/draggablecubes.html)
