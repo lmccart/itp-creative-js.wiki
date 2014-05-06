@@ -13,7 +13,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Arielle Hein - [HAPPY COMPOST PROJECT] (http://coloringchaos.cc/creativejs/compostScroll/index.html)
 * Ben Gullard - [DROP THE MIC](http://www.bengullard.com/Drop_Mic/)
 * Rosalie Yu & Michelle Lin - [(CORE)](http://whatthebagel.com/final-parallax/)
-* Isi Azu
+* Isi Azu - [Viral Ecology] - (http://www.isiazu.com/js)
 * Jiwon Yoon - [Clean your room](http://jiwonyoonworks.com/showroom/draggablecubes.html)
 * JungHyun Moon [Interactive & Responsive Portfolio](http://moonjunghyun.com/new/)
 * Pedro Galvao Cesar de Oliveira 
