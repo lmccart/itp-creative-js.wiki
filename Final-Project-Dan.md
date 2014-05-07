@@ -3,3 +3,22 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 ##Final project links
 
 * Name, [Project Title](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Dan), any comments, [any other links](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Dan)
+* Saki
+* Adrian
+* Louise
+* Seiya
+* Inpyo
+* Vanessa
+* Sharon 
+* Amelia
+* Leslie
+* BREAK
+* Edwin
+* WoonYung 
+* Sisa
+* Rafael
+* Katie 
+* Eojin
+* Kang
+* Xander
+* Sergio
