@@ -4,7 +4,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 
 * Name, [Project Title](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Dan), any comments, [any other links](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Dan)
 * Saki
-* Adrian
+* Adrian [NY Skyline](http://sasitp.com/skyline/)
 * Louise
 * Seiya
 * Inpyo
