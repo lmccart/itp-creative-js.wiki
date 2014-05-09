@@ -11,7 +11,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Vanessa
 * Sharon [I love you SOOOO much!] (http://unoseistres.com/javascript/comic/example.html)
 * Amelia [Saddest Song in the World] (http://www.inventioninbrooklyn.com/sadsongs)
-* Leslie
+* Leslie [Sound Kit] (http://www.leslieslin.com/rain/index.html)
 * BREAK
 * Edwin
 * WoonYung [Favicon drawing] (http://favicon-drawing.herokuapp.com/)
