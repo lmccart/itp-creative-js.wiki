@@ -9,7 +9,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Seiya
 * Inpyo [Flight Pattern](http://itp.ipchang.net/cjs/final1/),[Flight Pattern2](http://itp.ipchang.net/cjs/final2/)
 * Vanessa
-* Sharon 
+* Sharon [I love you SOOOO much!] (http://unoseistres.com/javascript/comic/example.html)
 * Amelia [Saddest Song in the World] (http://www.inventioninbrooklyn.com/sadsongs)
 * Leslie
 * BREAK
