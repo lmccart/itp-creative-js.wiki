@@ -19,6 +19,6 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Rafael
 * Katie [Let's make fun of celebrities with sockets today](http://ec2-54-200-31-248.us-west-2.compute.amazonaws.com:9595/)
 * Eojin
-* Kang
+* Kang [jukebox](http://166.78.159.144:8080/CJSfinal.html)
 * Xander
 * Sergio
