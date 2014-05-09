@@ -6,7 +6,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Saki [My Geolocated Video Album](http://sakihayashi.net/homework_creative_javascripts/final_test05/test_geo.html)
 * Adrian [NY Skyline](http://sasitp.com/skyline/)
 * Louise[Drawing sound1](http://itp.nyu.edu/~llf244/CreativeJavascript/Week5/) & [Drawing sound2] (http://itp.nyu.edu/~llf244/CreativeJavascript/Week6/)And here is another [sketch](http://itp.nyu.edu/~llf244/CreativeJavascript/Week4/) 
-* Seiya
+* Seiya [Latex Pixels](http://s5884.com/c/LatexPixels/)
 * Inpyo [Flight Pattern](http://itp.ipchang.net/cjs/final1/),[Flight Pattern2](http://itp.ipchang.net/cjs/final2/)
 * Vanessa [King of the Frogs](http://vanessajoho.com/creativeJS/KingofFrogs/index.html)
 * Sharon [I love you SOOOO much!] (http://unoseistres.com/javascript/comic/example.html)
