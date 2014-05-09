@@ -8,7 +8,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Louise[Drawing sound1](http://itp.nyu.edu/~llf244/CreativeJavascript/Week5/) & [Drawing sound2] (http://itp.nyu.edu/~llf244/CreativeJavascript/Week6/)And here is another [sketch](http://itp.nyu.edu/~llf244/CreativeJavascript/Week4/) 
 * Seiya
 * Inpyo [Flight Pattern](http://itp.ipchang.net/cjs/final1/),[Flight Pattern2](http://itp.ipchang.net/cjs/final2/)
-* Vanessa
+* Vanessa [King of the Frogs](http://vanessajoho.com/creativeJS/KingofFrogs/index.html)
 * Sharon [I love you SOOOO much!] (http://unoseistres.com/javascript/comic/example.html)
 * Amelia [Saddest Song in the World] (http://www.inventioninbrooklyn.com/sadsongs)
 * Leslie [Sound Kit] (http://www.leslieslin.com/rain/index.html)
