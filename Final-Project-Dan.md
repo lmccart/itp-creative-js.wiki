@@ -7,7 +7,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Adrian [NY Skyline](http://sasitp.com/skyline/)
 * Louise[Drawing sound1](http://itp.nyu.edu/~llf244/CreativeJavascript/Week5/) & [Drawing sound2] (http://itp.nyu.edu/~llf244/CreativeJavascript/Week6/)And here is another [sketch](http://itp.nyu.edu/~llf244/CreativeJavascript/Week4/) 
 * Seiya
-* Inpyo
+* Inpyo [Flight Pattern](http://itp.ipchang.net/cjs/final1/),[Flight Pattern2](http://itp.ipchang.net/cjs/final2/)
 * Vanessa
 * Sharon 
 * Amelia [Saddest Song in the World] (http://www.inventioninbrooklyn.com/sadsongs)
