@@ -15,7 +15,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * BREAK
 * Edwin
 * WoonYung [Favicon drawing] (http://favicon-drawing.herokuapp.com/)
-* Sisa
+* Sisa [Bolivia Categories] (http://www.itp.sisabueno.com/Master/CJS/Week7C/)
 * Rafael[My project with compared experiences(different cities)](http://www.rafagb.com/Thesis)
 * Katie [Let's make fun of celebrities with sockets today](http://ec2-54-200-31-248.us-west-2.compute.amazonaws.com:9595/)
 * Eojin
