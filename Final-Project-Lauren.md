@@ -9,7 +9,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Tiffany Hewlett [bodyRef on reddit](http://stu.itp.nyu.edu/~tkh242/TBlog/bodyRef/index.html)
 * Valerie Chen - [Toto Cuckoo](http://stu.itp.nyu.edu/~vjc258/Cuckoo/cuckoo.html)
 * Fletcher Bach
-* Amanda Gelb & Kate Sukpisanx
+* Amanda Gelb & Kate Sukpisan - [Art Channel](http://www.katevisuth.net/ux)
 * Arielle Hein - [HAPPY COMPOST PROJECT] (http://coloringchaos.cc/creativejs/compostScroll/index.html)
 * Ben Gullard - [DROP THE MIC](http://www.bengullard.com/Drop_Mic/)
 * Rosalie Yu & Michelle Lin - [(CORE)](http://whatthebagel.com/final-parallax/)
