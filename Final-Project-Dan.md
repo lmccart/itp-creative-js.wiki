@@ -13,7 +13,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Amelia [Saddest Song in the World] (http://www.inventioninbrooklyn.com/sadsongs)
 * Leslie [Sound Kit] (http://www.leslieslin.com/rain/index.html)
 * BREAK
-* Edwin
+* Edwin [Cuckoo Reminder App] (http://itp.junglebrains.com/cuckoo-reminder-app/)
 * WoonYung [Favicon drawing] (http://favicon-drawing.herokuapp.com/)
 * Sisa [Bolivia Categories - only linking to one video right now] (http://www.itp.sisabueno.com/Master/CJS/Week7C/)
 * Rafael[My project with compared experiences(different cities)](http://www.rafagb.com/Thesis)
