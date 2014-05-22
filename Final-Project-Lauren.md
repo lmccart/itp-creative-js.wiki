@@ -16,5 +16,5 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Isi Azu - [Viral Ecology](http://www.isiazu.com/js)
 * Jiwon Yoon - [Clean your room](http://jiwonyoonworks.com/showroom/draggablecubes.html)
 * JungHyun Moon [Interactive & Responsive Portfolio](http://moonjunghyun.com/new/)
-* Pedro Galvao Cesar de Oliveira 
+* Pedro Galvao Cesar de Oliveira - [Glit.ch](http://onemorepixel.cc/cjs/final/index.html)
 * Gladys Chan - [Wind/oh!](http://www.bewarehandbag.com/ITP/CreativeJavascript/Windoh/)
