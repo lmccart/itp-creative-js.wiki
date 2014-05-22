@@ -8,7 +8,7 @@ All final projects will be presented on Tuesday, May 6. Plan on 2-3 minutes of p
 * Tessa Ndiaye [A Journey Into The Cooper-Hewitt](http://www.eu-nice.metartcenter.com/cw/final/index.html)
 * Tiffany Hewlett [bodyRef on reddit](http://stu.itp.nyu.edu/~tkh242/TBlog/bodyRef/index.html)
 * Valerie Chen - [Toto Cuckoo](http://stu.itp.nyu.edu/~vjc258/Cuckoo/cuckoo.html)
-* Fletcher Bach
+* Fletcher Bach - [paperChaser](http://www.fletcherlearns.com/creativeJavascript/paperChaser/prototype.html)
 * Amanda Gelb & Kate Sukpisan - [Art Channel](http://www.katevisuth.net/ux)
 * Arielle Hein - [HAPPY COMPOST PROJECT] (http://coloringchaos.cc/creativejs/compostScroll/index.html)
 * Ben Gullard - [DROP THE MIC](http://www.bengullard.com/Drop_Mic/)
