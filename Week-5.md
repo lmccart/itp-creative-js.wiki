@@ -89,7 +89,7 @@ You can think of the purpose of s as initializing everything we need for a p5 sk
 As we've seen with JavaScript, anytime we pass a function into another function is an opportunity to declare that function anonymously.  Here is how we wrote it above.
 
 ```
-var s = function( sketch) {
+var s = function( sketch ) {
    // empty
 };
 var myp5 = new p5(s);
