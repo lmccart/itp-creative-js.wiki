@@ -63,7 +63,7 @@ var s = function( sketch ) {
 var s = function( sketch ) {
   sketch.setup = function() {
   };
-}
+};
 ```
 
 Those functions have their own context, yet have access to anything declared around them as well.
