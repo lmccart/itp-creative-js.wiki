@@ -6,8 +6,8 @@ Creative JavaScript (Spring 2014)
 How do the tools and platforms we work with shape the things we create? How do creative and computational ideas transform across media, and what does it mean to create for the internet? Using [p5.js](https://github.com/lmccart/p5.js), a new Processing library for the web, students will learn the basics of the JavaScript language and explore interactive media online. In addition to canvas graphics, the course will also cover HTML5 and DOM manipulation, working with APIs, data and JSON, interactivity across a range of devices, and the integration and use of other JS libraries. Strategies for code organization and structure, sharing and documentation, and version control (GitHub) will also be discussed. This is a beginner level class, though students should have taken Introduction to Computational Media or have similar experience. This two-credit course will meet the last seven weeks of the semester.
 
 #Section Pages and Homework Links
-- Lauren McCarthy, Tuesdays, 9:30am-12:00pm, [Section Info](https://github.com/lmccart/itp-creative-js/blob/master/McCarthy-Tues-2014.md)
-- Daniel Shiffman, Fridays, 12:30pm-3:00pm, [Section Info](https://github.com/lmccart/itp-creative-js/blob/master/Shiffman-Fri-2014.md)
+- Lauren McCarthy, Tuesdays, 9:30am-12:00pm, [Section Info](https://github.com/lmccart/itp-creative-js/blob/master/Spring-2014/McCarthy-Tues-2014.md)
+- Daniel Shiffman, Fridays, 12:30pm-3:00pm, [Section Info](https://github.com/lmccart/itp-creative-js/blob/master/Spring-2014/Shiffman-Fri-2014.md)
 - [All Notes and Homework Pages](https://github.com/lmccart/itp-creative-js/wiki)
 
 #Mailing List
@@ -15,28 +15,28 @@ How do the tools and platforms we work with shape the things we create? How do c
 
 #Syllabus
 
-###[Week 1](https://github.com/lmccart/itp-creative-js/wiki/Week-1)
+###[Week 1](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-1)
 * Course intro / expectations
 * Intro to workflow with p5.js: editor, server, console
 * Processing > p5.js conversion
 * Intro to JavaScript: basics
 
-###[Week 2](https://github.com/lmccart/itp-creative-js/wiki/Week-2)
+###[Week 2](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-2)
 * "Classes" and prototypes
 * Inheritance
 
-###[Week 3](https://github.com/lmccart/itp-creative-js/wiki/Week-3)
+###[Week 3](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-3)
 * Beyond the canvas: HTML, CSS, DOM manipulation.
 
-###[Week 4](https://github.com/lmccart/itp-creative-js/wiki/Week-4)
+###[Week 4](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-4)
 * p5.js with data / APIs (callbacks)
 
-###[Week 5](https://github.com/lmccart/itp-creative-js/wiki/Week-5)
+###[Week 5](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-5)
 * Instantiating p5, namespacing.
 * Encapsulation, closures and scope.
 * Integrating other JS libraries / frameworks.
 
-###[Week 6](https://github.com/lmccart/itp-creative-js/wiki/Week-6)
+###[Week 6](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-6)
 * Mobile, touch events
 * Basic server side programming with node
 * Debugging techniques for JS.
