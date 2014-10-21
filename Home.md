@@ -1,23 +1,20 @@
-## Notes
-* [Week 1](https://github.com/lmccart/itp-creative-js/wiki/Week-1)
-* [Week 2](https://github.com/lmccart/itp-creative-js/wiki/Week-2)
-* [Week 3](https://github.com/lmccart/itp-creative-js/wiki/Week-3)
-* [Week 4](https://github.com/lmccart/itp-creative-js/wiki/Week-4)
-* [Week 5](https://github.com/lmccart/itp-creative-js/wiki/Week-5)
-* [Week 6](https://github.com/lmccart/itp-creative-js/wiki/Week-6)
-
-## Homework
-
-Lauren
-* [Week 1](https://github.com/lmccart/itp-creative-js/wiki/Week-1-Homework-Lauren)
-* [Week 2](https://github.com/lmccart/itp-creative-js/wiki/Week-2-Homework-Lauren)
-* [Week 3](https://github.com/lmccart/itp-creative-js/wiki/Week-3-Homework-Lauren)
-* [Final Project Proposal](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Proposal-Lauren)
-* [Final Project Links](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Lauren)
-
-Dan
-* [Week 1](https://github.com/lmccart/itp-creative-js/wiki/Week-1-Homework-Dan)
-* [Week 2](https://github.com/lmccart/itp-creative-js/wiki/Week-2-Homework-Dan)
-* [Week 3](https://github.com/lmccart/itp-creative-js/wiki/Week-3-Homework-Dan)
-* [Final Project Proposal](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Proposal-Dan)
-* [Final Project Links](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Dan)
+## Spring 2014, Archive
+* Notes
+ * [Week 1](https://github.com/lmccart/itp-creative-js/wiki/Week-1)
+ * [Week 2](https://github.com/lmccart/itp-creative-js/wiki/Week-2)
+ * [Week 3](https://github.com/lmccart/itp-creative-js/wiki/Week-3)
+ * [Week 4](https://github.com/lmccart/itp-creative-js/wiki/Week-4)
+ * [Week 5](https://github.com/lmccart/itp-creative-js/wiki/Week-5)
+ * [Week 6](https://github.com/lmccart/itp-creative-js/wiki/Week-6)
+* Homework - Lauren
+ * [Week 1](https://github.com/lmccart/itp-creative-js/wiki/Week-1-Homework-Lauren)
+ * [Week 2](https://github.com/lmccart/itp-creative-js/wiki/Week-2-Homework-Lauren)
+ * [Week 3](https://github.com/lmccart/itp-creative-js/wiki/Week-3-Homework-Lauren)
+ * [Final Project Proposal](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Proposal-Lauren)
+ * [Final Project Links](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Lauren)
+* Homework - Dan
+ * [Week 1](https://github.com/lmccart/itp-creative-js/wiki/Week-1-Homework-Dan)
+ * [Week 2](https://github.com/lmccart/itp-creative-js/wiki/Week-2-Homework-Dan)
+ * [Week 3](https://github.com/lmccart/itp-creative-js/wiki/Week-3-Homework-Dan)
+ * [Final Project Proposal](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Proposal-Dan)
+ * [Final Project Links](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Dan)
