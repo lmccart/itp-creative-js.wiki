@@ -78,5 +78,5 @@
 * Scope
 
 ##Homework
-* [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Week-1-Homework-Lauren)
-* [Section 2, Dan](https://github.com/lmccart/itp-creative-js/wiki/Week-1-Homework-Dan)
+* [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-1-Homework-Lauren)
+* [Section 2, Dan](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-1-Homework-Dan)
