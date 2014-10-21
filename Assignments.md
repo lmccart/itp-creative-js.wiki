@@ -7,6 +7,9 @@
 
 3. Host the sketch somewhere (post your index.html, sketch.js, and p5.js on the web, so you can view the running sketch). Post a link below.
 
+
+###Assignment links
+
 * Dana Reginiano 
 * Danqing Wang
 * David Cihelna 
