@@ -104,5 +104,5 @@ DOM example from last week:
 * https://gist.github.com/afeld/4952991
 
 ##Homework
-* [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Proposal-Lauren)
-* [Section 2, Dan](https://github.com/lmccart/itp-creative-js/wiki/Final-Project-Proposal-Dan)
+* [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Final-Project-Proposal-Lauren)
+* [Section 2, Dan](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Final-Project-Proposal-Dan)
