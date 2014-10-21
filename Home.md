@@ -1,6 +1,7 @@
 * [Assignments](https://github.com/lmccart/itp-creative-js/wiki/Assignments)
 
 ## Spring 2014, Archive
+* [Syllabus](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014-Syllabus)
 * Notes
  * [Week 1](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-1)
  * [Week 2](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-2)
