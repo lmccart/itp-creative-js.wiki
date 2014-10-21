@@ -121,5 +121,5 @@ var fish = createHTMLImage(“fish.jpg”);
 * [Mozilla CSS guide](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started)
 
 ##Homework
-* [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Week-3-Homework-Lauren)
-* [Section 2, Dan](https://github.com/lmccart/itp-creative-js/wiki/Week-3-Homework-Dan)
+* [Section 1, Lauren](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-3-Homework-Lauren)
+* [Section 2, Dan](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-3-Homework-Dan)
