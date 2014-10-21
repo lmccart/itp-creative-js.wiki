@@ -3,7 +3,7 @@
 1. Sign up for the Creative JS [google group](https://groups.google.com/a/nyu.edu/forum/?hl=en#!forum/itp-creative-js-group). This is a place to ask questions, share ideas, links, and inspiration.
 
 2. Convert a previous ICM or other Processing sketch to p5.js. First do a direct conversion, then modify or add one element of the sketch to address the new context of the web. We have yet to talk about much web specific functionality (mobile, touch, various browsers, etc), but think of this more as a conceptual exercise than a technical one. How might you change the content of your sketch to acknowledge or celebrate the fact that it’s running on the web?
-* [Examples](http://p5js.org/learn/#examples) of [Processing examples](http://processing.org/examples/) converted to p5.js.
+  * [Examples](http://p5js.org/learn/#examples) of [Processing examples](http://processing.org/examples/) converted to p5.js.
 
 3. Host the sketch somewhere (post your index.html, sketch.js, and p5.js on the web, so you can view the running sketch). Post a link below.
 
