@@ -1,4 +1,4 @@
-Create a sketch that incorporates other HTML elements in addition to the canvas. Consider including a style sheet as well.  For reminders, [here is the handout](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-3) with links for additional resources and [here are examples](https://github.com/lmccart/itp-creative-js/tree/master/Spring-2014/Week-3).
+Create a sketch that incorporates other HTML elements in addition to the canvas. Consider including a style sheet as well.  For reminders, [here is the handout](https://github.com/lmccart/itp-creative-js/wiki/Spring-2014:-Week-3) with links for additional resources and [here are examples](https://github.com/lmccart/itp-creative-js/tree/master/Spring-2014/week3).
 
 ## Homework links
 Please put your name linked to your homework sketch below.
