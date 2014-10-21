@@ -6,3 +6,17 @@ Convert a previous ICM or other Processing sketch to p5.js. First do a direct co
 * [Examples](http://p5js.org/learn/#examples) of [Processing examples](http://processing.org/examples/) converted to p5.js.
 
 Host the sketch somewhere (post your index.html, sketch.js, and p5.js on the web, so you can view the running sketch). Post a link below.
+
+* Dana Reginiano 
+* Danqing Wang
+* David Cihelna 
+* Diana Freed 
+* Jinyi Fu 
+* John Choi
+* Marc Abi-Samra 
+* Michael Ricca 
+* Qingyuan Chen 
+* Sheri Manson
+* Susanne Forchheime
+* Xinyi Deng 
+* Yu Hu  
