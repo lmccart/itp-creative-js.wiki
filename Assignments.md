@@ -18,7 +18,7 @@
 * John Choi
 * Marc Abi-Samra 
 * Michael Ricca 
-* Qingyuan Chen 
+* Luna Chen 
 * Sheri Manson
 * Susanne Forchheime
 * Xinyi Deng 
