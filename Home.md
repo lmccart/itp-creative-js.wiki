@@ -1,3 +1,5 @@
+## Fall 2014
+* [Syllabus](https://github.com/lmccart/itp-creative-js)
 * [Assignments](https://github.com/lmccart/itp-creative-js/wiki/Assignments)
 
 ## Spring 2014, Archive
