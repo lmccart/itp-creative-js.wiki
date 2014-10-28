@@ -14,7 +14,7 @@
 * Danqing Wang
 * David Cihelna 
 * Diana Freed 
-* Jinyi Fu 
+* [Jinyi Fu](http://ginnyfu.com/itpHW/creativeJavascript/HW1/)
 * [John Choi](http://j-namuchoi.com/creativejs/week1/)
 * Marc Abi-Samra 
 * Michael Ricca 
