@@ -15,7 +15,7 @@
 * David Cihelna 
 * Diana Freed 
 * Jinyi Fu 
-* John Choi
+* [John Choi](http://j-namuchoi.com/creativejs/week1/)
 * Marc Abi-Samra 
 * Michael Ricca 
 * Luna Chen 
