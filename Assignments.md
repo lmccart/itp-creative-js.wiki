@@ -27,6 +27,5 @@
 
 ## Assignment 2 (DUE 11/5)
 
-* Read [Vannevar Bush's As We May Think](http://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/), come prepared to discuss.
 * Make a work of hypertext art, fiction, or poetry. Create a basic web server with Servi, following the instructions in the notes, and publish some HTML, CSS, and JS. You can be as practical or as silly as you like; playfulness is encouraged. Some inspiration on [Rhizome](http://rhizome.org/artbase/collections/2/) and [Dia](http://www.diaart.org/artist_web_projects). Also check out [Zoe Quinn's Depression Quest](http://www.depressionquest.com) and [Mouchette](http://www.mouchette.org/).
 * Put your work online with a simple HTTP server using Servi and add a link to it below.
