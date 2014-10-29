@@ -20,7 +20,7 @@
 * Michael Ricca 
 * [Luna Chen](http://www.chenqingyuan.me/itp/creativejs/week1ink/) 
 * Sheri Manson
-* Susanne Forchheime
+* [Susanne Forchheime](http://www.forchheimer.se/susanne/ITP/?cat=18)
 * [Xinyi Deng](https://github.com/DDrug/CreativeJS/tree/master/hw1) 
 * Yu Hu  
 
