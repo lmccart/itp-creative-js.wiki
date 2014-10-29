@@ -20,7 +20,7 @@
 * [Michael Ricca](http://kinetec.org/js_hw1/) 
 * [Michelle Chandra](https://github.com/michellechandra/creativejs)
 * [Luna Chen](http://www.chenqingyuan.me/itp/creativejs/week1ink/) 
-* Sheri Manson
+* [S. Manson] (http://we.tl/9VhpeOOdBu)
 * [Susanne Forchheime](http://www.forchheimer.se/susanne/ITP/?cat=18)
 * [Xinyi Deng](https://github.com/DDrug/CreativeJS/tree/master/hw1) 
 * [Yu Hu] (http://172.16.230.224:8080/) 
