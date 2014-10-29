@@ -18,7 +18,7 @@
 * [John Choi](http://j-namuchoi.com/creativejs/week1/)
 * Marc Abi-Samra 
 * Michael Ricca 
-* Luna Chen 
+* [Luna Chen](http://www.chenqingyuan.me/itp/creativejs/week1ink/) 
 * Sheri Manson
 * Susanne Forchheime
 * [Xinyi Deng](https://github.com/DDrug/CreativeJS/tree/master/hw1) 
