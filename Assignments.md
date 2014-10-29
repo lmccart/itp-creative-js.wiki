@@ -21,7 +21,7 @@
 * Luna Chen 
 * Sheri Manson
 * Susanne Forchheime
-* Xinyi Deng 
+* [Xinyi Deng](https://github.com/DDrug/CreativeJS/tree/master/hw1) 
 * Yu Hu  
 
 
