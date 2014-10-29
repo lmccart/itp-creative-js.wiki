@@ -10,7 +10,7 @@
 
 ###Assignment links
 
-* Dana Reginiano 
+* [Dana Reginiano](http://danareginiano.com/p5/empty-example/index.html)
 * Danqing Wang
 * David Cihelna 
 * Diana Freed 
