@@ -22,7 +22,7 @@
 * Sheri Manson
 * [Susanne Forchheime](http://www.forchheimer.se/susanne/ITP/?cat=18)
 * [Xinyi Deng](https://github.com/DDrug/CreativeJS/tree/master/hw1) 
-* Yu Hu  
+* [Yu Hu] (http://172.16.230.224:8080/) 
 
 
 ## Assignment 2 (DUE 11/5)
