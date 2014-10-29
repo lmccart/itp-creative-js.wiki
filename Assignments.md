@@ -18,6 +18,7 @@
 * [John Choi](http://j-namuchoi.com/creativejs/week1/)
 * Marc Abi-Samra 
 * Michael Ricca 
+* [Michelle Chandra](https://github.com/michellechandra/creativejs)
 * [Luna Chen](http://www.chenqingyuan.me/itp/creativejs/week1ink/) 
 * Sheri Manson
 * [Susanne Forchheime](http://www.forchheimer.se/susanne/ITP/?cat=18)
