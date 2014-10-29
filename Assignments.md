@@ -27,5 +27,12 @@
 
 ## Assignment 2 (DUE 11/5)
 
-* Make a work of hypertext art, fiction, or poetry. Create a basic web server with Servi, following the instructions in the notes, and publish some HTML, CSS, and JS. You can be as practical or as silly as you like; playfulness is encouraged. Some inspiration on [Rhizome](http://rhizome.org/artbase/collections/2/) and [Dia](http://www.diaart.org/artist_web_projects). Also check out [Zoe Quinn's Depression Quest](http://www.depressionquest.com) and [Mouchette](http://www.mouchette.org/).
+* Make a work of hypertext art, fiction, or poetry. Create a basic web server with Servi, following the instructions in the notes, and publish some HTML and CSS. You can be as practical or as silly as you like; playfulness is encouraged. 
+  * Some inspiration on [Rhizome](http://rhizome.org/artbase/collections/2/) and [Dia](http://www.diaart.org/artist_web_projects). 
+  * [MTAA Simple Net Art Diagram](http://www.mteww.com/images/netartdiagram.gif) - [context] (http://www.mtaa.net/mtaaRR/off-line_art/snad.html) "Art made online exists solely if realized by both author and viewer, since an experience of the work is possible only once, or if, it is accessed. Until then, its location remains undefined and unmapped, without any physical manifestation." (Tribe/Jana, 2006)
+  * [Mouchette](http://www.mouchette.org/)
+  * Olia Lialina, [My Boyfriend Came Back From The War](http://www.teleportacia.org/war/)
+  * http://wwwwwwwww.jodi.org
+  * Young-Hae Chang Heavy Industries, [BUST DOWN THE DOOR AGAIN!](http://yhchang.com/GATES_OF_HELL.html)
+  * Zoe Quinn, [Depression Quest](http://www.depressionquest.com)
 * Put your work online with a simple HTTP server using Servi and add a link to it below.
