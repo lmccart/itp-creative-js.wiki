@@ -11,7 +11,7 @@
 ###Assignment links
 
 * [Dana Reginiano](http://danareginiano.com/p5/empty-example/index.html)
-* Danqing Wang
+* Danqing Wang [github](https://github.com/vvvictoria/Creative-Js-week1)
 * David Cihelna 
 * Diana Freed 
 * [Jinyi Fu](http://ginnyfu.com/itpHW/creativeJavascript/HW1/)
