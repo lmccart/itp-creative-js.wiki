@@ -16,7 +16,7 @@
 * [Jinyi Fu](http://ginnyfu.com/itpHW/creativeJavascript/HW1/)
 * [John Choi](http://j-namuchoi.com/creativejs/week1/)
 * Marc Abi-Samra 
-* [Michael Ricca](http://kinetec.org/js_hw1/) 
+* [Mike Ricca](http://kinetec.org/js_hw1/) 
 * [Michelle Chandra](https://github.com/michellechandra/creativejs)
 * [Luna Chen](http://www.chenqingyuan.me/itp/creativejs/week1ink/) 
 * [Sheri Manson] (http://we.tl/9VhpeOOdBu)
@@ -46,10 +46,10 @@
 * Jinyi Fu
 * John Choi
 * Marc Abi-Samra 
-* Michael Ricca
+* Mike Ricca
 * Michelle Chandra
 * Luna Chen 
-* Sheir Manson
+* Sheri Manson
 * Susanne Forchheime
 * Xinyi Deng
 * Yu Hu
