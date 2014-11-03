@@ -55,3 +55,26 @@
 * Susanne Forchheime
 * Xinyi Deng
 * Yu Hu
+
+
+## Assignment 3 (DUE 11/12)
+
+
+###Assignment links
+
+* Dana Reginiano
+* Danqing Wang
+* David Cihelna 
+* Diana Freed 
+* Jinyi Fu
+* John Choi
+* Marc Abi-Samra 
+* Michael Ricca
+* Michelle Chandra
+* Luna Chen 
+* S. Manson
+* Susanne Forchheime
+* Xinyi Deng
+* Yu Hu
+
+
