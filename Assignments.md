@@ -12,7 +12,6 @@
 
 * [Dana Reginiano](http://danareginiano.com/p5/empty-example/index.html)
 * Danqing Wang [github](https://github.com/vvvictoria/Creative-Js-week1)
-* David Cihelna 
 * Diana Freed 
 * [Jinyi Fu](http://ginnyfu.com/itpHW/creativeJavascript/HW1/)
 * [John Choi](http://j-namuchoi.com/creativejs/week1/)
@@ -43,7 +42,6 @@
 
 * Dana Reginiano
 * Danqing Wang
-* David Cihelna 
 * Diana Freed 
 * Jinyi Fu
 * John Choi
@@ -64,7 +62,6 @@
 
 * Dana Reginiano
 * Danqing Wang
-* David Cihelna 
 * Diana Freed 
 * Jinyi Fu
 * John Choi
