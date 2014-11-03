@@ -37,3 +37,18 @@
   * Young-Hae Chang Heavy Industries, [BUST DOWN THE DOOR AGAIN!](http://yhchang.com/GATES_OF_HELL.html)
   * Zoe Quinn, [Depression Quest](http://www.depressionquest.com)
 * Put your work online with a simple HTTP server using Servi and add a link to it below.
+
+* Dana Reginiano
+* Danqing Wang
+* David Cihelna 
+* Diana Freed 
+* Jinyi Fu
+* John Choi
+* Marc Abi-Samra 
+* Michael Ricca
+* Michelle Chandra
+* Luna Chen 
+* S. Manson
+* Susanne Forchheime
+* Xinyi Deng
+* Yu Hu
