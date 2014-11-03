@@ -38,6 +38,9 @@
   * Zoe Quinn, [Depression Quest](http://www.depressionquest.com)
 * Put your work online with a simple HTTP server using Servi and add a link to it below.
 
+
+###Assignment links
+
 * Dana Reginiano
 * Danqing Wang
 * David Cihelna 
