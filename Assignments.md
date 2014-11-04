@@ -44,7 +44,7 @@
 * Danqing Wang
 * Diana Freed 
 * Jinyi Fu
-* John Choi
+* [John Choi](http://104.131.163.145:3000/)
 * Marc Abi-Samra 
 * Mike Ricca
 * Michelle Chandra
