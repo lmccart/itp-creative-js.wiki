@@ -50,6 +50,6 @@
 * [Michelle Chandra](http://104.131.163.125:3000/)
 * [Luna Chen](http://104.131.163.141:3001/)
 * [S. Manson] (http://104.131.163.129:3000/)
-* Susanne Forchheime
+* [Susanne Forchheimer] (http://www.susanne.forchheimer.se/ITP/CreativeJavascript/HW2/)
 * Xinyi Deng
 * Yu Hu
