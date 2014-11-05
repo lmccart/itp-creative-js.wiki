@@ -53,3 +53,8 @@
 * [Susanne Forchheimer] (http://www.susanne.forchheimer.se/ITP/CreativeJavascript/HW2/)
 * [Xinyi Deng] (http://104.131.163.215:3000/)
 * Yu Hu
+
+
+## Assignment 3 (DUE 11/12)
+
+* Create an HTML/CSS page that can be manipulated with Javascript. Make it interactive, animated, or otherwise responsive to the user using CSS and the DOM through JavaScript. Post a link to it below.
