@@ -49,7 +49,7 @@
 * Mike Ricca
 * [Michelle Chandra](http://104.131.163.125:3000/)
 * Luna Chen 
-* Sheri Manson
+* [S. Manson] (http://104.131.163.129:3000/)
 * Susanne Forchheime
 * Xinyi Deng
 * Yu Hu
