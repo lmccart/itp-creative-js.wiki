@@ -48,7 +48,7 @@
 * [Marc Abi-Samra](http://104.131.178.99:3000/innerguts/guts.html) 
 * Mike Ricca
 * [Michelle Chandra](http://104.131.163.125:3000/)
-* Luna Chen 
+* [Luna Chen](http://104.131.163.141:3001/)
 * [S. Manson] (http://104.131.163.129:3000/)
 * Susanne Forchheime
 * Xinyi Deng
