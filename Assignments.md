@@ -51,5 +51,5 @@
 * [Luna Chen](http://104.131.163.141:3001/)
 * [S. Manson] (http://104.131.163.129:3000/)
 * [Susanne Forchheimer] (http://www.susanne.forchheimer.se/ITP/CreativeJavascript/HW2/)
-* Xinyi Deng
+* [Xinyi Deng] (http://104.131.163.215:3000/)
 * Yu Hu
