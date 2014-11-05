@@ -15,7 +15,7 @@
 * Diana Freed 
 * [Jinyi Fu](http://ginnyfu.com/itpHW/creativeJavascript/HW1/)
 * [John Choi](http://j-namuchoi.com/creativejs/week1/)
-* [Marc Abi-Samra](http://104.131.178.99:3000/innerguts/guts.html);
+* Marc Abi-Samra;
 * [Mike Ricca](http://kinetec.org/js_hw1/) 
 * [Michelle Chandra](https://github.com/michellechandra/creativejs)
 * [Luna Chen](http://www.chenqingyuan.me/itp/creativejs/week1ink/) 
@@ -45,7 +45,7 @@
 * Diana Freed 
 * Jinyi Fu
 * [John Choi](http://104.131.163.145:3000/)
-* Marc Abi-Samra 
+* [Marc Abi-Samra](http://104.131.178.99:3000/innerguts/guts.html) 
 * Mike Ricca
 * [Michelle Chandra](http://104.131.163.125:3000/)
 * Luna Chen 
