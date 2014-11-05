@@ -47,7 +47,7 @@
 * [John Choi](http://104.131.163.145:3000/)
 * Marc Abi-Samra 
 * Mike Ricca
-* Michelle Chandra
+* [Michelle Chandra](http://104.131.163.125:3000/)
 * Luna Chen 
 * Sheri Manson
 * Susanne Forchheime
