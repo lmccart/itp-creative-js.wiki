@@ -10,7 +10,7 @@ The blinking cursor is the "prompt", where you can execute a command.  Here is a
 * `pwd` - print working directory.  This will print out the current directory.
 * `ls` - list the contents of the current directory.
 
-This is barely scratching the surface of [what you can do with unix commands](http://mally.stanford.edu/~sr/computing/basic-unix.html).  Adam Parrish's class also has [a tutorial about using unix commands to manipulate text data](http://www.decontextualize.com/teaching/rwet/introduction-and-unix-tutorial/).  But we'll stop here, after all, we're just here to run a simple web server.  
+This is barely scratching the surface of [what you can do with unix commands](http://mally.stanford.edu/~sr/computing/basic-unix.html).  Allison Parrish's class also has [a tutorial about using unix commands to manipulate text data](http://www.decontextualize.com/teaching/rwet/introduction-and-unix-tutorial/).  But we'll stop here, after all, we're just here to run a simple web server.  
 
 # Running SimpleHTTPServer
 
