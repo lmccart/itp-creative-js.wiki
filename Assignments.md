@@ -46,7 +46,7 @@
 * Jinyi Fu
 * [John Choi](http://104.131.163.145:3000/)
 * [Marc Abi-Samra](http://104.131.178.99:3000/innerguts/guts.html) 
-* Mike Ricca
+* [Mike Ricca](http://kinetec.org/riccapedia/)
 * [Michelle Chandra](http://104.131.163.125:3000/)
 * [Luna Chen](http://104.131.163.141:3001/)
 * [S. Manson] (http://104.131.163.129:3000/)
