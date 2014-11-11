@@ -58,3 +58,21 @@
 ## Assignment 3 (DUE 11/12)
 
 * Create an HTML/CSS page that can be manipulated with Javascript. Make it interactive, animated, or otherwise responsive to the user using CSS and the DOM through JavaScript. Post a link to it below.
+
+
+###Assignment links
+
+* Dana Reginiano
+* Danqing Wang
+* Diana Freed 
+* Jinyi Fu
+* John Choi
+* Marc Abi-Samra
+* Mike Ricca
+* Michelle Chandra
+* Luna Chen
+* S. Manson
+* Susanne Forchheimer
+* Xinyi Deng
+* Yu Hu
+
