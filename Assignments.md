@@ -65,7 +65,7 @@
 * Dana Reginiano
 * [Danqing Wang Drawing application](http://wangdanqing.com/Drawing/Drawing.html)
 * Diana Freed 
-* Jinyi Fu
+* [Jinyi Fu](http://104.131.163.127:3000/week3/)
 * [John Choi](http://j-namuchoi.com/cjs_week3/)
 * Marc Abi-Samra
 * Mike Ricca
