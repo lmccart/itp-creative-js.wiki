@@ -67,7 +67,7 @@
 * Diana Freed 
 * [Jinyi Fu](http://104.131.163.127:3000/week3/)
 * [John Choi](http://j-namuchoi.com/cjs_week3/)
-* Marc Abi-Samra
+* [Marc Abi-Samra](104.131.178.99:3000/betterhalf)
 * Mike Ricca
 * [Michelle Chandra](http://104.131.163.125:3000/)
 * [Luna Chen](http://www.chenqingyuan.me/itp/creativejs/week3nevousLetters/index.html)
