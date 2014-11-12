@@ -72,7 +72,7 @@
 * [Michelle Chandra](http://104.131.163.125:3000/)
 * Luna Chen
 * S. Manson
-* Susanne Forchheimer
+* [Susanne Forchheimer](http://www.susanne.forchheimer.se/ITP/CreativeJavascript/HW3/)
 * Xinyi Deng
 * Yu Hu
 
