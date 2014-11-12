@@ -63,7 +63,7 @@
 ###Assignment links
 
 * Dana Reginiano
-* Danqing Wang
+* [Danqing Wang Drawing application](http://wangdanqing.com/Drawing/Drawing.html)
 * Diana Freed 
 * Jinyi Fu
 * John Choi
