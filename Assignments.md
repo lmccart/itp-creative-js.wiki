@@ -70,7 +70,7 @@
 * Marc Abi-Samra
 * Mike Ricca
 * [Michelle Chandra](http://104.131.163.125:3000/)
-* Luna Chen
+* [Luna Chen](http://www.chenqingyuan.me/itp/creativejs/week3nevousLetters/index.html)
 * S. Manson
 * [Susanne Forchheimer](http://www.susanne.forchheimer.se/ITP/CreativeJavascript/HW3/)
 * Xinyi Deng
