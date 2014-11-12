@@ -69,7 +69,7 @@
 * John Choi
 * Marc Abi-Samra
 * Mike Ricca
-* Michelle Chandra
+* [Michelle Chandra](http://104.131.163.125:3000/)
 * Luna Chen
 * S. Manson
 * Susanne Forchheimer
