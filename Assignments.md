@@ -74,5 +74,5 @@
 * S. Manson
 * [Susanne Forchheimer](http://www.susanne.forchheimer.se/ITP/CreativeJavascript/HW3/)
 * Xinyi Deng
-* Yu Hu
+* [Yu Hu](http://www.yuhu2015itper.com/walkingGuy/walker.html#)
 
