@@ -73,6 +73,6 @@
 * [Luna Chen](http://www.chenqingyuan.me/itp/creativejs/week3nevousLetters/index.html)
 * S. Manson
 * [Susanne Forchheimer](http://www.susanne.forchheimer.se/ITP/CreativeJavascript/HW3/)
-* Xinyi Deng
+* [Xinyi Deng](http://104.131.163.215:3000/week3/)
 * [Yu Hu](http://www.yuhu2015itper.com/walkingGuy/walker.html#)
 
