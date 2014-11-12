@@ -44,7 +44,7 @@
 * [Danqing Wang](http://104.131.38.203:8000/Fireflies.html)
 * Diana Freed 
 * Jinyi Fu
-* [John Choi](http://104.131.163.145:3000/)
+* [John Choi](http://104.131.163.145:3050/)
 * [Marc Abi-Samra](http://104.131.178.99:3000/innerguts/guts.html) 
 * [Mike Ricca](http://kinetec.org/riccapedia/)
 * [Michelle Chandra](http://104.131.163.125:3000/)
