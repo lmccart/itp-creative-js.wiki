@@ -76,3 +76,17 @@
 * [Xinyi Deng](http://104.131.163.215:3000/week3/)
 * [Yu Hu](http://www.yuhu2015itper.com/walkingGuy/walker.html#)
 
+
+## Assignment 4 (DUE 11/19)
+
+* No homework, just review and finish or improve any assignments not completed! Some places to learn more:
+  * [Codecademy: HTML and CSS](http://www.codecademy.com/en/tracks/web)
+  * [Codecademy: JavaScript](http://www.codecademy.com/en/tracks/javascript)
+  * [Codecademy: jQuery](http://www.codecademy.com/en/tracks/jquery)
+  * [http://www.nyu.edu/lynda](http://www.nyu.edu/lynda) - log in with nyu id for free access
+    * [JS essentials](http://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/81266-2.html
+    * [JS for web designers](http://www.lynda.com/JavaScript-tutorials/JavaScript-Web-Designers/144203-2.html)
+    * [JS enhancing the DOM](http://www.lynda.com/HTML-tutorials/JavaScript-Enhancing-DOM/122462-2.html)
+    * [HTML essentials](http://www.lynda.com/HTML-tutorials/HTML-Essential-Training-2012/99326-2.html)
+    * [CSS fundamentals](http://www.lynda.com/Web-Interactive-CSS-tutorials/CSS-Fundamentals/80436-2.html)
+    * [CSS page layouts](http://www.lynda.com/Web-Interactive-CSS-training/CSS-Page-Layouts/86003-2.html)
