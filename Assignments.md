@@ -84,7 +84,7 @@
   * [Codecademy: JavaScript](http://www.codecademy.com/en/tracks/javascript)
   * [Codecademy: jQuery](http://www.codecademy.com/en/tracks/jquery)
   * [http://www.nyu.edu/lynda](http://www.nyu.edu/lynda) - log in with nyu id for free access
-    * [JS essentials](http://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/81266-2.html
+    * [JS essentials](http://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/81266-2.html)
     * [JS for web designers](http://www.lynda.com/JavaScript-tutorials/JavaScript-Web-Designers/144203-2.html)
     * [JS enhancing the DOM](http://www.lynda.com/HTML-tutorials/JavaScript-Enhancing-DOM/122462-2.html)
     * [HTML essentials](http://www.lynda.com/HTML-tutorials/HTML-Essential-Training-2012/99326-2.html)
