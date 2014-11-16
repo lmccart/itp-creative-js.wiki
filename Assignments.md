@@ -78,8 +78,8 @@
 
 
 ## Assignment 4 (DUE 11/19)
+No homework, just review and finish or improve any assignments not completed! Some places to learn more:
 
-* No homework, just review and finish or improve any assignments not completed! Some places to learn more:
   * [Codecademy: HTML and CSS](http://www.codecademy.com/en/tracks/web)
   * [Codecademy: JavaScript](http://www.codecademy.com/en/tracks/javascript)
   * [Codecademy: jQuery](http://www.codecademy.com/en/tracks/jquery)
