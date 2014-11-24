@@ -90,3 +90,5 @@ No homework, just review and finish or improve any assignments not completed! So
     * [HTML essentials](http://www.lynda.com/HTML-tutorials/HTML-Essential-Training-2012/99326-2.html)
     * [CSS fundamentals](http://www.lynda.com/Web-Interactive-CSS-tutorials/CSS-Fundamentals/80436-2.html)
     * [CSS page layouts](http://www.lynda.com/Web-Interactive-CSS-training/CSS-Page-Layouts/86003-2.html)
+
+## Final Project (DUE 12/10)
