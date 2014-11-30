@@ -92,3 +92,25 @@ No homework, just review and finish or improve any assignments not completed! So
     * [CSS page layouts](http://www.lynda.com/Web-Interactive-CSS-training/CSS-Page-Layouts/86003-2.html)
 
 ## Final Project (DUE 12/10)
+
+Your final project is a two week assignment, final project presentations will be Wednesday, December 10.
+
+The final project should be a creative project that is inspired by the concepts we've covered this semester. You should feel free to think non-traditionally, final projects do not need to be "web sites" in the traditional sense. You may work together. A few options:
+
+* Extend a previous assignment from this class into a larger project.
+
+* Create a final project that is a piece of a larger project for another class.
+
+* Create something entirely new.
+
+* Learn about a new JS library. Rather than creating one site or project, choose one library to explore and give a 10 minute demo of it to the class. Follow the library's getting started guidelines, read through the documentation, try some examples, and build a few experiments of your own. Share with the class what you learned and did, what is the library good for, what is it bad for, what is unique or interesting about this library? A few possible libraries to check out:
+
+  * [three.js](http://threejs.org) - 3d graphics with WebGL
+  * [paper.js](http://paperjs.org/) - 2d vector graphics
+  * [two.js](http://jonobr1.github.io/two.js/) - see [patapatap](http://www.patatap.com/) - 2d vector graphics
+  * [d3.js](http://d3js.org/) - data viz
+  * [popcorn.js](http://popcornjs.org) - time-based interactive media
+  * [jquery](http://jquery.com/) - DOM manipulation, event handling, animation, ajax 
+  * [tracking.js](http://trackingjs.com/) - computer vision
+  * [peer.js](http://peerjs.com/) - WebRTC video chat, p2p connection
+  * [node.js](http://nodejs.org) - server side programming
