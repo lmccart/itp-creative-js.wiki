@@ -17,7 +17,7 @@ This is barely scratching the surface of [what you can do with unix commands](ht
 Your job is to get terminal to point to the directory on your computer where you are storing your p5.js work.  On my computer I've got a ton of examples in a directory called "The-Nature-of-Code-Examples-p5.js".  So I'm going to browse to it by doing the following.
 
 ```
-$ cd /Users/shiffman/Documents/noc/The-Nature-of-Code-Examples-p5.js
+$ cd /Users/shiffman/Documents/noc/The-Nature-of-Code-Examples-p5
 ```
 
 (You don't need to type the '$' I'm just using it to represent a prompt.)
