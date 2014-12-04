@@ -71,7 +71,7 @@
 * Mike Ricca
 * [Michelle Chandra](http://104.131.163.125:3000/)
 * [Luna Chen](http://www.chenqingyuan.me/itp/creativejs/week3nevousLetters/index.html)
-* S. Manson
+* [S. Manson](http://104.131.163.129:3000/)
 * [Susanne Forchheimer](http://www.susanne.forchheimer.se/ITP/CreativeJavascript/HW3/)
 * [Xinyi Deng](http://104.131.163.215:3000/week3/)
 * [Yu Hu](http://www.yuhu2015itper.com/walkingGuy/walker.html#)
