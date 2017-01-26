@@ -1,6 +1,6 @@
 # Terminal
 
-To run SimpleHTTPServer, you are first going to want to become familiar using the Mac OS X terminal.  The terminal provides "shell" access to your computer.  You can browse directories and execute applications via text-based commands.  You can find the Terminal app in Applications->Utilities->Terminal.   Run it and you'll see something like.
+To run `http.server`, you are first going to want to become familiar using the Mac OS X terminal.  The terminal provides "shell" access to your computer.  You can browse directories and execute applications via text-based commands.  You can find the Terminal app in Applications->Utilities->Terminal.   Run it and you'll see something like.
 
 ![Terminal](images/terminal.png)
 
@@ -12,7 +12,7 @@ The blinking cursor is the "prompt", where you can execute a command.  Here is a
 
 This is barely scratching the surface of [what you can do with unix commands](http://mally.stanford.edu/~sr/computing/basic-unix.html).  Allison Parrish's class also has [a tutorial about using unix commands to manipulate text data](http://www.decontextualize.com/teaching/rwet/introduction-and-unix-tutorial/).  But we'll stop here, after all, we're just here to run a simple web server.  
 
-# Running SimpleHTTPServer
+# Running http.server
 
 Your job is to get terminal to point to the directory on your computer where you are storing your p5.js work.  On my computer I've got a ton of examples in a directory called "The-Nature-of-Code-Examples-p5.js".  So I'm going to browse to it by doing the following.
 
@@ -25,7 +25,7 @@ $ cd /Users/shiffman/Documents/noc/The-Nature-of-Code-Examples-p5
 Once I'm there, I can start up a web server with the following command.
 
 ```
-$ python -m SimpleHTTPServer
+$ python -m http.server
 ```
 
 I should then see:
@@ -59,7 +59,7 @@ Before you can run a local server on windows with python, you'll need follow a f
   * use all the default settings.
   * When you get to the `Adjusting your PATH environment` screen, be sure to choose the option for `Use Git Bash Only`.
   * You should have now have a program in your Start Menu called Git Bash. If you hit the Windows key to pull up the start menu and type “git bash” you should see the program highlighted.
-  * You will now need to make sure that Git Bash recognizes python.  You can do this temporarily with this command in Git Bash: `PATH=$PATH:/c/Python27/` (or whatever version of python you are running).  However if you want this to be permanent you'll need to add `c:\python27` to your system environment variable `path`. [Here is how you access that.](http://www.computerhope.com/issues/ch000549.htm).
+  * You will now need to make sure that Git Bash recognizes python.  You can do this temporarily with this command in Git Bash: `PATH=$PATH:/c/Python36/` (or whatever version of python you are running).  However if you want this to be permanent you'll need to add `c:\python36` to your system environment variable `path`. [Here is how you access that.](http://www.computerhope.com/issues/ch000549.htm).
 
 * An alternative to Git Bash is the [windows built-in command prompt](http://pcsupport.about.com/od/commandlinereference/f/open-command-prompt.htm).  This should work but you'll have to use [DOS versions of the unix commands](http://unixhelp.ed.ac.uk/DOStoUNIX.html) I'm showing in class. 
 
